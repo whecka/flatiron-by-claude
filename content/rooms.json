@@ -1,0 +1,123 @@
+{
+ "intro": {
+  "eyebrow": "A stay in the sky",
+  "title": "Rooms & Suites",
+  "lede": "Seventy-one former offices, once home to dancers, detectives, and tailors, now fitted with the finest furnishings in downtown Asheville. Every room comes with the full Flat Iron treatment: a welcome glass at check-in, a ride in a 1926 elevator, and shower pressure worth writing home about."
+ },
+ "amenities": [
+  "Beverage station with coffee, tea, and still or sparkling water",
+  "Complimentary high-speed Wi-Fi",
+  "Bellino linens, robes, and slippers",
+  "Organic Italian bath products",
+  "Luxurious shower pressure",
+  "43-inch HD TV",
+  "Minifridge",
+  "Steamer, umbrella, and hairdryer",
+  "Daily housekeeping",
+  "Souvenir postcards (and an antique mail chute to send them)"
+ ],
+ "rooms": [
+  {
+   "slug": "apex",
+   "name": "Apex King Suite",
+   "type": "suite",
+   "tagline": "It's the whole point",
+   "beds": "King bed + private lounge",
+   "guests": 2,
+   "code": "KSTE",
+   "summary": "The corner suite at the very point of the building, with a private lounge, chaise, and a sunlit tiled bathroom.",
+   "description": "Several floors up at Asheville's most iconic intersection, wake to an Appalachian sunrise on soft Bellino linens. To your right: the best shower of your life, in a sunlit, fully tiled bathroom. To your left: a private lounge with an honest-to-goodness chaise lounge. It is the peak of hospitality in Asheville, quite literally.",
+   "images": "apex"
+  },
+  {
+   "slug": "king",
+   "name": "King",
+   "type": "room",
+   "tagline": "A well-earned stretch",
+   "beds": "King bed",
+   "guests": 2,
+   "code": "KING",
+   "summary": "A king bed, land-of-the-sky artwork, and the shower you'll dream about until you return.",
+   "description": "Where detectives and stenographers once kept their desks, you'll find a king-sized bed, land-of-the-sky artwork and furnishings, and a luxurious shower you'll dream about every night until you return.",
+   "images": "king"
+  },
+  {
+   "slug": "double-queen",
+   "name": "Double Queen",
+   "type": "room",
+   "tagline": "Be a neighbor, dear",
+   "beds": "2 queen beds",
+   "guests": 4,
+   "code": "DOUB",
+   "accessibleCode": "QQSO",
+   "summary": "Two queen beds, a classic writing desk, and room to spread out. Accessible version available.",
+   "description": "Where florists and lawyers once plied their trades, unwind in two queen-sized beds surrounded by land-of-the-sky artwork and furnishings, including a classic writing desk. Finish the day in a shower you'll want to take home with you.",
+   "images": "double-queen"
+  },
+  {
+   "slug": "premier",
+   "name": "Premier King Suite",
+   "type": "suite",
+   "tagline": "You've really made it",
+   "beds": "King bed + living room with pullout",
+   "guests": 2,
+   "code": "SUIT",
+   "summary": "The most expansive, residential suite in the building, with a living room overlooking downtown.",
+   "description": "A complete one-off, and the most expansive suite in the building. A posh living room of your own, anchored by a discreet pullout bed and a kingly view of downtown Asheville. A king bed and a bathroom that send weariness packing. And the sense, rather quickly sensed, that you've really made it.",
+   "images": "premier"
+  },
+  {
+   "slug": "double-queen-suite",
+   "name": "Double Queen Suite",
+   "type": "suite",
+   "tagline": "Good morning, you two",
+   "beds": "2 queen beds + private lounge",
+   "guests": 4,
+   "code": "QSTE",
+   "summary": "Room for everyone to stretch: two queens, a private lounge, and a bathroom with a downtown view.",
+   "description": "There's room for every soul to stretch in the Double Queen Suite. Unbutton and unwind in a sweet private lounge, freshen up in a bathroom with a downtown view, and sleep soundly in two cozy queen beds, all in a fully reimagined former office.",
+   "images": "double-queen-suite"
+  },
+  {
+   "slug": "queen",
+   "name": "Queen",
+   "type": "room",
+   "tagline": "Wrap me up, please",
+   "beds": "Queen bed",
+   "guests": 2,
+   "code": "QUEN",
+   "accessibleCode": "QUEN",
+   "summary": "A cozy downtown retreat with the full set of Flat Iron amenities. Accessible version available.",
+   "description": "Up to two can tango in this sweet downtown retreat. Savor the full Flat Iron experience, with every amenity, custom artwork, and stress-melting shower pressure, before winding down in a cozy queen bed.",
+   "images": "queen"
+  },
+  {
+   "slug": "bunk",
+   "name": "Bunk Suite",
+   "type": "suite",
+   "tagline": "Fancy seeing you down there",
+   "beds": "4 full beds (2 bunks) + private lounge",
+   "guests": 8,
+   "code": "QNQN",
+   "summary": "A corner suite with two handcrafted bunks of full-size beds, a private lounge, and city views.",
+   "description": "One unforgettable Asheville party, coming right up. Past the private lounge (of course there's one) and the bathroom with city views (ditto), this corner suite is furnished with two handcrafted bunks of two full-sized beds each. As they say in Buncombe County: bunk 'em. (They sure ought to.)",
+   "images": "bunk"
+  },
+  {
+   "slug": "nook",
+   "name": "Nook",
+   "type": "room",
+   "tagline": "Say, it's got pockets",
+   "beds": "Full bed",
+   "guests": 2,
+   "code": "DSOF",
+   "perks": [
+    "Free parking",
+    "$25 food & drink credit"
+   ],
+   "summary": "Our pocket room, with every amenity plus free parking and a $25 credit for food and drinks.",
+   "description": "Wonder awaits whoever nabs this pocket room. It has the same full set of amenities as any other room, plus two Nook-only joys: free parking and a $25 credit for food and drinks across all our outlets. All of it surrounds a wood-framed, full-sized bed for up to two. Pairs perfectly with a day of adventuring.",
+   "images": "nook"
+  }
+ ]
+}

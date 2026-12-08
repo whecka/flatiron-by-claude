@@ -1,0 +1,2691 @@
+{
+ "home-historic": {
+  "w": 867,
+  "h": 1232,
+  "color": "#a8a8a8",
+  "widths": [
+   480,
+   720,
+   867
+  ],
+  "src": "Photography/1 Home/Home-Historic.webp",
+  "mtime": 1796709328825.3503,
+  "cutout": false
+ },
+ "home-elevator": {
+  "w": 666,
+  "h": 1000,
+  "color": "#080808",
+  "widths": [
+   480,
+   666
+  ],
+  "src": "Photography/1 Home/Elevator Man.webp",
+  "mtime": 1796709322025.35,
+  "cutout": false
+ },
+ "home-piano": {
+  "w": 2000,
+  "h": 1298,
+  "color": "#d8a878",
+  "widths": [
+   480,
+   720,
+   960,
+   1600
+  ],
+  "src": "Photography/1 Home/Home-Piano.webp",
+  "mtime": 1796709329709.3503,
+  "cutout": false
+ },
+ "home-lobby": {
+  "w": 1000,
+  "h": 1500,
+  "color": "#a88868",
+  "widths": [
+   480,
+   720,
+   960,
+   1000
+  ],
+  "src": "Photography/1 Home/Home-Lobby.webp",
+  "mtime": 1796709329137.3503,
+  "cutout": false
+ },
+ "home-caffe": {
+  "w": 1000,
+  "h": 665,
+  "color": "#286848",
+  "widths": [
+   480,
+   720,
+   960,
+   1000
+  ],
+  "src": "Photography/1 Home/Home-Caffe.webp",
+  "mtime": 1796709327621.35,
+  "cutout": false
+ },
+ "home-rrs": {
+  "w": 1800,
+  "h": 1397,
+  "color": "#180808",
+  "widths": [
+   480,
+   720,
+   960,
+   1600
+  ],
+  "src": "Photography/1 Home/Home-RRS.webp",
+  "mtime": 1796709330201.3503,
+  "cutout": false
+ },
+ "home-plate": {
+  "w": 3000,
+  "h": 2000,
+  "color": "#080808",
+  "widths": [
+   480,
+   720,
+   960,
+   1600
+  ],
+  "src": "Photography/1 Home/Home-Plate.webp",
+  "mtime": 1796709330001.3503,
+  "cutout": false
+ },
+ "home-caffehero": {
+  "w": 2400,
+  "h": 1597,
+  "color": "#b8c8d8",
+  "widths": [
+   480,
+   720,
+   960,
+   1600
+  ],
+  "src": "Photography/1 Home/Home-CaffeHero.webp",
+  "mtime": 1796709328397.3503,
+  "cutout": false
+ },
+ "home-facade": {
+  "w": 2200,
+  "h": 1467,
+  "color": "#180808",
+  "widths": [
+   480,
+   720,
+   960,
+   1600
+  ],
+  "src": "Photography/1 Home/Home-Facade.webp",
+  "mtime": 1796709322349.35,
+  "cutout": false
+ },
+ "home-luminosa": {
+  "w": 1800,
+  "h": 1200,
+  "color": "#080808",
+  "widths": [
+   480,
+   720,
+   960,
+   1600
+  ],
+  "src": "Photography/1 Home/Home-Luminosa.webp",
+  "mtime": 1796709329377.3503,
+  "cutout": false
+ },
+ "home-footer": {
+  "w": 2000,
+  "h": 1333,
+  "color": "#080808",
+  "widths": [
+   480,
+   720,
+   960,
+   1600
+  ],
+  "src": "Photography/1 Home/Home-Footer.webp",
+  "mtime": 1796709328361.3503,
+  "cutout": false
+ },
+ "hero-home": {
+  "w": 2000,
+  "h": 1123,
+  "color": "#7898c8",
+  "widths": [
+   480,
+   720,
+   960,
+   1440,
+   2000
+  ],
+  "src": "_2027 Edits/Apex Hero Autumn.avif",
+  "mtime": 1796709322281.35,
+  "cutout": false
+ },
+ "facade-b": {
+  "w": 2200,
+  "h": 1134,
+  "color": "#180808",
+  "widths": [
+   480,
+   720,
+   960,
+   1600
+  ],
+  "src": "Photography/1 Home/Flat Iron Facade neue b.webp",
+  "mtime": 1796709330809.3503,
+  "cutout": false
+ },
+ "home-wedge": {
+  "w": 1600,
+  "h": 1469,
+  "color": "#080808",
+  "widths": [
+   480,
+   720,
+   960,
+   1600
+  ],
+  "src": "Photography/1 Home/Home-Wedge.webp",
+  "mtime": 1796709330477.3503,
+  "cutout": false
+ },
+ "room-apex-1": {
+  "w": 4000,
+  "h": 2667,
+  "color": "#b8a898",
+  "widths": [
+   480,
+   720,
+   960,
+   1600
+  ],
+  "src": "Photography/4 Rooms and Suites/Apex Suite/Flat Iron - Rooms - Apex 1 - Dony Dawson.webp",
+  "mtime": 1796709331037.3503,
+  "cutout": false
+ },
+ "room-apex-2": {
+  "w": 4000,
+  "h": 2667,
+  "color": "#f8f8f8",
+  "widths": [
+   480,
+   720,
+   960,
+   1600
+  ],
+  "src": "Photography/4 Rooms and Suites/Apex Suite/Flat Iron - Rooms - Apex 2 - Dony Dawson.webp",
+  "mtime": 1796709331633.3503,
+  "cutout": false
+ },
+ "rrs-home": {
+  "w": 1200,
+  "h": 1800,
+  "color": "#080808",
+  "widths": [
+   480,
+   720,
+   960,
+   1200
+  ],
+  "src": "Photography AVIF/Red Ribbon Society/Red Ribbon Society home.avif",
+  "mtime": 1796709388153.3523,
+  "cutout": false
+ },
+ "room-apex-3": {
+  "w": 2667,
+  "h": 4001,
+  "color": "#385858",
+  "widths": [
+   480,
+   720,
+   960,
+   1600
+  ],
+  "src": "Photography/4 Rooms and Suites/Apex Suite/Flat Iron - Rooms - Apex 5 - Dony Dawson.webp",
+  "mtime": 1796709322589.35,
+  "cutout": false
+ },
+ "room-king-1": {
+  "w": 1600,
+  "h": 1067,
+  "color": "#080808",
+  "widths": [
+   480,
+   720,
+   960,
+   1600
+  ],
+  "src": "_2027 Edits/Flat Iron - Rooms - King 1.avif",
+  "mtime": 1796709321893.8157,
+  "cutout": false
+ },
+ "room-apex-5": {
+  "w": 4000,
+  "h": 2667,
+  "color": "#a8a898",
+  "widths": [
+   480,
+   720,
+   960,
+   1600
+  ],
+  "src": "Photography/4 Rooms and Suites/Apex Suite/Flat Iron - Rooms - Apex Bathroom - Dony Dawson.webp",
+  "mtime": 1796709331841.3503,
+  "cutout": false
+ },
+ "room-apex-4": {
+  "w": 2667,
+  "h": 4000,
+  "color": "#f8f8f8",
+  "widths": [
+   480,
+   720,
+   960,
+   1600
+  ],
+  "src": "Photography/4 Rooms and Suites/Apex Suite/Flat Iron - Rooms - Apex 6 - Dony Dawson.webp",
+  "mtime": 1796709331905.3503,
+  "cutout": false
+ },
+ "room-king-2": {
+  "w": 1600,
+  "h": 1067,
+  "color": "#c8b8a8",
+  "widths": [
+   480,
+   720,
+   960,
+   1600
+  ],
+  "src": "_2027 Edits/Flat Iron - Rooms - King 2.avif",
+  "mtime": 1796709327985.35,
+  "cutout": false
+ },
+ "room-king-3": {
+  "w": 1600,
+  "h": 1067,
+  "color": "#f8f8f8",
+  "widths": [
+   480,
+   720,
+   960,
+   1600
+  ],
+  "src": "_2027 Edits/Flat Iron - Rooms - King 3.avif",
+  "mtime": 1796709321957.35,
+  "cutout": false
+ },
+ "room-king-5": {
+  "w": 4000,
+  "h": 2667,
+  "color": "#a89888",
+  "widths": [
+   480,
+   720,
+   960,
+   1600
+  ],
+  "src": "Photography/4 Rooms and Suites/King/Flat Iron - Rooms - King Bathroom - Dony Dawson.webp",
+  "mtime": 1796709322853.35,
+  "cutout": false
+ },
+ "room-double-queen-2": {
+  "w": 4000,
+  "h": 2667,
+  "color": "#f8f8f8",
+  "widths": [
+   480,
+   720,
+   960,
+   1600
+  ],
+  "src": "Photography/4 Rooms and Suites/Double Queen/Flat Iron - Rooms - Double Queen 2 - Andy Frame.webp",
+  "mtime": 1796709332981.3503,
+  "cutout": false
+ },
+ "room-double-queen-1": {
+  "w": 4000,
+  "h": 2667,
+  "color": "#c8b8a8",
+  "widths": [
+   480,
+   720,
+   960,
+   1600
+  ],
+  "src": "Photography/4 Rooms and Suites/Double Queen/Flat Iron - Rooms - Double Queen 1 - Dony Dawson.webp",
+  "mtime": 1796709323293.35,
+  "cutout": false
+ },
+ "room-king-4": {
+  "w": 2667,
+  "h": 4000,
+  "color": "#080808",
+  "widths": [
+   480,
+   720,
+   960,
+   1600
+  ],
+  "src": "Photography/4 Rooms and Suites/King/Flat Iron - Rooms - King 5 - Shane Dawson.webp",
+  "mtime": 1796709332881.3503,
+  "cutout": false
+ },
+ "room-double-queen-3": {
+  "w": 4000,
+  "h": 2667,
+  "color": "#e8e8e8",
+  "widths": [
+   480,
+   720,
+   960,
+   1600
+  ],
+  "src": "Photography/4 Rooms and Suites/Double Queen/Flat Iron - Rooms - Double Queen 3 - Dony Dawson.webp",
+  "mtime": 1796709333165.3503,
+  "cutout": false
+ },
+ "room-premier-1": {
+  "w": 4000,
+  "h": 2667,
+  "color": "#b89888",
+  "widths": [
+   480,
+   720,
+   960,
+   1600
+  ],
+  "src": "Photography/4 Rooms and Suites/Premier Suite/Flat Iron - Rooms - King Suite 1 - Dony Dawson.webp",
+  "mtime": 1796709323417.35,
+  "cutout": false
+ },
+ "room-premier-2": {
+  "w": 4000,
+  "h": 2667,
+  "color": "#181818",
+  "widths": [
+   480,
+   720,
+   960,
+   1600
+  ],
+  "src": "Photography/4 Rooms and Suites/Premier Suite/Flat Iron - Rooms - King Suite 2 - Shane Dawson.webp",
+  "mtime": 1796709333881.3503,
+  "cutout": false
+ },
+ "room-premier-3": {
+  "w": 4000,
+  "h": 2667,
+  "color": "#f8f8f8",
+  "widths": [
+   480,
+   720,
+   960,
+   1600
+  ],
+  "src": "Photography/4 Rooms and Suites/Premier Suite/Flat Iron - Rooms - King Suite 3 - Dony Dawson.webp",
+  "mtime": 1796709323841.35,
+  "cutout": false
+ },
+ "room-double-queen-4": {
+  "w": 2667,
+  "h": 4000,
+  "color": "#281808",
+  "widths": [
+   480,
+   720,
+   960,
+   1600
+  ],
+  "src": "Photography/4 Rooms and Suites/Double Queen/Flat Iron - Rooms - Double Queen 4 - Dony Dawson.webp",
+  "mtime": 1796709323393.35,
+  "cutout": false
+ },
+ "room-double-queen-5": {
+  "w": 2667,
+  "h": 4000,
+  "color": "#a89888",
+  "widths": [
+   480,
+   720,
+   960,
+   1600
+  ],
+  "src": "Photography/4 Rooms and Suites/Double Queen/Flat Iron - Rooms - Double Queen Bathroom 1 - Dony Dawson.webp",
+  "mtime": 1796709333645.3503,
+  "cutout": false
+ },
+ "room-premier-5": {
+  "w": 4000,
+  "h": 2667,
+  "color": "#b8a898",
+  "widths": [
+   480,
+   720,
+   960,
+   1600
+  ],
+  "src": "Photography/4 Rooms and Suites/Premier Suite/Flat Iron - Rooms - King Suite Bathroom - Dony Dawson.webp",
+  "mtime": 1796709333969.3503,
+  "cutout": false
+ },
+ "room-premier-4": {
+  "w": 1334,
+  "h": 2000,
+  "color": "#080808",
+  "widths": [
+   480,
+   720,
+   960,
+   1334
+  ],
+  "src": "Photography/4 Rooms and Suites/Premier Suite/Flat Iron - Rooms - King Suite 6 - Shane Dawson.webp",
+  "mtime": 1796709323873.35,
+  "cutout": false
+ },
+ "room-double-queen-suite-1": {
+  "w": 4000,
+  "h": 2667,
+  "color": "#b8a898",
+  "widths": [
+   480,
+   720,
+   960,
+   1600
+  ],
+  "src": "Photography/4 Rooms and Suites/Double Queen Suite/Flat Iron - Rooms - Double Queen Suite 1 - Dony Dawson.webp",
+  "mtime": 1796709323921.35,
+  "cutout": false
+ },
+ "room-double-queen-suite-2": {
+  "w": 4000,
+  "h": 2667,
+  "color": "#d8b898",
+  "widths": [
+   480,
+   720,
+   960,
+   1600
+  ],
+  "src": "Photography/4 Rooms and Suites/Double Queen Suite/Flat Iron - Rooms - Double Queen Suite 2 - Dony Dawson.webp",
+  "mtime": 1796709324421.35,
+  "cutout": false
+ },
+ "room-double-queen-suite-4": {
+  "w": 4000,
+  "h": 2667,
+  "color": "#f8f8f8",
+  "widths": [
+   480,
+   720,
+   960,
+   1600
+  ],
+  "src": "Photography/4 Rooms and Suites/Double Queen Suite/Flat Iron - Rooms - Double Queen Suite 5 - Dony Dawson.webp",
+  "mtime": 1796709334605.3503,
+  "cutout": false
+ },
+ "room-double-queen-suite-3": {
+  "w": 4000,
+  "h": 2667,
+  "color": "#786858",
+  "widths": [
+   480,
+   720,
+   960,
+   1600
+  ],
+  "src": "Photography/4 Rooms and Suites/Double Queen Suite/Flat Iron - Rooms - Double Queen Suite 3 - Dony Dawson.webp",
+  "mtime": 1796709334341.3503,
+  "cutout": false
+ },
+ "room-queen-1": {
+  "w": 4000,
+  "h": 2667,
+  "color": "#a88878",
+  "widths": [
+   480,
+   720,
+   960,
+   1600
+  ],
+  "src": "Photography/4 Rooms and Suites/Queen/Flat Iron - Rooms - Queen 3 - Dony Dawson.webp",
+  "mtime": 1796709335957.3506,
+  "cutout": false
+ },
+ "room-queen-2": {
+  "w": 4000,
+  "h": 2667,
+  "color": "#c8b8a8",
+  "widths": [
+   480,
+   720,
+   960,
+   1600
+  ],
+  "src": "Photography/4 Rooms and Suites/Queen/Flat Iron - Rooms - Queen 1 - Dony Dawson.webp",
+  "mtime": 1796709334889.3503,
+  "cutout": false
+ },
+ "room-double-queen-suite-5": {
+  "w": 2666,
+  "h": 4000,
+  "color": "#080808",
+  "widths": [
+   480,
+   720,
+   960,
+   1600
+  ],
+  "src": "Photography/4 Rooms and Suites/Double Queen Suite/Flat Iron - Rooms - Double Queen Suite Bathroom - Dony Dawson.webp",
+  "mtime": 1796709324309.35,
+  "cutout": false
+ },
+ "room-queen-4": {
+  "w": 4000,
+  "h": 2667,
+  "color": "#a89878",
+  "widths": [
+   480,
+   720,
+   960,
+   1600
+  ],
+  "src": "Photography/4 Rooms and Suites/Queen/Flat Iron - Rooms - Queen Bathroom 1 - Dony Dawson.webp",
+  "mtime": 1796709335889.3506,
+  "cutout": false
+ },
+ "room-queen-3": {
+  "w": 2667,
+  "h": 4000,
+  "color": "#f8f8f8",
+  "widths": [
+   480,
+   720,
+   960,
+   1600
+  ],
+  "src": "Photography/4 Rooms and Suites/Queen/Flat Iron - Rooms - Queen 2 - Dony Dawson.webp",
+  "mtime": 1796709335485.3506,
+  "cutout": false
+ },
+ "room-bunk-1": {
+  "w": 4000,
+  "h": 2667,
+  "color": "#c8c8c8",
+  "widths": [
+   480,
+   720,
+   960,
+   1600
+  ],
+  "src": "Photography/4 Rooms and Suites/Bunk Suite/Flat Iron - Rooms - Bunk 1 - Dony Dawson.webp",
+  "mtime": 1796709336321.3506,
+  "cutout": false
+ },
+ "room-bunk-2": {
+  "w": 4000,
+  "h": 2667,
+  "color": "#481808",
+  "widths": [
+   480,
+   720,
+   960,
+   1600
+  ],
+  "src": "Photography/4 Rooms and Suites/Bunk Suite/Flat Iron - Rooms - Bunk 3 - Dony Dawson.webp",
+  "mtime": 1796709324537.35,
+  "cutout": false
+ },
+ "room-bunk-3": {
+  "w": 2667,
+  "h": 4000,
+  "color": "#988878",
+  "widths": [
+   480,
+   720,
+   960,
+   1600
+  ],
+  "src": "Photography/4 Rooms and Suites/Bunk Suite/Flat Iron - Rooms - Bunk 8 - Dony Dawson.webp",
+  "mtime": 1796709324733.35,
+  "cutout": false
+ },
+ "room-nook-1": {
+  "w": 4000,
+  "h": 2667,
+  "color": "#d8c8a8",
+  "widths": [
+   480,
+   720,
+   960,
+   1600
+  ],
+  "src": "Photography/4 Rooms and Suites/Nook/Flat Iron - Rooms - Nook 1 - Dony Dawson.webp",
+  "mtime": 1796709358889.3513,
+  "cutout": false
+ },
+ "room-nook-2": {
+  "w": 4000,
+  "h": 2667,
+  "color": "#c8b8a8",
+  "widths": [
+   480,
+   720,
+   960,
+   1600
+  ],
+  "src": "Photography/4 Rooms and Suites/Nook/Flat Iron - Rooms - Nook 2 - Dony Dawson.webp",
+  "mtime": 1796709358649.3513,
+  "cutout": false
+ },
+ "room-bunk-4": {
+  "w": 2667,
+  "h": 4000,
+  "color": "#080808",
+  "widths": [
+   480,
+   720,
+   960,
+   1600
+  ],
+  "src": "Photography/4 Rooms and Suites/Bunk Suite/Flat Iron - Rooms - Bunk Bathroom - Dony Dawson.webp",
+  "mtime": 1796709336909.3506,
+  "cutout": false
+ },
+ "room-nook-3": {
+  "w": 4000,
+  "h": 2667,
+  "color": "#d8c8b8",
+  "widths": [
+   480,
+   720,
+   960,
+   1600
+  ],
+  "src": "Photography/4 Rooms and Suites/Nook/Flat Iron - Rooms - Nook 3 - Dony Dawson.webp",
+  "mtime": 1796709359293.3513,
+  "cutout": false
+ },
+ "room-nook-4": {
+  "w": 4000,
+  "h": 2667,
+  "color": "#b8b8a8",
+  "widths": [
+   480,
+   720,
+   960,
+   1600
+  ],
+  "src": "Photography/4 Rooms and Suites/Nook/Flat Iron - Rooms - Nook Bathroom - Dony Dawson.webp",
+  "mtime": 1796709355477.351,
+  "cutout": false
+ },
+ "rooms-hero": {
+  "w": 3000,
+  "h": 2000,
+  "color": "#080808",
+  "widths": [
+   480,
+   720,
+   960,
+   1600
+  ],
+  "src": "Photography/4 Rooms and Suites/rooms suites hero 2.webp",
+  "mtime": 1796709355389.351,
+  "cutout": false
+ },
+ "lumi-pasta-plate": {
+  "w": 3000,
+  "h": 1540,
+  "color": "#080808",
+  "widths": [
+   480,
+   720,
+   960,
+   1600
+  ],
+  "src": "Photography/5 Luminosa/pasta plate.webp",
+  "mtime": 1796709360001.3513,
+  "cutout": false
+ },
+ "lobby-stairs": {
+  "w": 2000,
+  "h": 1331,
+  "color": "#b8a898",
+  "widths": [
+   480,
+   720,
+   960,
+   1600
+  ],
+  "src": "Photography/4 Rooms and Suites/Lobby Stairs.webp",
+  "mtime": 1796709359377.3513,
+  "cutout": false
+ },
+ "lumi-lemon-pizza": {
+  "w": 1067,
+  "h": 1600,
+  "color": "#080808",
+  "widths": [
+   480,
+   720,
+   960,
+   1067
+  ],
+  "src": "Photography/5 Luminosa/lemon pizza.webp",
+  "mtime": 1796709360049.3513,
+  "cutout": false
+ },
+ "lumi-graham-plating": {
+  "w": 1244,
+  "h": 1600,
+  "color": "#080808",
+  "widths": [
+   480,
+   720,
+   960,
+   1244
+  ],
+  "src": "Photography/5 Luminosa/graham plating.webp",
+  "mtime": 1796709355321.351,
+  "cutout": false
+ },
+ "lumi-chefs": {
+  "w": 1600,
+  "h": 950,
+  "color": "#080808",
+  "widths": [
+   480,
+   720,
+   960,
+   1600
+  ],
+  "src": "Photography/5 Luminosa/sean and graham.webp",
+  "mtime": 1796709360305.3513,
+  "cutout": false
+ },
+ "lumi-dining-hall": {
+  "w": 3000,
+  "h": 2000,
+  "color": "#180808",
+  "widths": [
+   480,
+   720,
+   960,
+   1600
+  ],
+  "src": "Photography/5 Luminosa/main dining hall.webp",
+  "mtime": 1796709360937.3513,
+  "cutout": false
+ },
+ "lumi-fired-veggies": {
+  "w": 1200,
+  "h": 800,
+  "color": "#784828",
+  "widths": [
+   480,
+   720,
+   960,
+   1200
+  ],
+  "src": "Photography/5 Luminosa/fired veggies.webp",
+  "mtime": 1796709360849.3513,
+  "cutout": false
+ },
+ "lumi-dough": {
+  "w": 1067,
+  "h": 1600,
+  "color": "#684838",
+  "widths": [
+   480,
+   720,
+   960,
+   1067
+  ],
+  "src": "Photography/5 Luminosa/jacob dough.webp",
+  "mtime": 1796709361277.3513,
+  "cutout": false
+ },
+ "lumi-green-pasta": {
+  "w": 1067,
+  "h": 1600,
+  "color": "#080808",
+  "widths": [
+   480,
+   720,
+   960,
+   1067
+  ],
+  "src": "Photography/5 Luminosa/green pasta.webp",
+  "mtime": 1796709361581.3513,
+  "cutout": false
+ },
+ "lumi-spread": {
+  "w": 1200,
+  "h": 800,
+  "color": "#080808",
+  "widths": [
+   480,
+   720,
+   960,
+   1200
+  ],
+  "src": "Photography/5 Luminosa/spread cebulka.webp",
+  "mtime": 1796709355325.351,
+  "cutout": false
+ },
+ "lumi-server": {
+  "w": 1392,
+  "h": 1600,
+  "color": "#080808",
+  "widths": [
+   480,
+   720,
+   960,
+   1392
+  ],
+  "src": "Photography/5 Luminosa/server.webp",
+  "mtime": 1796709361605.3513,
+  "cutout": false
+ },
+ "lumi-semifreddo": {
+  "w": 1600,
+  "h": 1067,
+  "color": "#080808",
+  "widths": [
+   480,
+   720,
+   960,
+   1600
+  ],
+  "src": "Photography/5 Luminosa/semifreddo.webp",
+  "mtime": 1796709362245.3513,
+  "cutout": false
+ },
+ "lumi-guests": {
+  "w": 1600,
+  "h": 1316,
+  "color": "#080808",
+  "widths": [
+   480,
+   720,
+   960,
+   1600
+  ],
+  "src": "Photography/5 Luminosa/dining guests.webp",
+  "mtime": 1796709362929.3516,
+  "cutout": false
+ },
+ "roof-horizon": {
+  "w": 4000,
+  "h": 2006,
+  "color": "#f8f8e8",
+  "widths": [
+   480,
+   720,
+   960,
+   1600
+  ],
+  "src": "Photography/6 Rooftop Bar/rooftop horizon.webp",
+  "mtime": 1796709364285.3516,
+  "cutout": false
+ },
+ "lumi-kitchen": {
+  "w": 1600,
+  "h": 1067,
+  "color": "#080808",
+  "widths": [
+   480,
+   720,
+   960,
+   1600
+  ],
+  "src": "Photography/5 Luminosa/kitchen shot.webp",
+  "mtime": 1796709362625.3516,
+  "cutout": false
+ },
+ "lumi-iconic": {
+  "w": 1067,
+  "h": 1600,
+  "color": "#080808",
+  "widths": [
+   480,
+   720,
+   960,
+   1067
+  ],
+  "src": "Photography/5 Luminosa/cebulka iconic.webp",
+  "mtime": 1796709362613.3516,
+  "cutout": false
+ },
+ "roof-sunset": {
+  "w": 3000,
+  "h": 2000,
+  "color": "#f8f8f8",
+  "widths": [
+   480,
+   720,
+   960,
+   1600
+  ],
+  "src": "Photography/6 Rooftop Bar/friends at sunset.webp",
+  "mtime": 1796709364009.3516,
+  "cutout": false
+ },
+ "roof-patio3": {
+  "w": 3000,
+  "h": 2000,
+  "color": "#f8e8c8",
+  "widths": [
+   480,
+   720,
+   960,
+   1600
+  ],
+  "src": "Photography/6 Rooftop Bar/patio 3.webp",
+  "mtime": 1796709355761.3513,
+  "cutout": false
+ },
+ "roof-patio2": {
+  "w": 3000,
+  "h": 1997,
+  "color": "#e8e8d8",
+  "widths": [
+   480,
+   720,
+   960,
+   1600
+  ],
+  "src": "Photography/6 Rooftop Bar/patio 2 a.webp",
+  "mtime": 1796709364201.3516,
+  "cutout": false
+ },
+ "roof-patio1": {
+  "w": 3000,
+  "h": 2008,
+  "color": "#b8c8d8",
+  "widths": [
+   480,
+   720,
+   960,
+   1600
+  ],
+  "src": "Photography/6 Rooftop Bar/patio 1.webp",
+  "mtime": 1796709355837.3513,
+  "cutout": false
+ },
+ "roof-wwnc": {
+  "w": 2400,
+  "h": 1910,
+  "color": "#686868",
+  "widths": [
+   480,
+   720,
+   960,
+   1600
+  ],
+  "src": "Photography/6 Rooftop Bar/wwnc rehearsal.webp",
+  "mtime": 1796709364909.3516,
+  "cutout": false
+ },
+ "roof-night": {
+  "w": 3000,
+  "h": 2000,
+  "color": "#080808",
+  "widths": [
+   480,
+   720,
+   960,
+   1600
+  ],
+  "src": "Photography/6 Rooftop Bar/rooftop interior night.webp",
+  "mtime": 1796709356137.3513,
+  "cutout": false
+ },
+ "roof-jimmie": {
+  "w": 1476,
+  "h": 1920,
+  "color": "#383838",
+  "widths": [
+   480,
+   720,
+   960,
+   1476
+  ],
+  "src": "Photography/6 Rooftop Bar/jimmy rodgers.webp",
+  "mtime": 1796709364805.3516,
+  "cutout": false
+ },
+ "roof-star": {
+  "w": 2400,
+  "h": 1597,
+  "color": "#e8e8e8",
+  "widths": [
+   480,
+   720,
+   960,
+   1600
+  ],
+  "src": "Photography/6 Rooftop Bar/star from rooftop.webp",
+  "mtime": 1796709366057.3516,
+  "cutout": false
+ },
+ "roof-drinks": {
+  "w": 2002,
+  "h": 3000,
+  "color": "#f8e8c8",
+  "widths": [
+   480,
+   720,
+   960,
+   1600
+  ],
+  "src": "Photography/6 Rooftop Bar/kayla.webp",
+  "mtime": 1796709365229.3516,
+  "cutout": false
+ },
+ "roof-bar": {
+  "w": 3000,
+  "h": 1984,
+  "color": "#080808",
+  "widths": [
+   480,
+   720,
+   960,
+   1600
+  ],
+  "src": "Photography/6 Rooftop Bar/bar face.webp",
+  "mtime": 1796709365933.3516,
+  "cutout": false
+ },
+ "roof-dusk": {
+  "w": 3000,
+  "h": 1399,
+  "color": "#f8f8f8",
+  "widths": [
+   480,
+   720,
+   960,
+   1600
+  ],
+  "src": "Photography/6 Rooftop Bar/sunset.webp",
+  "mtime": 1796709366677.3516,
+  "cutout": false
+ },
+ "caffe-bacon": {
+  "w": 1000,
+  "h": 1500,
+  "color": "#381808",
+  "widths": [
+   480,
+   720,
+   960,
+   1000
+  ],
+  "src": "Photography/7 Rooftop Caffe/bacon.webp",
+  "mtime": 1796709367353.3516,
+  "cutout": false
+ },
+ "caffe-muffins": {
+  "w": 1000,
+  "h": 1500,
+  "color": "#180808",
+  "widths": [
+   480,
+   720,
+   960,
+   1000
+  ],
+  "src": "Photography/7 Rooftop Caffe/muffins.webp",
+  "mtime": 1796709367481.3516,
+  "cutout": false
+ },
+ "caffe-overlook": {
+  "w": 1500,
+  "h": 998,
+  "color": "#f8f8e8",
+  "widths": [
+   480,
+   720,
+   960,
+   1500
+  ],
+  "src": "Photography/7 Rooftop Caffe/caffe couple overlook.webp",
+  "mtime": 1796709366805.3516,
+  "cutout": false
+ },
+ "caffe-granola": {
+  "w": 1920,
+  "h": 1277,
+  "color": "#a88868",
+  "widths": [
+   480,
+   720,
+   960,
+   1600
+  ],
+  "src": "Photography/7 Rooftop Caffe/caffe granola spoon.webp",
+  "mtime": 1796709368029.3516,
+  "cutout": false
+ },
+ "caffe-couple": {
+  "w": 1000,
+  "h": 1503,
+  "color": "#c8d8e8",
+  "widths": [
+   480,
+   720,
+   960,
+   1000
+  ],
+  "src": "Photography/7 Rooftop Caffe/caffe couple together.webp",
+  "mtime": 1796709367205.3516,
+  "cutout": false
+ },
+ "caffe-pour": {
+  "w": 1000,
+  "h": 1766,
+  "color": "#e8e8e8",
+  "widths": [
+   480,
+   720,
+   960,
+   1000
+  ],
+  "src": "Photography/7 Rooftop Caffe/coffee pour.webp",
+  "mtime": 1796709368157.3516,
+  "cutout": false
+ },
+ "caffe-spread": {
+  "w": 1920,
+  "h": 1277,
+  "color": "#488868",
+  "widths": [
+   480,
+   720,
+   960,
+   1600
+  ],
+  "src": "Photography/7 Rooftop Caffe/caffe spread.webp",
+  "mtime": 1796709368865.3516,
+  "cutout": false
+ },
+ "caffe-iced": {
+  "w": 1000,
+  "h": 1500,
+  "color": "#080808",
+  "widths": [
+   480,
+   720,
+   960,
+   1000
+  ],
+  "src": "Photography/7 Rooftop Caffe/iced coffee.webp",
+  "mtime": 1796709369209.3516,
+  "cutout": false
+ },
+ "caffe-popup": {
+  "w": 800,
+  "h": 1200,
+  "color": "#281808",
+  "widths": [
+   480,
+   720,
+   800
+  ],
+  "src": "_2027 Edits/Breakfast for popup.avif",
+  "mtime": 1796709321885.35,
+  "cutout": false
+ },
+ "caffe-sunrise": {
+  "w": 1500,
+  "h": 1500,
+  "color": "#f8f8f8",
+  "widths": [
+   480,
+   720,
+   960,
+   1500
+  ],
+  "src": "Photography/7 Rooftop Caffe/sunrise.webp",
+  "mtime": 1796709369117.3516,
+  "cutout": false
+ },
+ "rrs-hero": {
+  "w": 3000,
+  "h": 2188,
+  "color": "#080808",
+  "widths": [
+   480,
+   720,
+   960,
+   1600
+  ],
+  "src": "Photography/8 Red Ribbon Society/RRS Hero New.webp",
+  "mtime": 1796709369665.3518,
+  "cutout": false
+ },
+ "rrs-hallway": {
+  "w": 3000,
+  "h": 2000,
+  "color": "#180808",
+  "widths": [
+   480,
+   720,
+   960,
+   1600
+  ],
+  "src": "Photography/8 Red Ribbon Society/hallway.webp",
+  "mtime": 1796709369965.3518,
+  "cutout": false
+ },
+ "rrs-descent": {
+  "w": 1600,
+  "h": 902,
+  "color": "#180808",
+  "widths": [
+   480,
+   720,
+   960,
+   1600
+  ],
+  "src": "Photography/8 Red Ribbon Society/RRS Descent 2.webp",
+  "mtime": 1796709370313.3518,
+  "cutout": false
+ },
+ "rrs-bar": {
+  "w": 3000,
+  "h": 1720,
+  "color": "#080808",
+  "widths": [
+   480,
+   720,
+   960,
+   1600
+  ],
+  "src": "Photography/8 Red Ribbon Society/bar setup.webp",
+  "mtime": 1796709370601.3518,
+  "cutout": false
+ },
+ "rrs-hero-m": {
+  "w": 1739,
+  "h": 2195,
+  "color": "#080808",
+  "widths": [
+   480,
+   720,
+   960,
+   1600
+  ],
+  "src": "Photography/8 Red Ribbon Society/rrs hero mobile.webp",
+  "mtime": 1796709369805.3518,
+  "cutout": false
+ },
+ "rrs-cocktail": {
+  "w": 1333,
+  "h": 2000,
+  "color": "#080808",
+  "widths": [
+   480,
+   720,
+   960,
+   1333
+  ],
+  "src": "Photography/8 Red Ribbon Society/red cocktail.webp",
+  "mtime": 1796709371061.3518,
+  "cutout": false
+ },
+ "rrs-pour": {
+  "w": 1333,
+  "h": 2000,
+  "color": "#080808",
+  "widths": [
+   480,
+   720,
+   960,
+   1333
+  ],
+  "src": "Photography/8 Red Ribbon Society/pour.webp",
+  "mtime": 1796709370669.3518,
+  "cutout": false
+ },
+ "rrs-light": {
+  "w": 1333,
+  "h": 2000,
+  "color": "#180808",
+  "widths": [
+   480,
+   720,
+   960,
+   1333
+  ],
+  "src": "Photography/8 Red Ribbon Society/light fixture.webp",
+  "mtime": 1796709371337.3518,
+  "cutout": false
+ },
+ "rrs-tray": {
+  "w": 1333,
+  "h": 2000,
+  "color": "#380808",
+  "widths": [
+   480,
+   720,
+   960,
+   1333
+  ],
+  "src": "Photography/8 Red Ribbon Society/tray.webp",
+  "mtime": 1796709371401.3518,
+  "cutout": false
+ },
+ "rrs-events": {
+  "w": 2000,
+  "h": 1000,
+  "color": "#181808",
+  "widths": [
+   480,
+   720,
+   960,
+   1600
+  ],
+  "src": "Photography/8 Red Ribbon Society/rrs events 2.webp",
+  "mtime": 1796709388225.3523,
+  "cutout": false
+ },
+ "rrs-lounge": {
+  "w": 3000,
+  "h": 2000,
+  "color": "#080808",
+  "widths": [
+   480,
+   720,
+   960,
+   1600
+  ],
+  "src": "Photography/8 Red Ribbon Society/lounge.webp",
+  "mtime": 1796709391557.3525,
+  "cutout": false
+ },
+ "rrs-stairs": {
+  "w": 1400,
+  "h": 924,
+  "color": "#080808",
+  "widths": [
+   480,
+   720,
+   960,
+   1400
+  ],
+  "src": "Photography/8 Red Ribbon Society/stairs 1.webp",
+  "mtime": 1796709391293.3525,
+  "cutout": false
+ },
+ "gather-hero": {
+  "w": 3000,
+  "h": 1687,
+  "color": "#080808",
+  "widths": [
+   480,
+   720,
+   960,
+   1600
+  ],
+  "src": "Photography/9 - Gather/gather hero.webp",
+  "mtime": 1796709392321.3525,
+  "cutout": false
+ },
+ "gather-wedding": {
+  "w": 3000,
+  "h": 1996,
+  "color": "#e8e8e8",
+  "widths": [
+   480,
+   720,
+   960,
+   1600
+  ],
+  "src": "Photography/9 - Gather/wedding.webp",
+  "mtime": 1796709392969.3525,
+  "cutout": false
+ },
+ "gather-retreat": {
+  "w": 2333,
+  "h": 3500,
+  "color": "#181818",
+  "widths": [
+   480,
+   720,
+   960,
+   1600
+  ],
+  "src": "Photography/9 - Gather/team retreat.webp",
+  "mtime": 1796709392809.3525,
+  "cutout": false
+ },
+ "gather-dinner": {
+  "w": 1067,
+  "h": 1600,
+  "color": "#080808",
+  "widths": [
+   480,
+   720,
+   960,
+   1067
+  ],
+  "src": "Photography/9 - Gather/luminosa dining.webp",
+  "mtime": 1796709393181.3525,
+  "cutout": false
+ },
+ "gather-meeting": {
+  "w": 2333,
+  "h": 3500,
+  "color": "#382818",
+  "widths": [
+   480,
+   720,
+   960,
+   1600
+  ],
+  "src": "Photography/9 - Gather/corporate meeting.webp",
+  "mtime": 1796709392369.3525,
+  "cutout": false
+ },
+ "space-broadcast": {
+  "w": 3000,
+  "h": 1996,
+  "color": "#f8f8f8",
+  "widths": [
+   480,
+   720,
+   960,
+   1600
+  ],
+  "src": "Photography/9 - Gather/_Broadcast Room/broadcast room.webp",
+  "mtime": 1796709393981.3525,
+  "cutout": false
+ },
+ "space-ironworks": {
+  "w": 2400,
+  "h": 1597,
+  "color": "#b8b8a8",
+  "widths": [
+   480,
+   720,
+   960,
+   1600
+  ],
+  "src": "Photography/9 - Gather/_Iron Works/Gather-IW-1.webp",
+  "mtime": 1796709394069.3525,
+  "cutout": false
+ },
+ "gather-social": {
+  "w": 2000,
+  "h": 3000,
+  "color": "#585858",
+  "widths": [
+   480,
+   720,
+   960,
+   1600
+  ],
+  "src": "Photography/9 - Gather/SED08266.webp",
+  "mtime": 1796709393585.3525,
+  "cutout": false
+ },
+ "space-lbjackson": {
+  "w": 3000,
+  "h": 1998,
+  "color": "#e8e8e8",
+  "widths": [
+   480,
+   720,
+   960,
+   1600
+  ],
+  "src": "Photography/9 - Gather/_LB Jackson/lb jackson conference a.webp",
+  "mtime": 1796709394901.3525,
+  "cutout": false
+ },
+ "space-ironworks-2": {
+  "w": 2400,
+  "h": 1597,
+  "color": "#b8b8a8",
+  "widths": [
+   480,
+   720,
+   960,
+   1600
+  ],
+  "src": "Photography/9 - Gather/_Iron Works/Gather-IW-4.webp",
+  "mtime": 1796709394425.3525,
+  "cutout": false
+ },
+ "space-luminosa": {
+  "w": 3157,
+  "h": 1600,
+  "color": "#180808",
+  "widths": [
+   480,
+   720,
+   960,
+   1600
+  ],
+  "src": "Photography/9 - Gather/_Luminosa/Gather-Lumi-1.webp",
+  "mtime": 1796709394957.3525,
+  "cutout": false
+ },
+ "space-apex": {
+  "w": 3000,
+  "h": 2000,
+  "color": "#080808",
+  "widths": [
+   480,
+   720,
+   960,
+   1600
+  ],
+  "src": "Photography/9 - Gather/_Luminosa Apex/Gather-LumiApex-1.webp",
+  "mtime": 1796709395145.3525,
+  "cutout": false
+ },
+ "space-rrs-2": {
+  "w": 2400,
+  "h": 1600,
+  "color": "#080808",
+  "widths": [
+   480,
+   720,
+   960,
+   1600
+  ],
+  "src": "Photography/9 - Gather/_Red Ribbon Society/Gather-RRS-3.webp",
+  "mtime": 1796709395713.3525,
+  "cutout": false
+ },
+ "space-rooftop": {
+  "w": 1400,
+  "h": 854,
+  "color": "#080808",
+  "widths": [
+   480,
+   720,
+   960,
+   1400
+  ],
+  "src": "Photography/9 - Gather/_Rooftop/drone.webp",
+  "mtime": 1796709395905.3525,
+  "cutout": false
+ },
+ "space-rrs": {
+  "w": 2400,
+  "h": 1600,
+  "color": "#080808",
+  "widths": [
+   480,
+   720,
+   960,
+   1600
+  ],
+  "src": "Photography/9 - Gather/_Red Ribbon Society/Gather-RRS-1.webp",
+  "mtime": 1796709395673.3525,
+  "cutout": false
+ },
+ "offer-winter": {
+  "w": 1800,
+  "h": 1200,
+  "color": "#686888",
+  "widths": [
+   480,
+   720,
+   960,
+   1600
+  ],
+  "src": "Photography AVIF/Offers/Winter Escape.avif",
+  "mtime": 1796709391909.3525,
+  "cutout": false
+ },
+ "offer-fishing": {
+  "w": 3000,
+  "h": 2000,
+  "color": "#f8f8f8",
+  "widths": [
+   480,
+   720,
+   960,
+   1600
+  ],
+  "src": "Photography/10 - Special Offers/fog.webp",
+  "mtime": 1796709396885.3528,
+  "cutout": false
+ },
+ "offer-stars": {
+  "w": 1200,
+  "h": 800,
+  "color": "#080808",
+  "widths": [
+   480,
+   720,
+   960,
+   1200
+  ],
+  "src": "Photography/5 Luminosa/spread cebulka.webp",
+  "mtime": 1796709355325.351,
+  "cutout": false
+ },
+ "offer-fall": {
+  "w": 2400,
+  "h": 1434,
+  "color": "#080808",
+  "widths": [
+   480,
+   720,
+   960,
+   1600
+  ],
+  "src": "Photography/10 - Special Offers/pritchard fall.webp",
+  "mtime": 1796709388257.3523,
+  "cutout": false
+ },
+ "offer-hiker": {
+  "w": 2002,
+  "h": 3000,
+  "color": "#282808",
+  "widths": [
+   480,
+   720,
+   960,
+   1600
+  ],
+  "src": "Photography/10 - Special Offers/hiker.webp",
+  "mtime": 1796709396845.3528,
+  "cutout": false
+ },
+ "press-halls": {
+  "w": 2000,
+  "h": 1333,
+  "color": "#b8a888",
+  "widths": [
+   480,
+   720,
+   960,
+   1600
+  ],
+  "src": "Photography/12 - Press/press halls.webp",
+  "mtime": 1796709397769.3528,
+  "cutout": false
+ },
+ "press-hero": {
+  "w": 2000,
+  "h": 831,
+  "color": "#e8e8e8",
+  "widths": [
+   480,
+   720,
+   960,
+   1600
+  ],
+  "src": "Photography/12 - Press/Press Hero.webp",
+  "mtime": 1796709397729.3528,
+  "cutout": false
+ },
+ "lobby-desk": {
+  "w": 3000,
+  "h": 2066,
+  "color": "#783818",
+  "widths": [
+   480,
+   720,
+   960,
+   1600
+  ],
+  "src": "Photography/10 - Special Offers/lobby desk.webp",
+  "mtime": 1796709397217.3528,
+  "cutout": false
+ },
+ "access-hero": {
+  "w": 3000,
+  "h": 2000,
+  "color": "#880808",
+  "widths": [
+   480,
+   720,
+   960,
+   1600
+  ],
+  "src": "Photography/15 - Auxiliary Pages/accessibility hero.webp",
+  "mtime": 1796709398021.3528,
+  "cutout": false
+ },
+ "privacy-hero": {
+  "w": 3000,
+  "h": 1038,
+  "color": "#c8d8d8",
+  "widths": [
+   480,
+   720,
+   960,
+   1600
+  ],
+  "src": "Photography/15 - Auxiliary Pages/privacy hero.webp",
+  "mtime": 1796709398349.3528,
+  "cutout": false
+ },
+ "404-elevator": {
+  "w": 1400,
+  "h": 933,
+  "color": "#d8d8d8",
+  "widths": [
+   480,
+   720,
+   960,
+   1400
+  ],
+  "src": "Photography/404/404 elevator.webp",
+  "mtime": 1796709398825.3528,
+  "cutout": false
+ },
+ "faq-hero": {
+  "w": 4000,
+  "h": 2667,
+  "color": "#f8f8f8",
+  "widths": [
+   480,
+   720,
+   960,
+   1600
+  ],
+  "src": "Photography/14 - FAQs/Flat Iron Hotel - Shane Dawson - 1.webp",
+  "mtime": 1796709399057.3528,
+  "cutout": false
+ },
+ "404-rooftop": {
+  "w": 1400,
+  "h": 933,
+  "color": "#f8f8f8",
+  "widths": [
+   480,
+   720,
+   960,
+   1400
+  ],
+  "src": "Photography/404/404 rooftop.webp",
+  "mtime": 1796709388673.3523,
+  "cutout": false
+ },
+ "404-boiler": {
+  "w": 1400,
+  "h": 1133,
+  "color": "#b8a898",
+  "widths": [
+   480,
+   720,
+   960,
+   1400
+  ],
+  "src": "Photography/404/404 boiler.webp",
+  "mtime": 1796709388145.3523,
+  "cutout": false
+ },
+ "404-pasta": {
+  "w": 933,
+  "h": 1400,
+  "color": "#585828",
+  "widths": [
+   480,
+   720,
+   933
+  ],
+  "src": "Photography/404/404 pasta.webp",
+  "mtime": 1796709399437.3528,
+  "cutout": false
+ },
+ "hist-towers": {
+  "w": 864,
+  "h": 672,
+  "color": "#f8e8d8",
+  "widths": [
+   480,
+   720,
+   864
+  ],
+  "src": "Photography/3 Hotel and History/flat iron radio towers.webp",
+  "mtime": 1796709400317.3528,
+  "cutout": false
+ },
+ "hist-skyline": {
+  "w": 1600,
+  "h": 1085,
+  "color": "#b8b898",
+  "widths": [
+   480,
+   720,
+   960,
+   1600
+  ],
+  "src": "Photography/3 Hotel and History/antique asheville skyline 1.webp",
+  "mtime": 1796709399925.3528,
+  "cutout": false
+ },
+ "hist-elevator": {
+  "w": 1800,
+  "h": 1301,
+  "color": "#c8c8c8",
+  "widths": [
+   480,
+   720,
+   960,
+   1600
+  ],
+  "src": "Photography/3 Hotel and History/old interior elevator.webp",
+  "mtime": 1796709388661.3523,
+  "cutout": false
+ },
+ "hist-wwnc": {
+  "w": 600,
+  "h": 469,
+  "color": "#080808",
+  "widths": [
+   480,
+   600
+  ],
+  "src": "Photography/3 Hotel and History/wwnc studio.webp",
+  "mtime": 1796709388665.3523,
+  "cutout": false
+ },
+ "hist-postcard": {
+  "w": 2500,
+  "h": 1922,
+  "color": "#88c8d8",
+  "widths": [
+   480,
+   720,
+   960,
+   1600
+  ],
+  "src": "Photography/3 Hotel and History/flat iron postcard horizontal.webp",
+  "mtime": 1796709400285.3528,
+  "cutout": false
+ },
+ "hist-lobby": {
+  "w": 1800,
+  "h": 1293,
+  "color": "#f8f8f8",
+  "widths": [
+   480,
+   720,
+   960,
+   1600
+  ],
+  "src": "Photography/3 Hotel and History/old interior lobby.webp",
+  "mtime": 1796709400917.3528,
+  "cutout": false
+ },
+ "hist-opening": {
+  "w": 3000,
+  "h": 1720,
+  "color": "#080808",
+  "widths": [
+   480,
+   720,
+   960,
+   1600
+  ],
+  "src": "Photography/3 Hotel and History/May2024_Flat-Iron_Andrew-Cebulka-19536.webp",
+  "mtime": 1796709401301.3528,
+  "cutout": false
+ },
+ "gal-hotel-1": {
+  "w": 1200,
+  "h": 1800,
+  "color": "#a88868",
+  "widths": [
+   480,
+   720,
+   960,
+   1200
+  ],
+  "src": "Photography/13 - Gallery/Hotel/Gallery_Hotel-1.webp",
+  "mtime": 1796709401769.3528,
+  "cutout": false
+ },
+ "hist-rendering": {
+  "w": 1796,
+  "h": 2843,
+  "color": "#d8d8d8",
+  "widths": [
+   480,
+   720,
+   960,
+   1600
+  ],
+  "src": "Photography/3 Hotel and History/albert wirth rendering.webp",
+  "mtime": 1796709399689.3528,
+  "cutout": false
+ },
+ "gal-hotel-2": {
+  "w": 1200,
+  "h": 1800,
+  "color": "#f8f8f8",
+  "widths": [
+   480,
+   720,
+   960,
+   1200
+  ],
+  "src": "Photography/13 - Gallery/Hotel/Gallery_Hotel-2.webp",
+  "mtime": 1796709402257.3528,
+  "cutout": false
+ },
+ "gal-hotel-3": {
+  "w": 1200,
+  "h": 1800,
+  "color": "#785848",
+  "widths": [
+   480,
+   720,
+   960,
+   1200
+  ],
+  "src": "Photography/13 - Gallery/Hotel/Gallery_Hotel-3.webp",
+  "mtime": 1796709402437.3528,
+  "cutout": false
+ },
+ "gal-hotel-4": {
+  "w": 1200,
+  "h": 1800,
+  "color": "#180808",
+  "widths": [
+   480,
+   720,
+   960,
+   1200
+  ],
+  "src": "Photography/13 - Gallery/Hotel/Gallery_Hotel-4.webp",
+  "mtime": 1796709402737.3528,
+  "cutout": false
+ },
+ "hist-hallway": {
+  "w": 1600,
+  "h": 2400,
+  "color": "#e8d8c8",
+  "widths": [
+   480,
+   720,
+   960,
+   1600
+  ],
+  "src": "Photography/3 Hotel and History/flat iron folks hallway.webp",
+  "mtime": 1796709401765.3528,
+  "cutout": false
+ },
+ "gal-hotel-5": {
+  "w": 1200,
+  "h": 1800,
+  "color": "#484858",
+  "widths": [
+   480,
+   720,
+   960,
+   1200
+  ],
+  "src": "Photography/13 - Gallery/Hotel/Gallery_Hotel-5.webp",
+  "mtime": 1796709403021.3528,
+  "cutout": false
+ },
+ "gal-hotel-6": {
+  "w": 1200,
+  "h": 1800,
+  "color": "#080808",
+  "widths": [
+   480,
+   720,
+   960,
+   1200
+  ],
+  "src": "Photography/13 - Gallery/Hotel/Gallery_Hotel-6.webp",
+  "mtime": 1796709403273.3528,
+  "cutout": false
+ },
+ "gal-hotel-7": {
+  "w": 1200,
+  "h": 1800,
+  "color": "#080808",
+  "widths": [
+   480,
+   720,
+   960,
+   1200
+  ],
+  "src": "Photography/13 - Gallery/Hotel/Gallery_Hotel-7.webp",
+  "mtime": 1796709388729.3523,
+  "cutout": false
+ },
+ "gal-hotel-10": {
+  "w": 1200,
+  "h": 1800,
+  "color": "#886848",
+  "widths": [
+   480,
+   720,
+   960,
+   1200
+  ],
+  "src": "Photography/13 - Gallery/Hotel/Gallery_Hotel-10.webp",
+  "mtime": 1796709423053.3535,
+  "cutout": false
+ },
+ "gal-hotel-12": {
+  "w": 1200,
+  "h": 1800,
+  "color": "#080808",
+  "widths": [
+   480,
+   720,
+   960,
+   1200
+  ],
+  "src": "Photography/13 - Gallery/Hotel/Gallery_Hotel-12.webp",
+  "mtime": 1796709422717.3535,
+  "cutout": false
+ },
+ "gal-hotel-9": {
+  "w": 1200,
+  "h": 1800,
+  "color": "#f8f8f8",
+  "widths": [
+   480,
+   720,
+   960,
+   1200
+  ],
+  "src": "Photography/13 - Gallery/Hotel/Gallery_Hotel-9.webp",
+  "mtime": 1796709403473.353,
+  "cutout": false
+ },
+ "gal-hotel-13": {
+  "w": 1200,
+  "h": 1800,
+  "color": "#080808",
+  "widths": [
+   480,
+   720,
+   960,
+   1200
+  ],
+  "src": "Photography/13 - Gallery/Hotel/Gallery_Hotel-13.webp",
+  "mtime": 1796709423489.3535,
+  "cutout": false
+ },
+ "gal-fb-2": {
+  "w": 1200,
+  "h": 1800,
+  "color": "#080808",
+  "widths": [
+   480,
+   720,
+   960,
+   1200
+  ],
+  "src": "Photography/13 - Gallery/FB/Gallery_FB-2.webp",
+  "mtime": 1796709419497.3535,
+  "cutout": false
+ },
+ "gal-fb-1": {
+  "w": 1200,
+  "h": 1800,
+  "color": "#c8d8e8",
+  "widths": [
+   480,
+   720,
+   960,
+   1200
+  ],
+  "src": "Photography/13 - Gallery/FB/Gallery_FB-1.webp",
+  "mtime": 1796709419537.3535,
+  "cutout": false
+ },
+ "gal-fb-5": {
+  "w": 1200,
+  "h": 1800,
+  "color": "#080808",
+  "widths": [
+   480,
+   720,
+   960,
+   1200
+  ],
+  "src": "Photography/13 - Gallery/FB/Gallery_FB-5.webp",
+  "mtime": 1796709419365.3535,
+  "cutout": false
+ },
+ "gal-fb-3": {
+  "w": 1200,
+  "h": 1800,
+  "color": "#280808",
+  "widths": [
+   480,
+   720,
+   960,
+   1200
+  ],
+  "src": "Photography/13 - Gallery/FB/Gallery_FB-3.webp",
+  "mtime": 1796709423357.3535,
+  "cutout": false
+ },
+ "gal-fb-6": {
+  "w": 1200,
+  "h": 1800,
+  "color": "#080808",
+  "widths": [
+   480,
+   720,
+   960,
+   1200
+  ],
+  "src": "Photography/13 - Gallery/FB/Gallery_FB-6.webp",
+  "mtime": 1796709419425.3535,
+  "cutout": false
+ },
+ "gal-fb-9": {
+  "w": 1200,
+  "h": 1800,
+  "color": "#180808",
+  "widths": [
+   480,
+   720,
+   960,
+   1200
+  ],
+  "src": "Photography/13 - Gallery/FB/Gallery_FB-9.webp",
+  "mtime": 1796709424033.3538,
+  "cutout": false
+ },
+ "gal-fb-8": {
+  "w": 1200,
+  "h": 1800,
+  "color": "#080808",
+  "widths": [
+   480,
+   720,
+   960,
+   1200
+  ],
+  "src": "Photography/13 - Gallery/FB/Gallery_FB-8.webp",
+  "mtime": 1796709423741.3535,
+  "cutout": false
+ },
+ "gal-fb-10": {
+  "w": 1200,
+  "h": 1800,
+  "color": "#080808",
+  "widths": [
+   480,
+   720,
+   960,
+   1200
+  ],
+  "src": "Photography/13 - Gallery/FB/Gallery_FB-10.webp",
+  "mtime": 1796709424133.3538,
+  "cutout": false
+ },
+ "gal-fb-11": {
+  "w": 1200,
+  "h": 1800,
+  "color": "#080808",
+  "widths": [
+   480,
+   720,
+   960,
+   1200
+  ],
+  "src": "Photography/13 - Gallery/FB/Gallery_FB-11.webp",
+  "mtime": 1796709419737.3535,
+  "cutout": false
+ },
+ "gal-asheville-1": {
+  "w": 1200,
+  "h": 1800,
+  "color": "#f8f8f8",
+  "widths": [
+   480,
+   720,
+   960,
+   1200
+  ],
+  "src": "Photography/13 - Gallery/Asheville/Gallery_Asheville-1.webp",
+  "mtime": 1796709424461.3538,
+  "cutout": false
+ },
+ "gal-asheville-2": {
+  "w": 1200,
+  "h": 1800,
+  "color": "#181808",
+  "widths": [
+   480,
+   720,
+   960,
+   1200
+  ],
+  "src": "Photography/13 - Gallery/Asheville/Gallery_Asheville-2.webp",
+  "mtime": 1796709424821.3538,
+  "cutout": false
+ },
+ "gal-asheville-3": {
+  "w": 1200,
+  "h": 1800,
+  "color": "#d8d8c8",
+  "widths": [
+   480,
+   720,
+   960,
+   1200
+  ],
+  "src": "Photography/13 - Gallery/Asheville/Gallery_Asheville-3.webp",
+  "mtime": 1796709424981.3538,
+  "cutout": false
+ },
+ "gal-asheville-6": {
+  "w": 800,
+  "h": 1200,
+  "color": "#080808",
+  "widths": [
+   480,
+   720,
+   800
+  ],
+  "src": "Photography/13 - Gallery/Asheville/Gallery_Asheville-6.webp",
+  "mtime": 1796709425881.3538,
+  "cutout": false
+ },
+ "gal-asheville-4": {
+  "w": 1200,
+  "h": 1800,
+  "color": "#f8f8f8",
+  "widths": [
+   480,
+   720,
+   960,
+   1200
+  ],
+  "src": "Photography/13 - Gallery/Asheville/Gallery_Asheville-4.webp",
+  "mtime": 1796709425281.3538,
+  "cutout": false
+ },
+ "gal-asheville-5": {
+  "w": 1200,
+  "h": 1800,
+  "color": "#c8d8d8",
+  "widths": [
+   480,
+   720,
+   960,
+   1200
+  ],
+  "src": "Photography/13 - Gallery/Asheville/Gallery_Asheville-5.webp",
+  "mtime": 1796709425561.3538,
+  "cutout": false
+ },
+ "gal-asheville-9": {
+  "w": 1200,
+  "h": 1800,
+  "color": "#483828",
+  "widths": [
+   480,
+   720,
+   960,
+   1200
+  ],
+  "src": "Photography/13 - Gallery/Asheville/Gallery_Asheville-9.webp",
+  "mtime": 1796709425865.3538,
+  "cutout": false
+ },
+ "g-piano": {
+  "w": 800,
+  "h": 519,
+  "color": "#785838",
+  "widths": [
+   480,
+   720,
+   800
+  ],
+  "src": "Photography/2 1926/webps/1926-piano.webp",
+  "mtime": 1796709426749.3538,
+  "cutout": false
+ },
+ "gal-asheville-11": {
+  "w": 1200,
+  "h": 1800,
+  "color": "#986858",
+  "widths": [
+   480,
+   720,
+   960,
+   1200
+  ],
+  "src": "Photography/13 - Gallery/Asheville/Gallery_Asheville-11.webp",
+  "mtime": 1796709426233.3538,
+  "cutout": false
+ },
+ "g-caffe": {
+  "w": 532,
+  "h": 800,
+  "color": "#b8b8b8",
+  "widths": [
+   480,
+   532
+  ],
+  "src": "Photography/2 1926/webps/1926-caffe.webp",
+  "mtime": 1796709427393.3538,
+  "cutout": false
+ },
+ "gal-asheville-12": {
+  "w": 1200,
+  "h": 1800,
+  "color": "#181818",
+  "widths": [
+   480,
+   720,
+   960,
+   1200
+  ],
+  "src": "Photography/13 - Gallery/Asheville/Gallery_Asheville-12.webp",
+  "mtime": 1796709419825.3535,
+  "cutout": false
+ },
+ "g-rooftop": {
+  "w": 800,
+  "h": 534,
+  "color": "#c8c8c8",
+  "widths": [
+   480,
+   720,
+   800
+  ],
+  "src": "Photography/2 1926/webps/1926-rooftop.webp",
+  "mtime": 1796709427689.3538,
+  "cutout": false
+ },
+ "gal-asheville-15": {
+  "w": 1600,
+  "h": 2400,
+  "color": "#f8f8f8",
+  "widths": [
+   480,
+   720,
+   960,
+   1600
+  ],
+  "src": "Photography/13 - Gallery/Asheville/Gallery_Asheville-15.webp",
+  "mtime": 1796709426701.3538,
+  "cutout": false
+ },
+ "g-the-boys": {
+  "w": 1000,
+  "h": 593,
+  "color": "#181818",
+  "widths": [
+   480,
+   720,
+   960,
+   1000
+  ],
+  "src": "Photography/2 1926/webps/1926-the boys.webp",
+  "mtime": 1796709428073.3538,
+  "cutout": false
+ },
+ "g-brunch": {
+  "w": 600,
+  "h": 400,
+  "color": "#a89888",
+  "widths": [
+   480,
+   600
+  ],
+  "src": "Photography/2 1926/webps/1926-brunch.webp",
+  "mtime": 1796709428273.3538,
+  "cutout": false
+ },
+ "g-lobby": {
+  "w": 1000,
+  "h": 672,
+  "color": "#180808",
+  "widths": [
+   480,
+   720,
+   960,
+   1000
+  ],
+  "src": "Photography/2 1926/webps/1926-lobby.webp",
+  "mtime": 1796709427545.3538,
+  "cutout": false
+ },
+ "g-iron-on-bed": {
+  "w": 667,
+  "h": 1000,
+  "color": "#887868",
+  "widths": [
+   480,
+   667
+  ],
+  "src": "Photography/2 1926/webps/1926-iron on bed.webp",
+  "mtime": 1796709428457.3538,
+  "cutout": false
+ },
+ "g-lemon": {
+  "w": 667,
+  "h": 1000,
+  "color": "#181818",
+  "widths": [
+   480,
+   667
+  ],
+  "src": "Photography/2 1926/webps/1926-lemon.webp",
+  "mtime": 1796709429009.3538,
+  "cutout": false
+ },
+ "g-graham": {
+  "w": 800,
+  "h": 592,
+  "color": "#988878",
+  "widths": [
+   480,
+   720,
+   800
+  ],
+  "src": "Photography/2 1926/webps/1926-graham.webp",
+  "mtime": 1796709419901.3535,
+  "cutout": false
+ },
+ "g-drums": {
+  "w": 667,
+  "h": 1000,
+  "color": "#886858",
+  "widths": [
+   480,
+   667
+  ],
+  "src": "Photography/2 1926/webps/1926-drums.webp",
+  "mtime": 1796709429037.3538,
+  "cutout": false
+ },
+ "g-ribbon": {
+  "w": 800,
+  "h": 638,
+  "color": "#181818",
+  "widths": [
+   480,
+   720,
+   800
+  ],
+  "src": "Photography/2 1926/webps/1926-ribbon.webp",
+  "mtime": 1796709429477.3538,
+  "cutout": false
+ },
+ "cut-stamp": {
+  "w": 311,
+  "h": 800,
+  "color": "#080808",
+  "widths": [
+   311
+  ],
+  "src": "Cutouts/iron stamp 2.webp",
+  "mtime": 1796709431701.354,
+  "cutout": true
+ },
+ "g-apex": {
+  "w": 800,
+  "h": 533,
+  "color": "#282828",
+  "widths": [
+   480,
+   720,
+   800
+  ],
+  "src": "Photography/2 1926/webps/1926-apex.avif",
+  "mtime": 1796709430157.3538,
+  "cutout": false
+ },
+ "g-alley": {
+  "w": 667,
+  "h": 1000,
+  "color": "#282818",
+  "widths": [
+   480,
+   667
+  ],
+  "src": "Photography/2 1926/webps/1926-alley.avif",
+  "mtime": 1796709430457.3538,
+  "cutout": false
+ },
+ "g-star": {
+  "w": 667,
+  "h": 1000,
+  "color": "#b8b8b8",
+  "widths": [
+   480,
+   667
+  ],
+  "src": "Photography/2 1926/webps/1926-star.webp",
+  "mtime": 1796709429737.3538,
+  "cutout": false
+ },
+ "cut-iron": {
+  "w": 604,
+  "h": 800,
+  "color": "#282828",
+  "widths": [
+   480,
+   604
+  ],
+  "src": "Cutouts/FI Graphic-iron sculpture.webp",
+  "mtime": 1796709431677.354,
+  "cutout": true
+ },
+ "cut-iced": {
+  "w": 243,
+  "h": 800,
+  "color": "#080808",
+  "widths": [
+   243
+  ],
+  "src": "Cutouts/FI Graphic-iced coffee.webp",
+  "mtime": 1796709432521.354,
+  "cutout": true
+ },
+ "cut-lemon": {
+  "w": 600,
+  "h": 617,
+  "color": "#080808",
+  "widths": [
+   480,
+   600
+  ],
+  "src": "Cutouts/FI Graphic-lemon pizza cutout.webp",
+  "mtime": 1796709431909.354,
+  "cutout": true
+ },
+ "cut-meetcute": {
+  "w": 467,
+  "h": 800,
+  "color": "#380808",
+  "widths": [
+   467
+  ],
+  "src": "Cutouts/FI Graphic-meet cute.webp",
+  "mtime": 1796709433049.354,
+  "cutout": true
+ },
+ "cut-olives": {
+  "w": 481,
+  "h": 800,
+  "color": "#481828",
+  "widths": [
+   480,
+   481
+  ],
+  "src": "Cutouts/FI Graphic-drink olives.webp",
+  "mtime": 1796709432397.354,
+  "cutout": true
+ },
+ "cut-star": {
+  "w": 958,
+  "h": 800,
+  "color": "#a89898",
+  "widths": [
+   480,
+   800
+  ],
+  "src": "Cutouts/FI Graphic-star.webp",
+  "mtime": 1796709433441.354,
+  "cutout": true
+ },
+ "og-default": {
+  "w": 1200,
+  "h": 630,
+  "color": "#f8f8f8",
+  "widths": [],
+  "src": "Photography/SEO/The Flat Iron Hotel social.jpg",
+  "mtime": 1796709434817.354,
+  "og": true
+ },
+ "cut-sign": {
+  "w": 600,
+  "h": 320,
+  "color": "#b89888",
+  "widths": [
+   480,
+   600
+  ],
+  "src": "Cutouts/sign.webp",
+  "mtime": 1796709434637.354,
+  "cutout": true
+ },
+ "cut-dogwood": {
+  "w": 800,
+  "h": 475,
+  "color": "#e8e8e8",
+  "widths": [
+   480,
+   800
+  ],
+  "src": "Cutouts/dogwood.webp",
+  "mtime": 1796709433677.354,
+  "cutout": true
+ },
+ "cut-dial": {
+  "w": 800,
+  "h": 514,
+  "color": "#382818",
+  "widths": [
+   480,
+   800
+  ],
+  "src": "Cutouts/Elevator Dial.webp",
+  "mtime": 1796709434069.354,
+  "cutout": true
+ }
+}

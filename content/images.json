@@ -1,0 +1,797 @@
+{
+ "hero-home": {
+  "src": "_2027 Edits/Apex Hero Autumn.avif",
+  "alt": "The Flat Iron Hotel seen from the street, framed by autumn color"
+ },
+ "home-piano": {
+  "src": "Photography/1 Home/Home-Piano.webp",
+  "alt": "The lobby, with a red Steinway piano and the historic elevators"
+ },
+ "home-lobby": {
+  "src": "Photography/1 Home/Home-Lobby.webp",
+  "alt": "A guest walks into the Flat Iron Hotel lobby"
+ },
+ "home-historic": {
+  "src": "Photography/1 Home/Home-Historic.webp",
+  "alt": "A historic photograph of the Flat Iron Building in Asheville"
+ },
+ "home-elevator": {
+  "src": "Photography/1 Home/Elevator Man.webp",
+  "alt": "An attendant operates the restored 1926 elevator"
+ },
+ "home-caffe": {
+  "src": "Photography/1 Home/Home-Caffe.webp",
+  "alt": "A sunlit breakfast spread at the Rooftop Caffé"
+ },
+ "home-caffehero": {
+  "src": "Photography/1 Home/Home-CaffeHero.webp",
+  "alt": "A couple sips coffee at the Rooftop Caffé"
+ },
+ "home-rrs": {
+  "src": "Photography/1 Home/Home-RRS.webp",
+  "alt": "Red Ribbon Society, the speakeasy beneath the hotel"
+ },
+ "home-plate": {
+  "src": "Photography/1 Home/Home-Plate.webp",
+  "alt": "A grilled vegetable plate with wine at Luminosa"
+ },
+ "home-luminosa": {
+  "src": "Photography/1 Home/Home-Luminosa.webp",
+  "alt": "Diners at Luminosa"
+ },
+ "home-facade": {
+  "src": "Photography/1 Home/Home-Facade.webp",
+  "alt": "The wedge-shaped facade of the Flat Iron Building"
+ },
+ "home-footer": {
+  "src": "Photography/1 Home/Home-Footer.webp",
+  "alt": "The Flat Iron Hotel at dusk"
+ },
+ "home-wedge": {
+  "src": "Photography/1 Home/Home-Wedge.webp",
+  "alt": "The point of the Flat Iron Building at Battery Park Avenue and Wall Street"
+ },
+ "facade-b": {
+  "src": "Photography/1 Home/Flat Iron Facade neue b.webp",
+  "alt": "The Flat Iron Hotel facade"
+ },
+ "rrs-home": {
+  "src": "Photography AVIF/Red Ribbon Society/Red Ribbon Society home.avif",
+  "alt": "A view down into the hotel speakeasy"
+ },
+ "room-apex-1": {
+  "src": "Photography/4 Rooms and Suites/Apex Suite/Flat Iron - Rooms - Apex 1 - Dony Dawson.webp",
+  "alt": "Apex King Suite, bed and lounge"
+ },
+ "room-apex-2": {
+  "src": "Photography/4 Rooms and Suites/Apex Suite/Flat Iron - Rooms - Apex 2 - Dony Dawson.webp",
+  "alt": "Apex King Suite TV and sitting area"
+ },
+ "room-apex-3": {
+  "src": "Photography/4 Rooms and Suites/Apex Suite/Flat Iron - Rooms - Apex 5 - Dony Dawson.webp",
+  "alt": "The chaise lounge in the Apex King Suite"
+ },
+ "room-apex-4": {
+  "src": "Photography/4 Rooms and Suites/Apex Suite/Flat Iron - Rooms - Apex 6 - Dony Dawson.webp",
+  "alt": "A gold iron token waits on the Apex King Suite bed"
+ },
+ "room-apex-5": {
+  "src": "Photography/4 Rooms and Suites/Apex Suite/Flat Iron - Rooms - Apex Bathroom - Dony Dawson.webp",
+  "alt": "The sunlit tiled bathroom in the Apex King Suite"
+ },
+ "room-king-1": {
+  "src": "_2027 Edits/Flat Iron - Rooms - King 1.avif",
+  "alt": "King room with bed and artwork"
+ },
+ "room-king-2": {
+  "src": "_2027 Edits/Flat Iron - Rooms - King 2.avif",
+  "alt": "King room seating"
+ },
+ "room-king-3": {
+  "src": "_2027 Edits/Flat Iron - Rooms - King 3.avif",
+  "alt": "King room detail"
+ },
+ "room-king-4": {
+  "src": "Photography/4 Rooms and Suites/King/Flat Iron - Rooms - King 5 - Shane Dawson.webp",
+  "alt": "King room TV, table, and whiskey glasses"
+ },
+ "room-king-5": {
+  "src": "Photography/4 Rooms and Suites/King/Flat Iron - Rooms - King Bathroom - Dony Dawson.webp",
+  "alt": "Bathroom in the King room"
+ },
+ "room-double-queen-1": {
+  "src": "Photography/4 Rooms and Suites/Double Queen/Flat Iron - Rooms - Double Queen 1 - Dony Dawson.webp",
+  "alt": "Two queen beds in the Double Queen room"
+ },
+ "room-double-queen-2": {
+  "src": "Photography/4 Rooms and Suites/Double Queen/Flat Iron - Rooms - Double Queen 2 - Andy Frame.webp",
+  "alt": "Writing desk in the Double Queen room"
+ },
+ "room-double-queen-3": {
+  "src": "Photography/4 Rooms and Suites/Double Queen/Flat Iron - Rooms - Double Queen 3 - Dony Dawson.webp",
+  "alt": "Double Queen room"
+ },
+ "room-double-queen-4": {
+  "src": "Photography/4 Rooms and Suites/Double Queen/Flat Iron - Rooms - Double Queen 4 - Dony Dawson.webp",
+  "alt": "Ice bucket and whiskey glasses in the Double Queen room"
+ },
+ "room-double-queen-5": {
+  "src": "Photography/4 Rooms and Suites/Double Queen/Flat Iron - Rooms - Double Queen Bathroom 1 - Dony Dawson.webp",
+  "alt": "Shower and vanity in the Double Queen room"
+ },
+ "room-premier-1": {
+  "src": "Photography/4 Rooms and Suites/Premier Suite/Flat Iron - Rooms - King Suite 1 - Dony Dawson.webp",
+  "alt": "Premier King Suite bed and artwork"
+ },
+ "room-premier-2": {
+  "src": "Photography/4 Rooms and Suites/Premier Suite/Flat Iron - Rooms - King Suite 2 - Shane Dawson.webp",
+  "alt": "Premier King Suite living room"
+ },
+ "room-premier-3": {
+  "src": "Photography/4 Rooms and Suites/Premier Suite/Flat Iron - Rooms - King Suite 3 - Dony Dawson.webp",
+  "alt": "Premier King Suite TV, table, and armoire"
+ },
+ "room-premier-4": {
+  "src": "Photography/4 Rooms and Suites/Premier Suite/Flat Iron - Rooms - King Suite 6 - Shane Dawson.webp",
+  "alt": "Premier King Suite sitting area"
+ },
+ "room-premier-5": {
+  "src": "Photography/4 Rooms and Suites/Premier Suite/Flat Iron - Rooms - King Suite Bathroom - Dony Dawson.webp",
+  "alt": "Premier King Suite bathroom"
+ },
+ "room-double-queen-suite-1": {
+  "src": "Photography/4 Rooms and Suites/Double Queen Suite/Flat Iron - Rooms - Double Queen Suite 1 - Dony Dawson.webp",
+  "alt": "Two queen beds in the Double Queen Suite"
+ },
+ "room-double-queen-suite-2": {
+  "src": "Photography/4 Rooms and Suites/Double Queen Suite/Flat Iron - Rooms - Double Queen Suite 2 - Dony Dawson.webp",
+  "alt": "Double Queen Suite lounge"
+ },
+ "room-double-queen-suite-3": {
+  "src": "Photography/4 Rooms and Suites/Double Queen Suite/Flat Iron - Rooms - Double Queen Suite 3 - Dony Dawson.webp",
+  "alt": "Double Queen Suite TV"
+ },
+ "room-double-queen-suite-4": {
+  "src": "Photography/4 Rooms and Suites/Double Queen Suite/Flat Iron - Rooms - Double Queen Suite 5 - Dony Dawson.webp",
+  "alt": "A gold flat iron token and welcome card"
+ },
+ "room-double-queen-suite-5": {
+  "src": "Photography/4 Rooms and Suites/Double Queen Suite/Flat Iron - Rooms - Double Queen Suite Bathroom - Dony Dawson.webp",
+  "alt": "Double vanity in the Double Queen Suite"
+ },
+ "room-queen-1": {
+  "src": "Photography/4 Rooms and Suites/Queen/Flat Iron - Rooms - Queen 3 - Dony Dawson.webp",
+  "alt": "Queen room"
+ },
+ "room-queen-2": {
+  "src": "Photography/4 Rooms and Suites/Queen/Flat Iron - Rooms - Queen 1 - Dony Dawson.webp",
+  "alt": "Queen room bed and artwork"
+ },
+ "room-queen-3": {
+  "src": "Photography/4 Rooms and Suites/Queen/Flat Iron - Rooms - Queen 2 - Dony Dawson.webp",
+  "alt": "Armoire in the Queen room"
+ },
+ "room-queen-4": {
+  "src": "Photography/4 Rooms and Suites/Queen/Flat Iron - Rooms - Queen Bathroom 1 - Dony Dawson.webp",
+  "alt": "Queen room bathroom"
+ },
+ "room-bunk-1": {
+  "src": "Photography/4 Rooms and Suites/Bunk Suite/Flat Iron - Rooms - Bunk 1 - Dony Dawson.webp",
+  "alt": "Two handcrafted bunks in the Bunk Suite"
+ },
+ "room-bunk-2": {
+  "src": "Photography/4 Rooms and Suites/Bunk Suite/Flat Iron - Rooms - Bunk 3 - Dony Dawson.webp",
+  "alt": "Bunk Suite beds"
+ },
+ "room-bunk-3": {
+  "src": "Photography/4 Rooms and Suites/Bunk Suite/Flat Iron - Rooms - Bunk 8 - Dony Dawson.webp",
+  "alt": "Welcome card and gold flat iron in the Bunk Suite"
+ },
+ "room-bunk-4": {
+  "src": "Photography/4 Rooms and Suites/Bunk Suite/Flat Iron - Rooms - Bunk Bathroom - Dony Dawson.webp",
+  "alt": "Double vanity in the Bunk Suite"
+ },
+ "room-nook-1": {
+  "src": "Photography/4 Rooms and Suites/Nook/Flat Iron - Rooms - Nook 1 - Dony Dawson.webp",
+  "alt": "The full bed and furnishings in the Nook"
+ },
+ "room-nook-2": {
+  "src": "Photography/4 Rooms and Suites/Nook/Flat Iron - Rooms - Nook 2 - Dony Dawson.webp",
+  "alt": "The bed in the Nook"
+ },
+ "room-nook-3": {
+  "src": "Photography/4 Rooms and Suites/Nook/Flat Iron - Rooms - Nook 3 - Dony Dawson.webp",
+  "alt": "Nook bed, TV, and table"
+ },
+ "room-nook-4": {
+  "src": "Photography/4 Rooms and Suites/Nook/Flat Iron - Rooms - Nook Bathroom - Dony Dawson.webp",
+  "alt": "Nook bathroom"
+ },
+ "rooms-hero": {
+  "src": "Photography/4 Rooms and Suites/rooms suites hero 2.webp",
+  "alt": "Sunlight in the corner of a King room"
+ },
+ "lobby-stairs": {
+  "src": "Photography/4 Rooms and Suites/Lobby Stairs.webp",
+  "alt": "The marble stairway off the lobby"
+ },
+ "lumi-pasta-plate": {
+  "src": "Photography/5 Luminosa/pasta plate.webp",
+  "alt": "Triangolini with charred vegetables and fresh cheese at Luminosa"
+ },
+ "lumi-lemon-pizza": {
+  "src": "Photography/5 Luminosa/lemon pizza.webp",
+  "alt": "Cheese grated over the Lemon Pizza"
+ },
+ "lumi-graham-plating": {
+  "src": "Photography/5 Luminosa/graham plating.webp",
+  "alt": "Chef Graham House plating a dish"
+ },
+ "lumi-chefs": {
+  "src": "Photography/5 Luminosa/sean and graham.webp",
+  "alt": "Chefs Sean McMullen and Graham House"
+ },
+ "lumi-dining-hall": {
+  "src": "Photography/5 Luminosa/main dining hall.webp",
+  "alt": "The dining room at Luminosa"
+ },
+ "lumi-fired-veggies": {
+  "src": "Photography/5 Luminosa/fired veggies.webp",
+  "alt": "Wood-fired vegetables"
+ },
+ "lumi-dough": {
+  "src": "Photography/5 Luminosa/jacob dough.webp",
+  "alt": "A chef tosses pizza dough"
+ },
+ "lumi-spread": {
+  "src": "Photography/5 Luminosa/spread cebulka.webp",
+  "alt": "Pizza, pasta, and vegetable dishes from Luminosa"
+ },
+ "lumi-green-pasta": {
+  "src": "Photography/5 Luminosa/green pasta.webp",
+  "alt": "A green pasta dish"
+ },
+ "lumi-server": {
+  "src": "Photography/5 Luminosa/server.webp",
+  "alt": "A server at Luminosa"
+ },
+ "lumi-semifreddo": {
+  "src": "Photography/5 Luminosa/semifreddo.webp",
+  "alt": "Semifreddo dessert"
+ },
+ "lumi-kitchen": {
+  "src": "Photography/5 Luminosa/kitchen shot.webp",
+  "alt": "The open kitchen at Luminosa"
+ },
+ "lumi-iconic": {
+  "src": "Photography/5 Luminosa/cebulka iconic.webp",
+  "alt": "Diners share dishes at Luminosa"
+ },
+ "lumi-guests": {
+  "src": "Photography/5 Luminosa/dining guests.webp",
+  "alt": "A couple at dinner at Luminosa"
+ },
+ "roof-horizon": {
+  "src": "Photography/6 Rooftop Bar/rooftop horizon.webp",
+  "alt": "The rooftop bar with Blue Ridge views"
+ },
+ "roof-sunset": {
+  "src": "Photography/6 Rooftop Bar/friends at sunset.webp",
+  "alt": "Friends with drinks at sunset on the rooftop"
+ },
+ "roof-patio1": {
+  "src": "Photography/6 Rooftop Bar/patio 1.webp",
+  "alt": "The grand first patio of the rooftop bar"
+ },
+ "roof-patio2": {
+  "src": "Photography/6 Rooftop Bar/patio 2 a.webp",
+  "alt": "The cozy second patio"
+ },
+ "roof-patio3": {
+  "src": "Photography/6 Rooftop Bar/patio 3.webp",
+  "alt": "The pointed third patio"
+ },
+ "roof-night": {
+  "src": "Photography/6 Rooftop Bar/rooftop interior night.webp",
+  "alt": "The rooftop bar interior at night"
+ },
+ "roof-jimmie": {
+  "src": "Photography/6 Rooftop Bar/jimmy rodgers.webp",
+  "alt": "Jimmie Rodgers with his guitar"
+ },
+ "roof-wwnc": {
+  "src": "Photography/6 Rooftop Bar/wwnc rehearsal.webp",
+  "alt": "A 1920s rehearsal at radio station WWNC"
+ },
+ "roof-drinks": {
+  "src": "Photography/6 Rooftop Bar/kayla.webp",
+  "alt": "Drinks on the rooftop patio"
+ },
+ "roof-star": {
+  "src": "Photography/6 Rooftop Bar/star from rooftop.webp",
+  "alt": "The illuminated star atop the Flat Iron"
+ },
+ "roof-bar": {
+  "src": "Photography/6 Rooftop Bar/bar face.webp",
+  "alt": "The rooftop bar"
+ },
+ "roof-dusk": {
+  "src": "Photography/6 Rooftop Bar/sunset.webp",
+  "alt": "Sunset over Asheville from the rooftop"
+ },
+ "caffe-overlook": {
+  "src": "Photography/7 Rooftop Caffe/caffe couple overlook.webp",
+  "alt": "A couple enjoys the view with coffee at the Rooftop Caffé"
+ },
+ "caffe-couple": {
+  "src": "Photography/7 Rooftop Caffe/caffe couple together.webp",
+  "alt": "A couple at breakfast on the rooftop"
+ },
+ "caffe-bacon": {
+  "src": "Photography/7 Rooftop Caffe/bacon.webp",
+  "alt": "A bacon breakfast sandwich"
+ },
+ "caffe-muffins": {
+  "src": "Photography/7 Rooftop Caffe/muffins.webp",
+  "alt": "Muffins from the Rooftop Caffé"
+ },
+ "caffe-granola": {
+  "src": "Photography/7 Rooftop Caffe/caffe granola spoon.webp",
+  "alt": "Yogurt and granola on the rooftop"
+ },
+ "caffe-pour": {
+  "src": "Photography/7 Rooftop Caffe/coffee pour.webp",
+  "alt": "Coffee being poured"
+ },
+ "caffe-spread": {
+  "src": "Photography/7 Rooftop Caffe/caffe spread.webp",
+  "alt": "A breakfast spread"
+ },
+ "caffe-sunrise": {
+  "src": "Photography/7 Rooftop Caffe/sunrise.webp",
+  "alt": "Sunrise over the rooftop"
+ },
+ "caffe-iced": {
+  "src": "Photography/7 Rooftop Caffe/iced coffee.webp",
+  "alt": "Iced coffee"
+ },
+ "caffe-popup": {
+  "src": "_2027 Edits/Breakfast for popup.avif",
+  "alt": "Breakfast on the rooftop"
+ },
+ "rrs-hero": {
+  "src": "Photography/8 Red Ribbon Society/RRS Hero New.webp",
+  "alt": "The bar at Red Ribbon Society"
+ },
+ "rrs-hero-m": {
+  "src": "Photography/8 Red Ribbon Society/rrs hero mobile.webp",
+  "alt": "Red Ribbon Society bar"
+ },
+ "rrs-hallway": {
+  "src": "Photography/8 Red Ribbon Society/hallway.webp",
+  "alt": "The dark hallway leading to the speakeasy"
+ },
+ "rrs-descent": {
+  "src": "Photography/8 Red Ribbon Society/RRS Descent 2.webp",
+  "alt": "The descent to Red Ribbon Society"
+ },
+ "rrs-bar": {
+  "src": "Photography/8 Red Ribbon Society/bar setup.webp",
+  "alt": "The back bar at Red Ribbon Society"
+ },
+ "rrs-pour": {
+  "src": "Photography/8 Red Ribbon Society/pour.webp",
+  "alt": "A bartender pours whiskey"
+ },
+ "rrs-cocktail": {
+  "src": "Photography/8 Red Ribbon Society/red cocktail.webp",
+  "alt": "A red cocktail"
+ },
+ "rrs-light": {
+  "src": "Photography/8 Red Ribbon Society/light fixture.webp",
+  "alt": "A light fixture in Red Ribbon Society"
+ },
+ "rrs-tray": {
+  "src": "Photography/8 Red Ribbon Society/tray.webp",
+  "alt": "A bartender carries a tray of cocktails"
+ },
+ "rrs-lounge": {
+  "src": "Photography/8 Red Ribbon Society/lounge.webp",
+  "alt": "The lounge at Red Ribbon Society"
+ },
+ "rrs-stairs": {
+  "src": "Photography/8 Red Ribbon Society/stairs 1.webp",
+  "alt": "Stairs down to the speakeasy"
+ },
+ "rrs-events": {
+  "src": "Photography/8 Red Ribbon Society/rrs events 2.webp",
+  "alt": "A candlelit table set for a private event"
+ },
+ "gather-hero": {
+  "src": "Photography/9 - Gather/gather hero.webp",
+  "alt": "Friends toast with champagne"
+ },
+ "gather-meeting": {
+  "src": "Photography/9 - Gather/corporate meeting.webp",
+  "alt": "Two colleagues meet in a sunny lounge"
+ },
+ "gather-retreat": {
+  "src": "Photography/9 - Gather/team retreat.webp",
+  "alt": "A team celebrates at a retreat"
+ },
+ "gather-wedding": {
+  "src": "Photography/9 - Gather/wedding.webp",
+  "alt": "Newlyweds on the Flat Iron stairwell"
+ },
+ "gather-dinner": {
+  "src": "Photography/9 - Gather/luminosa dining.webp",
+  "alt": "A guest enjoys wood-fired vegetables at a private dinner"
+ },
+ "gather-social": {
+  "src": "Photography/9 - Gather/SED08266.webp",
+  "alt": "Friends at a social gathering in the Iron Works Lounge"
+ },
+ "space-broadcast": {
+  "src": "Photography/9 - Gather/_Broadcast Room/broadcast room.webp",
+  "alt": "The Broadcast Room"
+ },
+ "space-ironworks": {
+  "src": "Photography/9 - Gather/_Iron Works/Gather-IW-1.webp",
+  "alt": "The Iron Works Lounge, with bay windows on three sides"
+ },
+ "space-ironworks-2": {
+  "src": "Photography/9 - Gather/_Iron Works/Gather-IW-4.webp",
+  "alt": "Banquet tables set in the Iron Works Lounge"
+ },
+ "space-lbjackson": {
+  "src": "Photography/9 - Gather/_LB Jackson/lb jackson conference a.webp",
+  "alt": "The L. B. Jackson Room"
+ },
+ "space-luminosa": {
+  "src": "Photography/9 - Gather/_Luminosa/Gather-Lumi-1.webp",
+  "alt": "Banquettes in Luminosa beneath portraits of Asheville icons"
+ },
+ "space-apex": {
+  "src": "Photography/9 - Gather/_Luminosa Apex/Gather-LumiApex-1.webp",
+  "alt": "The Luminosa Apex private dining room"
+ },
+ "space-rrs": {
+  "src": "Photography/9 - Gather/_Red Ribbon Society/Gather-RRS-1.webp",
+  "alt": "The bar at Red Ribbon Society"
+ },
+ "space-rrs-2": {
+  "src": "Photography/9 - Gather/_Red Ribbon Society/Gather-RRS-3.webp",
+  "alt": "An intimate table at Red Ribbon Society"
+ },
+ "space-rooftop": {
+  "src": "Photography/9 - Gather/_Rooftop/drone.webp",
+  "alt": "Aerial view of the Flat Iron rooftop"
+ },
+ "offer-winter": {
+  "src": "Photography AVIF/Offers/Winter Escape.avif",
+  "alt": "The Flat Iron's point in winter"
+ },
+ "offer-fall": {
+  "src": "Photography/10 - Special Offers/pritchard fall.webp",
+  "alt": "Pritchard Park in autumn"
+ },
+ "offer-fishing": {
+  "src": "Photography/10 - Special Offers/fog.webp",
+  "alt": "Morning fog over the Blue Ridge"
+ },
+ "offer-stars": {
+  "src": "Photography/5 Luminosa/spread cebulka.webp",
+  "alt": "A spread of dishes from Luminosa"
+ },
+ "offer-hiker": {
+  "src": "Photography/10 - Special Offers/hiker.webp",
+  "alt": "A hiker in the woods near Asheville"
+ },
+ "lobby-desk": {
+  "src": "Photography/10 - Special Offers/lobby desk.webp",
+  "alt": "The front desk in the lobby"
+ },
+ "press-hero": {
+  "src": "Photography/12 - Press/Press Hero.webp",
+  "alt": "The Flat Iron Hotel"
+ },
+ "press-halls": {
+  "src": "Photography/12 - Press/press halls.webp",
+  "alt": "A guest hallway with antique signage"
+ },
+ "access-hero": {
+  "src": "Photography/15 - Auxiliary Pages/accessibility hero.webp",
+  "alt": "Detail of the red Steinway piano"
+ },
+ "privacy-hero": {
+  "src": "Photography/15 - Auxiliary Pages/privacy hero.webp",
+  "alt": "The Flat Iron Hotel"
+ },
+ "faq-hero": {
+  "src": "Photography/14 - FAQs/Flat Iron Hotel - Shane Dawson - 1.webp",
+  "alt": "The Flat Iron Hotel"
+ },
+ "404-elevator": {
+  "src": "Photography/404/404 elevator.webp",
+  "alt": ""
+ },
+ "404-boiler": {
+  "src": "Photography/404/404 boiler.webp",
+  "alt": ""
+ },
+ "404-rooftop": {
+  "src": "Photography/404/404 rooftop.webp",
+  "alt": ""
+ },
+ "404-pasta": {
+  "src": "Photography/404/404 pasta.webp",
+  "alt": ""
+ },
+ "hist-rendering": {
+  "src": "Photography/3 Hotel and History/albert wirth rendering.webp",
+  "alt": "Architect Albert C. Wirth's 1925 rendering of the Flat Iron Building"
+ },
+ "hist-skyline": {
+  "src": "Photography/3 Hotel and History/antique asheville skyline 1.webp",
+  "alt": "Asheville skyline in the 1920s"
+ },
+ "hist-postcard": {
+  "src": "Photography/3 Hotel and History/flat iron postcard horizontal.webp",
+  "alt": "A vintage postcard of the Flat Iron Building"
+ },
+ "hist-towers": {
+  "src": "Photography/3 Hotel and History/flat iron radio towers.webp",
+  "alt": "WWNC radio towers atop the Flat Iron"
+ },
+ "hist-elevator": {
+  "src": "Photography/3 Hotel and History/old interior elevator.webp",
+  "alt": "The original elevator"
+ },
+ "hist-lobby": {
+  "src": "Photography/3 Hotel and History/old interior lobby.webp",
+  "alt": "The lobby before restoration"
+ },
+ "hist-wwnc": {
+  "src": "Photography/3 Hotel and History/wwnc studio.webp",
+  "alt": "The WWNC studio"
+ },
+ "hist-hallway": {
+  "src": "Photography/3 Hotel and History/flat iron folks hallway.webp",
+  "alt": "A guest hallway with doors bearing antique signage"
+ },
+ "hist-opening": {
+  "src": "Photography/3 Hotel and History/May2024_Flat-Iron_Andrew-Cebulka-19536.webp",
+  "alt": "The restored Flat Iron Hotel"
+ },
+ "gal-hotel-1": {
+  "src": "Photography/13 - Gallery/Hotel/Gallery_Hotel-1.webp",
+  "alt": "A woman walks through the lobby under the marble staircase"
+ },
+ "gal-hotel-2": {
+  "src": "Photography/13 - Gallery/Hotel/Gallery_Hotel-2.webp",
+  "alt": "Detail of the bed and floor in the Apex Suite"
+ },
+ "gal-hotel-3": {
+  "src": "Photography/13 - Gallery/Hotel/Gallery_Hotel-3.webp",
+  "alt": "The Art Deco chandelier with a Blue Ridge mural behind"
+ },
+ "gal-hotel-4": {
+  "src": "Photography/13 - Gallery/Hotel/Gallery_Hotel-4.webp",
+  "alt": "The bar at Red Ribbon Society"
+ },
+ "gal-hotel-5": {
+  "src": "Photography/13 - Gallery/Hotel/Gallery_Hotel-5.webp",
+  "alt": "The entrance on Battery Park Avenue"
+ },
+ "gal-hotel-6": {
+  "src": "Photography/13 - Gallery/Hotel/Gallery_Hotel-6.webp",
+  "alt": "A guest strides past vintage signage in a corridor"
+ },
+ "gal-hotel-7": {
+  "src": "Photography/13 - Gallery/Hotel/Gallery_Hotel-7.webp",
+  "alt": "A view into the Premier King Suite's lounge"
+ },
+ "gal-hotel-9": {
+  "src": "Photography/13 - Gallery/Hotel/Gallery_Hotel-9.webp",
+  "alt": "The Flat Iron, seen from College Street"
+ },
+ "gal-hotel-10": {
+  "src": "Photography/13 - Gallery/Hotel/Gallery_Hotel-10.webp",
+  "alt": "A gold iron token with a red ribbon on the bedspread"
+ },
+ "gal-hotel-12": {
+  "src": "Photography/13 - Gallery/Hotel/Gallery_Hotel-12.webp",
+  "alt": "A guest drops a postcard down the antique mail chute"
+ },
+ "gal-hotel-13": {
+  "src": "Photography/13 - Gallery/Hotel/Gallery_Hotel-13.webp",
+  "alt": "A view into a King room"
+ },
+ "gal-fb-1": {
+  "src": "Photography/13 - Gallery/FB/Gallery_FB-1.webp",
+  "alt": "A couple eats breakfast on the rooftop"
+ },
+ "gal-fb-2": {
+  "src": "Photography/13 - Gallery/FB/Gallery_FB-2.webp",
+  "alt": "The entrance to Luminosa"
+ },
+ "gal-fb-3": {
+  "src": "Photography/13 - Gallery/FB/Gallery_FB-3.webp",
+  "alt": "A Meet Cute cocktail with chickweed and lemon"
+ },
+ "gal-fb-5": {
+  "src": "Photography/13 - Gallery/FB/Gallery_FB-5.webp",
+  "alt": "A steak grilling over an open flame"
+ },
+ "gal-fb-6": {
+  "src": "Photography/13 - Gallery/FB/Gallery_FB-6.webp",
+  "alt": "Grilled eggplant with a floral garnish"
+ },
+ "gal-fb-8": {
+  "src": "Photography/13 - Gallery/FB/Gallery_FB-8.webp",
+  "alt": "A chef grates cheese onto a lemon pizza"
+ },
+ "gal-fb-9": {
+  "src": "Photography/13 - Gallery/FB/Gallery_FB-9.webp",
+  "alt": "A pink cocktail with a raspberry garnish"
+ },
+ "gal-fb-10": {
+  "src": "Photography/13 - Gallery/FB/Gallery_FB-10.webp",
+  "alt": "Green pasta with parmesan and red wine"
+ },
+ "gal-fb-11": {
+  "src": "Photography/13 - Gallery/FB/Gallery_FB-11.webp",
+  "alt": "A chef places sliced radish on green noodles"
+ },
+ "gal-asheville-1": {
+  "src": "Photography/13 - Gallery/Asheville/Gallery_Asheville-1.webp",
+  "alt": "The Art Deco S&W Building"
+ },
+ "gal-asheville-2": {
+  "src": "Photography/13 - Gallery/Asheville/Gallery_Asheville-2.webp",
+  "alt": "The L. B. Jackson Building"
+ },
+ "gal-asheville-3": {
+  "src": "Photography/13 - Gallery/Asheville/Gallery_Asheville-3.webp",
+  "alt": "Asheville City Hall"
+ },
+ "gal-asheville-4": {
+  "src": "Photography/13 - Gallery/Asheville/Gallery_Asheville-4.webp",
+  "alt": "Detail of the Basilica of Saint Lawrence"
+ },
+ "gal-asheville-5": {
+  "src": "Photography/13 - Gallery/Asheville/Gallery_Asheville-5.webp",
+  "alt": "The Flat Iron at the center of downtown, seen from the hills"
+ },
+ "gal-asheville-6": {
+  "src": "Photography/13 - Gallery/Asheville/Gallery_Asheville-6.webp",
+  "alt": "Pritchard Park from a Flat Iron window"
+ },
+ "gal-asheville-9": {
+  "src": "Photography/13 - Gallery/Asheville/Gallery_Asheville-9.webp",
+  "alt": "A brewery tour in the River Arts District"
+ },
+ "gal-asheville-11": {
+  "src": "Photography/13 - Gallery/Asheville/Gallery_Asheville-11.webp",
+  "alt": "A drummer at Pritchard Park"
+ },
+ "gal-asheville-12": {
+  "src": "Photography/13 - Gallery/Asheville/Gallery_Asheville-12.webp",
+  "alt": "Sunrise on the Blue Ridge Parkway"
+ },
+ "gal-asheville-15": {
+  "src": "Photography/13 - Gallery/Asheville/Gallery_Asheville-15.webp",
+  "alt": "A trumpeter busks by the Flat Iron"
+ },
+ "g-piano": {
+  "src": "Photography/2 1926/webps/1926-piano.webp",
+  "alt": "The red piano in the lobby"
+ },
+ "g-caffe": {
+  "src": "Photography/2 1926/webps/1926-caffe.webp",
+  "alt": "Breakfast at the Rooftop Caffé"
+ },
+ "g-lobby": {
+  "src": "Photography/2 1926/webps/1926-lobby.webp",
+  "alt": "The lobby mural and red piano"
+ },
+ "g-rooftop": {
+  "src": "Photography/2 1926/webps/1926-rooftop.webp",
+  "alt": "Drinks on the rooftop"
+ },
+ "g-the-boys": {
+  "src": "Photography/2 1926/webps/1926-the boys.webp",
+  "alt": "Chefs Graham House and Sean McMullen"
+ },
+ "g-brunch": {
+  "src": "Photography/2 1926/webps/1926-brunch.webp",
+  "alt": "Brunch on the Luminosa patio"
+ },
+ "g-iron-on-bed": {
+  "src": "Photography/2 1926/webps/1926-iron on bed.webp",
+  "alt": "A gold iron token with a red ribbon on a bed"
+ },
+ "g-lemon": {
+  "src": "Photography/2 1926/webps/1926-lemon.webp",
+  "alt": "The Lemon Pizza at Luminosa"
+ },
+ "g-drums": {
+  "src": "Photography/2 1926/webps/1926-drums.webp",
+  "alt": "A drummer at Pritchard Park"
+ },
+ "g-graham": {
+  "src": "Photography/2 1926/webps/1926-graham.webp",
+  "alt": "Chef Graham House presents a dish"
+ },
+ "g-ribbon": {
+  "src": "Photography/2 1926/webps/1926-ribbon.webp",
+  "alt": "The bar at Red Ribbon Society"
+ },
+ "g-star": {
+  "src": "Photography/2 1926/webps/1926-star.webp",
+  "alt": "The star atop the Flat Iron"
+ },
+ "g-apex": {
+  "src": "Photography/2 1926/webps/1926-apex.avif",
+  "alt": "The Apex Suite sitting area"
+ },
+ "g-alley": {
+  "src": "Photography/2 1926/webps/1926-alley.avif",
+  "alt": "An Asheville alley"
+ },
+ "cut-stamp": {
+  "src": "Cutouts/iron stamp 2.webp",
+  "alt": "",
+  "cutout": true
+ },
+ "cut-iron": {
+  "src": "Cutouts/FI Graphic-iron sculpture.webp",
+  "alt": "",
+  "cutout": true
+ },
+ "cut-lemon": {
+  "src": "Cutouts/FI Graphic-lemon pizza cutout.webp",
+  "alt": "",
+  "cutout": true
+ },
+ "cut-olives": {
+  "src": "Cutouts/FI Graphic-drink olives.webp",
+  "alt": "",
+  "cutout": true
+ },
+ "cut-iced": {
+  "src": "Cutouts/FI Graphic-iced coffee.webp",
+  "alt": "",
+  "cutout": true
+ },
+ "cut-meetcute": {
+  "src": "Cutouts/FI Graphic-meet cute.webp",
+  "alt": "",
+  "cutout": true
+ },
+ "cut-star": {
+  "src": "Cutouts/FI Graphic-star.webp",
+  "alt": "",
+  "cutout": true
+ },
+ "cut-dogwood": {
+  "src": "Cutouts/dogwood.webp",
+  "alt": "",
+  "cutout": true
+ },
+ "cut-dial": {
+  "src": "Cutouts/Elevator Dial.webp",
+  "alt": "",
+  "cutout": true
+ },
+ "cut-sign": {
+  "src": "Cutouts/sign.webp",
+  "alt": "",
+  "cutout": true
+ },
+ "og-default": {
+  "src": "Photography/SEO/The Flat Iron Hotel social.jpg",
+  "alt": "The Flat Iron Hotel",
+  "og": true
+ }
+}

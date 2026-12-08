@@ -1,0 +1,205 @@
+{
+ "luminosa": {
+  "slug": "dining",
+  "name": "Luminosa",
+  "schemaType": "Restaurant",
+  "eyebrow": "Ground floor",
+  "title": "Luminosa",
+  "tagline": "Wood-fired Italian tradition, the Blue Ridge way",
+  "lede": "A genre-breaking restaurant where wood-fired Italian recipes meet modern Appalachian foodways. Winner of a MICHELIN Green Star and Bib Gourmand, and, more importantly, a local favorite.",
+  "cuisine": [
+   "Italian",
+   "Modern Appalachian"
+  ],
+  "awards": [
+   "MICHELIN Green Star",
+   "MICHELIN Bib Gourmand"
+  ],
+  "chefs": "Executive Chef Graham House and Chef de Cuisine Sean McMullen",
+  "reserve": "https://www.opentable.com/booking/restref/availability?rid=1346395",
+  "site": "https://www.luminosaavl.com/",
+  "email": "luminosa@theindigoroad.com",
+  "phone": "828-271-9808",
+  "features": [
+   "In-house whole-animal butchery",
+   "An extensive wine collection",
+   "Seasonal cocktails made from remnant ingredients, including zero-proof options",
+   "Courses cooked over a live oak-wood fire",
+   "Family-style dining on request",
+   "Brunch on the patio along the building's facade"
+  ],
+  "signature": {
+   "name": "Lemon Pizza",
+   "story": "Chef House first made it for his wife, in homage to the lemon tree outside her childhood home.",
+   "detail": "Smoked mozzarella · Ricotta · Fennel · Basil"
+  },
+  "chefQuote": {
+   "text": "We're very veg-focused chefs; we love treating vegetables with the same care that someone treats a ribeye steak.",
+   "by": "Executive Chef Graham House"
+  },
+  "michelin": {
+   "text": "Executive Chef Graham House and his team strive for zero-waste, butchering whole cows in-house, and sourcing from local farmers' markets.",
+   "url": "https://guide.michelin.com/us/en/north-carolina/asheville_2147494/restaurant/luminosa"
+  },
+  "reviews": [
+   "Luminosa is hands-down one of the best dining experiences I've had in Asheville.",
+   "This is a gem that focuses on locally sourced ingredients that anyone in Asheville or traveling through should not miss.",
+   "The chefs beautifully blend Appalachian and Italian cuisines. The bone marrow tater tots and carpaccio were stunning.",
+   "This space is beautiful and nestled in downtown Asheville. The entire staff was incredibly kind and attentive."
+  ]
+ },
+ "rooftop": {
+  "slug": "rooftop",
+  "name": "The Flat Iron Rooftop",
+  "schemaType": "BarOrPub",
+  "eyebrow": "Top floor",
+  "title": "The Flat Iron Rooftop",
+  "tagline": "Spirits, song, and sky",
+  "lede": "On the site of Asheville's first radio station, a new tune plays. Seasonal cocktails, local pours, and bites from Luminosa, served across three patios with views of downtown and the Blue Ridge.",
+  "poem": [
+   "A bright cocktail; a plate of bites from Luminosa.",
+   "A murmur; a knowing laugh.",
+   "Birds flock from one distant roofline to another.",
+   "Drums drift up from the park, a trumpet from down by the flatiron sculpture, cherry-colored funk from the speakers.",
+   "Cool glass, soft breeze, a lightly crackling firepit. Gentle bliss as Asheville sighs."
+  ],
+  "where": "20 Battery Park Avenue, top floor",
+  "map": "https://maps.app.goo.gl/XCen6sjAeSMkSk7v8",
+  "phone": "828-579-2106",
+  "hours": [
+   [
+    "Mon–Thu",
+    "4pm – 9pm"
+   ],
+   [
+    "Fri",
+    "4pm – 10pm"
+   ],
+   [
+    "Sat",
+    "2pm – 10pm"
+   ],
+   [
+    "Sun",
+    "2pm – 9pm"
+   ]
+  ],
+  "hoursSpec": [
+   [
+    "Mo",
+    "Tu",
+    "We",
+    "Th",
+    "16:00",
+    "21:00"
+   ],
+   [
+    "Fr",
+    "16:00",
+    "22:00"
+   ],
+   [
+    "Sa",
+    "14:00",
+    "22:00"
+   ],
+   [
+    "Su",
+    "14:00",
+    "21:00"
+   ]
+  ],
+  "menu": "rooftop",
+  "history": "On February 21, 1927, WWNC, Asheville's first radio station, went on the air from this floor. That same year, Jimmie Rodgers, later called the Father of Country Music, gave his first radio performance here."
+ },
+ "caffe": {
+  "slug": "rooftop-caffe",
+  "name": "The Rooftop Caffé",
+  "schemaType": "CafeOrCoffeeShop",
+  "eyebrow": "Top floor, mornings",
+  "title": "The Rooftop Caffé",
+  "tagline": "Start your day in the sky",
+  "lede": "We'll keep it simple: it's breakfast, on a rooftop. Coffee, tea, pastries, and sandwiches from the kitchen at Luminosa, served between three patios where the city meets the mountains. North Carolina's only rooftop breakfast.",
+  "where": "20 Battery Park Avenue, top floor",
+  "map": "https://maps.app.goo.gl/XCen6sjAeSMkSk7v8",
+  "phone": "828-579-2106",
+  "hours": [
+   [
+    "Mon–Fri",
+    "7am – 11am"
+   ],
+   [
+    "Sat–Sun",
+    "7am – 2pm"
+   ]
+  ],
+  "hoursSpec": [
+   [
+    "Mo",
+    "Tu",
+    "We",
+    "Th",
+    "Fr",
+    "07:00",
+    "11:00"
+   ],
+   [
+    "Sa",
+    "Su",
+    "07:00",
+    "14:00"
+   ]
+  ],
+  "menu": "caffe"
+ },
+ "rrs": {
+  "slug": "red-ribbon-society",
+  "name": "Red Ribbon Society",
+  "schemaType": "BarOrPub",
+  "eyebrow": "Subterranean layer",
+  "title": "Red Ribbon Society",
+  "tagline": "Prohibition cocktails with Asheville flair",
+  "lede": "The basement boiler room, reborn in velvet and brass. Asheville's truest speakeasy, where we'll stir you an old-fashioned the old-fashioned way, with a distinctly hyperlocal approach to ingredients.",
+  "where": "20 Battery Park Avenue, subterranean layer",
+  "map": "https://maps.app.goo.gl/RynvKUPXXAYExErj9",
+  "phone": "828-271-9808",
+  "email": "luminosa@theindigoroad.com",
+  "instagram": "https://www.instagram.com/redribbonsociety/",
+  "hours": [
+   [
+    "Sun–Wed",
+    "6pm – 10pm"
+   ],
+   [
+    "Thu",
+    "6pm – 11pm"
+   ],
+   [
+    "Fri–Sat",
+    "6pm – midnight"
+   ]
+  ],
+  "hoursSpec": [
+   [
+    "Su",
+    "Mo",
+    "Tu",
+    "We",
+    "18:00",
+    "22:00"
+   ],
+   [
+    "Th",
+    "18:00",
+    "23:00"
+   ],
+   [
+    "Fr",
+    "Sa",
+    "18:00",
+    "24:00"
+   ]
+  ],
+  "menu": "rrs"
+ }
+}

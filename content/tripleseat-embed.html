@@ -1,0 +1,480 @@
+<div id="brxe-dkbdqi" data-script-id="dkbdqi" class="brxe-code"><script src="https://api.tripleseat.com/v1/leads/ts_script.js?lead_form_id=29198&public_key=c44a37ef1ae5c1dbd7dcb99975da784bd6b6c5f2"></script>
+  <a id="tripleseat_link" href="https://www.tripleseat.com">Private Event Software powered by Tripleseat</a>
+  <script>
+  TS.custom_success_callback = function(success_message, lead_id) {
+    window.parent.location.href = 'https://ashevilleflatiron.com/event-form-success';
+  }
+</script><style>#tripleseat_embed_form {
+    --bg-dark: #243532;
+    --brand-red: #a01123;
+    --brand-light: #f4eee4;
+    --brand-beige: #e8e2d5;
+    --brand-brass: #877c60;
+    --font-heading: 'Storica', serif;
+    --font-buttons: 'Sweet Sans Pro', sans-serif;
+    --font-text: 'Cheltenham', serif;
+    
+    background-color: var(--bg-dark);
+    padding: 40px;
+    border-radius: 12px;
+    color: var(--brand-light);
+    font-family: var(--font-text);
+    
+    /* Center and Max Width */
+    max-width: 600px !important;
+    margin: 40px auto !important;
+    box-sizing: border-box;
+}
+
+/* --- Normal Text Color --- */
+#tripleseat_embed_form,
+#tripleseat_embed_form label,
+#tripleseat_embed_form h2,
+#tripleseat_embed_form h4 {
+    color: var(--brand-light);
+}
+
+/* --- Checkbox Prettification --- */
+#tripleseat_embed_form input[type="checkbox"] {
+    appearance: none;
+    -webkit-appearance: none;
+    width: 18px;
+    height: 18px;
+    border: 2px solid var(--brand-brass);
+    border-radius: 4px;
+    background: transparent;
+    cursor: pointer;
+    position: relative;
+    vertical-align: middle;
+    margin-right: 10px;
+    flex-shrink: 0;
+}
+
+#tripleseat_embed_form input[type="checkbox"]:checked {
+    background: var(--brand-brass);
+}
+
+#tripleseat_embed_form input[type="checkbox"]:checked::after {
+    content: '✓';
+    position: absolute;
+    color: var(--bg-dark);
+    font-size: 14px;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-weight: bold;
+}
+
+/* Checkbox Row Alignment - Center checkbox with label */
+#tripleseat_embed_form .row_booking_guest_rooms_needed td,
+#tripleseat_embed_form .row_booking_events_needed td,
+#tripleseat_embed_form .row_booking_dates_flexible td {
+    display: flex !important;
+    align-items: center !important;
+}
+
+/* Spacing for Checkbox Labels */
+#tripleseat_embed_form td label[for*="needed"],
+#tripleseat_embed_form td label[for*="flexible"] {
+    display: inline-block;
+    cursor: pointer;
+    margin-bottom: 0;
+    font-size: 16px;
+}
+
+/* --- Layout & Input Refinements --- */
+#tripleseat_embed_form input[type="text"], 
+#tripleseat_embed_form select, 
+#tripleseat_embed_form textarea {
+    background-color: var(--brand-light);
+    border: none;
+    width: 100% !important;
+    padding: 4px 28px !important; 
+    border-radius: 4px 4px 16px 16px !important; 
+    color: var(--bg-dark);
+    font-family: var(--font-text);
+    min-height: 40px;
+}
+
+/* First Name and Last Name on separate lines */
+#tripleseat_embed_form .row_first_name {
+    display: block !important;
+}
+
+#tripleseat_embed_form .row_first_name td {
+    display: block !important;
+    width: 100% !important;
+    margin-bottom: 16px;
+}
+
+#tripleseat_embed_form .row_first_name td:last-child {
+    margin-bottom: 0;
+}
+
+/* Bottom margin for all form rows */
+#tripleseat_embed_form tr.ts-active-row {
+    margin-bottom: 16px;
+    display: block;
+}
+
+#tripleseat_embed_form tr.ts-active-row td {
+    display: block;
+}
+
+/* Phone/Ext Logic */
+.row_phone_number.ts-active-row { 
+    display: flex !important; 
+    gap: 12px !important; 
+}
+
+.row_phone_number td { 
+    display: block !important; 
+    padding: 0 !important; 
+}
+
+.row_phone_number td:first-child { 
+    flex: 4; 
+}
+
+.row_phone_number td.extension { 
+    flex: 1; 
+}
+
+/* --- Contact Preference Buttons --- */
+.ts-contact-pref-wrapper {
+    display: flex;
+    gap: 12px;
+    margin-top: 8px;
+}
+
+.ts-pref-btn {
+    flex: 1;
+    padding: 12px 20px;
+    background-color: transparent;
+    border: 2px solid var(--brand-light);
+    border-radius: 8px;
+    color: var(--brand-light);
+    font-family: var(--font-buttons);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    cursor: pointer;
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+.ts-pref-btn:hover {
+    background-color: rgba(244, 238, 228, 0.1);
+}
+
+.ts-pref-btn.selected {
+    background-color: var(--brand-light);
+    color: var(--bg-dark);
+}
+
+/* --- Add Event Button --- */
+#tripleseat_embed_form .add_event,
+#tripleseat_embed_form #add_event {
+    padding: 12px 20px !important;
+    background-color: transparent !important;
+    border: 2px solid var(--brand-light) !important;
+    border-radius: 8px !important;
+    color: var(--brand-light) !important;
+    font-family: var(--font-buttons) !important;
+    text-transform: uppercase !important;
+    letter-spacing: 1px !important;
+    cursor: pointer !important;
+    transition: all 0.3s ease !important;
+    display: inline-block !important;
+}
+
+#tripleseat_embed_form .add_event:hover,
+#tripleseat_embed_form #add_event:hover {
+    background-color: rgba(244, 238, 228, 0.1) !important;
+}
+
+/* --- Progress & Nav --- */
+.ts-progress-path { 
+    display: flex; 
+    justify-content: center; 
+    gap: 30px; 
+    border-bottom: 1px solid rgba(244, 238, 228, 0.2); 
+    padding-bottom: 15px; 
+    margin-bottom: 40px;
+}
+
+.ts-step-dot { 
+    color: rgba(244, 238, 228, 0.5); 
+    font-family: var(--font-buttons); 
+    text-transform: uppercase; 
+    cursor: pointer; 
+}
+
+.ts-step-dot.active { 
+    color: var(--brand-light); 
+    border-bottom: 2px solid var(--brand-light) !important; 
+}
+
+/* --- Navigation Container --- */
+.ts-nav-container { 
+    display: flex; 
+    justify-content: center; 
+    gap: 15px;
+    margin-top: 30px; 
+}
+
+/* Hide back button completely on first step for true centering */
+.ts-back[style*="hidden"] {
+    display: none !important;
+}
+
+.ts-btn { 
+    font-family: var(--font-buttons); 
+    text-transform: uppercase; 
+    letter-spacing: 2px; 
+    padding: 12px 60px; 
+    border-radius: 8px 8px 32px 32px !important; 
+    cursor: pointer; 
+    border: none; 
+}
+
+.ts-next, 
+#tripleseat_embed_form #lead_submit { 
+    background-color: var(--brand-red) !important; 
+    color: white !important; 
+    font-family: var(--font-buttons) !important;
+    text-transform: uppercase !important;
+    letter-spacing: 2px !important;
+    padding: 12px 60px !important;
+    border-radius: 8px 8px 32px 32px !important;
+    cursor: pointer !important;
+    border: none !important;
+}
+
+.ts-back { 
+    background: transparent !important; 
+    color: #ae9f7c !important; 
+    border: 1px solid var(--brand-brass) !important; 
+}
+
+/* Hide the original submit button row */
+#tripleseat_embed_form .row_submit {
+    display: none !important;
+}
+
+.row_contact_header { 
+    display: none !important; 
+}
+
+/* Hide Tripleseat branding link */
+#tripleseat_embed_form a[href*="tripleseat.com"] {
+    display: none !important;
+}
+
+#tsLeadSuccessMessage {
+	font-size:36px;
+}</style><script>(function() {
+    let currentStep = 0;
+    const stepLabels = ["1. YOU", "2. YOUR EVENT", "3. SPACES & OPTIONS"];
+
+    const steps = [
+        ['.row_first_name', '.row_email_address', '.row_phone_number', '.row_contact_preference', '.row_company'],
+        ['.row_details_header:nth-of-type(1)', '.row_booking_description', '.row_booking_date', '.row_booking_dates_flexible', '.row_additional_information', '.row_referred_by'],
+        ['.row_details_header:nth-of-type(2)', '.row_booking_guest_rooms_needed', '.row_booking_rooms_per_night', '.row_details_header:nth-of-type(3)', '.row_booking_events_needed', '.booking_event', '.row_event_title', '.row_event_description', '.row_event_date', '.row_time', '.guest_count', '.row_add_event', '.row_submit']
+    ];
+
+    function setupWizard() {
+        const form = document.querySelector('#tripleseat_embed_form');
+        if (!form || form.getAttribute('data-wiz-init')) return;
+        form.setAttribute('data-wiz-init', 'true');
+
+        // Progress Bar
+        const header = document.createElement('div');
+        header.className = 'ts-wizard-header';
+        header.innerHTML = `<div class="ts-progress-path">${stepLabels.map((label, i) => `<div class="ts-step-dot" data-step="${i}">${label}</div>`).join('')}</div>`;
+        form.prepend(header);
+
+        // Contact Preference Buttons logic
+        const prefSelect = document.getElementById('lead_contact_preference');
+        if (prefSelect && !document.querySelector('.ts-contact-pref-wrapper')) {
+            const wrapper = document.createElement('div');
+            wrapper.className = 'ts-contact-pref-wrapper';
+            Array.from(prefSelect.options).forEach(opt => {
+                const btn = document.createElement('div');
+                btn.className = 'ts-pref-btn';
+                btn.innerText = opt.text;
+                btn.onclick = () => {
+                    prefSelect.value = opt.value;
+                    wrapper.querySelectorAll('.ts-pref-btn').forEach(b => b.classList.remove('selected'));
+                    btn.classList.add('selected');
+                };
+                wrapper.appendChild(btn);
+            });
+            prefSelect.style.display = 'none';
+            prefSelect.after(wrapper);
+        }
+
+        // Navigation
+        const navContainer = document.createElement('div');
+        navContainer.className = 'ts-nav-container';
+        navContainer.innerHTML = `<button type="button" class="ts-btn ts-back">Back</button><button type="button" class="ts-btn ts-next">Next</button>`;
+        form.appendChild(navContainer);
+
+        const nextBtn = navContainer.querySelector('.ts-next');
+        const backBtn = navContainer.querySelector('.ts-back');
+
+        // Move the original submit button into nav container (not replace it)
+        const submitRow = form.querySelector('.row_submit');
+        const submitBtn = form.querySelector('#lead_submit');
+        if (submitBtn && navContainer) {
+            navContainer.appendChild(submitBtn);
+            submitBtn.style.display = 'none'; // Hidden initially
+        }
+
+        // Setup checkbox toggle functionality for rooms and events
+        const guestRoomsCheckbox = document.getElementById('lead_booking_guest_rooms_needed');
+        const roomsPerNightRow = document.querySelector('.row_booking_rooms_per_night');
+
+        if (guestRoomsCheckbox && roomsPerNightRow) {
+            guestRoomsCheckbox.addEventListener('change', function() {
+                if (this.checked) {
+                    roomsPerNightRow.style.display = '';
+                    roomsPerNightRow.classList.add('ts-active-row');
+                } else {
+                    roomsPerNightRow.style.display = 'none';
+                    roomsPerNightRow.classList.remove('ts-active-row');
+                }
+            });
+            // Set initial state
+            if (!guestRoomsCheckbox.checked) {
+                roomsPerNightRow.style.display = 'none';
+            }
+        }
+
+        const eventsCheckbox = document.getElementById('lead_booking_events_needed');
+        const eventRows = document.querySelectorAll('.booking_event, .row_add_event');
+
+        if (eventsCheckbox) {
+            eventsCheckbox.addEventListener('change', function() {
+                // Query fresh each time in case events were added/removed
+                const currentEventRows = document.querySelectorAll('.booking_event, .row_add_event');
+                currentEventRows.forEach(row => {
+                    if (this.checked) {
+                        row.style.display = '';
+                        row.classList.add('ts-active-row');
+                    } else {
+                        row.style.display = 'none';
+                        row.classList.remove('ts-active-row');
+                    }
+                });
+            });
+            // Set initial state
+            if (!eventsCheckbox.checked) {
+                eventRows.forEach(row => row.style.display = 'none');
+            }
+        }
+
+        // Monitor for dynamically added event rows (from Add Event button)
+        const eventObserver = new MutationObserver(() => {
+            if (currentStep === 2 && eventsCheckbox && eventsCheckbox.checked) {
+                const allEventRows = document.querySelectorAll('.booking_event, .row_add_event');
+                allEventRows.forEach(row => {
+                    if (!row.classList.contains('ts-active-row')) {
+                        row.style.display = '';
+                        row.classList.add('ts-active-row');
+                    }
+                });
+            }
+        });
+        eventObserver.observe(form, {
+            childList: true,
+            subtree: true
+        });
+
+function updateUI() {
+    // Hide all rows EXCEPT the captcha row
+    document.querySelectorAll('#tripleseat_embed_form tr:not(.row_robot_check):not(.ts_robot_check)').forEach(r => {
+        r.classList.remove('ts-active-row');
+        r.style.setProperty('display', 'none', 'important');
+    });
+
+    steps[currentStep].forEach(sel => {
+        document.querySelectorAll(sel).forEach(el => {
+            el.classList.add('ts-active-row');
+            el.style.display = ''; 
+        });
+    });
+
+    // Show captcha ONLY on step 3 (index 2)
+    const captchaRow = document.querySelector('.row_robot_check, .ts_robot_check');
+    if (captchaRow) {
+        if (currentStep === 2) {
+            captchaRow.style.display = '';
+        } else {
+            captchaRow.style.setProperty('display', 'none', 'important');
+        }
+    }
+
+    // On step 3, respect checkbox states for conditional fields
+    if (currentStep === 2) {
+        const guestRoomsCheckbox = document.getElementById('lead_booking_guest_rooms_needed');
+        const roomsPerNightRow = document.querySelector('.row_booking_rooms_per_night');
+        if (guestRoomsCheckbox && roomsPerNightRow && !guestRoomsCheckbox.checked) {
+            roomsPerNightRow.style.display = 'none';
+            roomsPerNightRow.classList.remove('ts-active-row');
+        }
+
+        const eventsCheckbox = document.getElementById('lead_booking_events_needed');
+        const eventRows = document.querySelectorAll('.booking_event, .row_add_event');
+        if (eventsCheckbox && !eventsCheckbox.checked) {
+            eventRows.forEach(row => {
+                row.style.display = 'none';
+                row.classList.remove('ts-active-row');
+            });
+        }
+    }
+
+    document.querySelectorAll('.ts-step-dot').forEach((dot, i) => dot.classList.toggle('active', i === currentStep));
+    backBtn.style.visibility = currentStep === 0 ? 'hidden' : 'visible';
+    
+    // Show/hide next vs submit button based on step
+    if (currentStep === steps.length - 1) {
+        nextBtn.style.display = 'none';
+        if (submitBtn) submitBtn.style.display = 'block';
+    } else {
+        nextBtn.style.display = 'block';
+        if (submitBtn) submitBtn.style.display = 'none';
+    }
+}
+
+        header.onclick = (e) => {
+            const dot = e.target.closest('.ts-step-dot');
+            if (dot && parseInt(dot.dataset.step) <= currentStep) {
+                currentStep = parseInt(dot.dataset.step);
+                updateUI();
+            }
+        };
+
+        nextBtn.onclick = () => {
+            currentStep++;
+            updateUI();
+        };
+        backBtn.onclick = () => {
+            currentStep--;
+            updateUI();
+        };
+        updateUI();
+    }
+
+    const observer = new MutationObserver(() => {
+        if (document.querySelector('#tripleseat_embed_form table')) setupWizard();
+    });
+    observer.observe(document.body, {
+        childList: true,
+        subtree: true
+    });
+
+    // Initialize immediately if form already exists
+    if (document.querySelector('#tripleseat_embed_form table')) {
+        setupWizard();
+    }
+})();</script></div></div>

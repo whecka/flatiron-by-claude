@@ -1,0 +1,209 @@
+{
+ "intro": {
+  "eyebrow": "FAQs",
+  "title": "You asked, we answered",
+  "lede": "The good word on Wi-Fi, pets, parking, and the other little details that make a stay perfect. Can't find it here? Call us at 828-579-2106."
+ },
+ "groups": [
+  {
+   "name": "The Hotel",
+   "id": "hotel",
+   "items": [
+    [
+     "Where is the Flat Iron Hotel?",
+     "At 20 Battery Park Avenue in downtown Asheville, North Carolina 28801, on the wedge-shaped corner of Battery Park Avenue and Wall Street, overlooking Pritchard Park. The Grove Arcade, the S&W Building, and dozens of restaurants, galleries, and music venues are a few minutes' walk away."
+    ],
+    [
+     "What makes the Flat Iron Hotel unique?",
+     "It's a 100-year-old office building reborn as a 71-room boutique hotel. A stay includes a complimentary glass of prosecco or pilsner at check-in, a ride on a restored 1926 hand-operated elevator, rooms in a style we call Appalachian Deco, a beverage and treat station on every guest floor, a rooftop bar and caffé with Blue Ridge views, MICHELIN-recognized dining at Luminosa, and a basement speakeasy called Red Ribbon Society. In-room postcards can be dropped down our antique mail chute."
+    ],
+    [
+     "When did the Flat Iron Hotel open?",
+     "The building took its first tenants in 1926. After a five-year restoration, it opened as the Flat Iron Hotel in May 2024."
+    ],
+    [
+     "How do I contact the hotel?",
+     "Call 828-579-2106 or email theflatiron@theindigoroad.com. For events and private dining, contact Stacey Ripley, sales manager, at sripley@theindigoroad.com. For press, contact theflatironhotel@sprouthouseagency.com."
+    ],
+    [
+     "What sustainability practices does the hotel follow?",
+     "Luminosa holds a MICHELIN Green Star for sustainable gastronomy. The kitchen practices whole-animal butchery, runs an extensive fermentation program to use every bit of trim, sources from local farmers and growers, and shares remnant ingredients with the bar team for seasonal cocktails."
+    ],
+    [
+     "What languages does the staff speak?",
+     "English, plus team members who can assist in Spanish and Russian."
+    ]
+   ]
+  },
+  {
+   "name": "Reservations",
+   "id": "reservations",
+   "items": [
+    [
+     "What time is check-in and check-out?",
+     "Check-in is at 4pm. Check-out is at 11am. Early check-in and late check-out can be requested, subject to availability."
+    ],
+    [
+     "Is there a deposit at check-in?",
+     "Yes. A $150 incidentals deposit is collected at check-in, in addition to the room rate."
+    ],
+    [
+     "Can I store luggage before check-in or after check-out?",
+     "Yes, luggage storage is complimentary."
+    ],
+    [
+     "What is the minimum age to check in?",
+     "21."
+    ],
+    [
+     "What is the cancellation policy?",
+     "Reservations can be cancelled for a full refund at least 48 hours before check-in, except for nonrefundable rates (such as prepaid discounts). Reservations made directly with the hotel can be changed or cancelled online or by phone."
+    ],
+    [
+     "Is the hotel cashless?",
+     "For room and incidental charges, yes. All major credit cards are accepted. Our restaurant and bars also accept cash."
+    ],
+    [
+     "Do you offer packages or special rates?",
+     "Yes. See our special offers, or call the hotel to book a package."
+    ],
+    [
+     "Do children stay free?",
+     "Yes, there is no charge for guests under 18. Additional fees may apply for three or more people in a room."
+    ],
+    [
+     "What is the pet policy?",
+     "Up to two dogs per room, up to 50 pounds each, for a $150 non-refundable fee per room, per stay. Service animals are always welcome."
+    ]
+   ]
+  },
+  {
+   "name": "Rooms",
+   "id": "rooms",
+   "items": [
+    [
+     "What's included in the room rate?",
+     "A welcome drink on arrival; coffee, tea, and still and sparkling water at the beverage stations; Organic Allegrini Hemp Code bath products; Bellino linens, towels, robes, and slippers; high-speed Wi-Fi; and access to the rooftop and second-floor lounge."
+    ],
+    [
+     "Are accessible rooms available?",
+     "Yes. Queen and Double Queen rooms are available with ADA features including roll-in showers, grab bars, 32-inch-plus doorways, lever handles, lowered vanities, switches, and thermostats, and TVs with closed captions. All public spaces, including the rooftop and the speakeasy, are wheelchair accessible."
+    ],
+    [
+     "Are cribs available?",
+     "Pack 'n Play cribs are available on request, based on availability."
+    ],
+    [
+     "Is there room service?",
+     "There's no in-room dining menu, but we'll deliver carryout orders to your room."
+    ],
+    [
+     "Is smoking allowed?",
+     "No. The Flat Iron is a non-smoking property, and a $400 fee applies if smoking is suspected in rooms or on property."
+    ],
+    [
+     "I left something behind. What should I do?",
+     "Report it at I Lost My Stuff (ilostmystuff.com) using hotel ID 31083, or call the hotel."
+    ]
+   ]
+  },
+  {
+   "name": "Getting Here",
+   "id": "transport",
+   "items": [
+    [
+     "Is parking available?",
+     "Valet parking is $30 per day, seven days a week. Independent self-parking is nearby; the closest is the Wall Street garage on Battery Park Avenue. Nook room bookings include free parking."
+    ],
+    [
+     "Do you offer airport transportation?",
+     "Not at this time, but we're happy to help arrange a private car or van."
+    ]
+   ]
+  },
+  {
+   "name": "Amenities",
+   "id": "amenities",
+   "items": [
+    [
+     "Is there daily housekeeping?",
+     "Yes, full-service daily housekeeping unless you request otherwise."
+    ],
+    [
+     "Do you offer concierge services?",
+     "Yes. Contact us before your stay and we'll help you build the perfect Asheville itinerary."
+    ],
+    [
+     "Is there a fitness center, pool, or spa?",
+     "No, but we're glad to point you to nearby options and our favorite running routes."
+    ],
+    [
+     "What's near the hotel?",
+     "Shops, music venues, restaurants, museums, and landmarks, many within a five-minute walk: the Grove Arcade, Pritchard Park, the S&W Building, Woolworth Walk, and Harrah's Cherokee Center among them. See our Asheville guide for 65 favorites with walking times."
+    ]
+   ]
+  },
+  {
+   "name": "Dine & Drink",
+   "id": "dining",
+   "items": [
+    [
+     "What restaurants and bars are in the hotel?",
+     "Four: Luminosa, a MICHELIN Green Star and Bib Gourmand restaurant on the ground floor; the Flat Iron Rooftop bar, with cocktails and light bites; the Rooftop Caffé, which serves breakfast on the roof each morning; and Red Ribbon Society, a basement speakeasy with Prohibition-era cocktails."
+    ],
+    [
+     "Is breakfast included?",
+     "Breakfast isn't included in standard rates. The Rooftop Caffé, North Carolina's only rooftop breakfast, serves pastries, breakfast sandwiches, coffee, and tea every morning. The Nook room includes a $25 food and drink credit."
+    ],
+    [
+     "Are there vegan, vegetarian, or gluten-free options?",
+     "Yes, across all our menus. Let your server know about dietary needs and the kitchen will adapt."
+    ],
+    [
+     "How do I reserve a table at Luminosa?",
+     "Book on OpenTable. Parties of nine or fewer can also email luminosa@theindigoroad.com. For larger groups and private dining, use our event inquiry form."
+    ]
+   ]
+  },
+  {
+   "name": "Events",
+   "id": "events",
+   "items": [
+    [
+     "Can I host a private event at the Flat Iron?",
+     "Yes: weddings and elopements, corporate meetings, retreats, and social gatherings for 10 to 100 guests, with custom catering and planning. Spaces include the rooftop, Red Ribbon Society, the Iron Works Lounge, Luminosa, and two private meeting rooms."
+    ],
+    [
+     "Does the hotel have meeting rooms?",
+     "Yes, two private meeting rooms on the second floor (the L. B. Jackson Room and the Broadcast Room), plus the Iron Works Lounge, which can be used as a gathering space."
+    ]
+   ]
+  },
+  {
+   "name": "Marriott Bonvoy",
+   "id": "marriott",
+   "items": [
+    [
+     "Is the Flat Iron Hotel part of Marriott?",
+     "The Flat Iron is a member of Design Hotels, a curated collection of 300+ independent hotels rooted in design and culture. Many Design Hotels, including the Flat Iron, participate in Marriott Bonvoy."
+    ],
+    [
+     "Can I earn Marriott Bonvoy points if I book direct?",
+     "Yes. Book on this website, by phone, or in person, and share your Bonvoy number when booking or at check-in. You must be enrolled in Marriott Bonvoy to earn points."
+    ],
+    [
+     "Will I receive my Bonvoy elite benefits?",
+     "Yes. Elite benefits such as upgrades and late check-out, based on availability and your status, apply when you book directly. Share your number at check-in."
+    ],
+    [
+     "Can I earn points on dining?",
+     "Yes. Charge eligible purchases, like dining, to your room and they earn points when you settle at check-out."
+    ],
+    [
+     "Why book direct instead of on Marriott.com?",
+     "Direct bookings get our exclusive offers, the best available rate, and personal help with special requests and upgrades, and you still earn Bonvoy points."
+    ]
+   ]
+  }
+ ]
+}

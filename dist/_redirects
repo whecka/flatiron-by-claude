@@ -1,0 +1,21 @@
+# Legacy WordPress URLs -> new paths (301)
+/room/apex-suite/            /rooms-and-suites/apex/                301
+/room/king/                  /rooms-and-suites/king/                301
+/room/premier-king-suite/    /rooms-and-suites/premier/             301
+/room/double-queen-suite/    /rooms-and-suites/double-queen-suite/  301
+/room/double-queen-suite-2/  /rooms-and-suites/double-queen/        301
+/room/double-bunk/           /rooms-and-suites/bunk/                301
+/room/queen/                 /rooms-and-suites/queen/               301
+/room/nook/                  /rooms-and-suites/nook/                301
+/room/*                      /rooms-and-suites/                     301
+/offer/:slug/                /special-offers/:slug/                 301
+/offer/fall-for-asheville/   /special-offers/                       302
+/north-carolina-hotel-deals/ /special-offers/                       301
+/1926-2/                     /1926/                                 301
+/the-hotel/                  /history/                              301
+/destination/*               /asheville/                            301
+/destination-category/*      /asheville/                            301
+/press/*                     /press/                                301
+/event-form-success          /events/?sent=1                        302
+/wp-admin/*                  /                                      301
+/feed/*                      /                                      301

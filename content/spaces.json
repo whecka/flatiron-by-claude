@@ -1,0 +1,25 @@
+{
+  "intro": {
+    "eyebrow": "Gather & Celebrate",
+    "title": "Where the land meets the sky, meet me",
+    "lede": "A wood-fired Appalachian-Italian restaurant. A light-filled lounge. An iconic rooftop. A boiler-room speakeasy. For gatherings intimate and grand, from 10 to 100 guests, there's no better spot in downtown Asheville."
+  },
+  "contact": {"name":"Stacey Ripley","role":"Sales Manager","email":"sripley@theindigoroad.com"},
+  "occasions": [
+    {"title":"Private Dinners","text":"Dine and drink in style with the ones who matter. Our hyperlocal approach to food and drink, from Luminosa's wood-fired kitchen to rooftop pours to 1920s speakeasy cocktails, has made headlines. Now let us make your night.","img":"gather-dinner"},
+    {"title":"Weddings & Elopements","text":"Intimate vows on the rooftop, banquet dinners in a private speakeasy, and, yes indeed, the honeymoon suite of your dreams.","img":"gather-wedding"},
+    {"title":"Social Gatherings","text":"Exit the group chat and enter the party you've all been antsy for. Plenty of spaces for your crew, club, or cadre, and catering that will astound.","img":"gather-social"},
+    {"title":"Corporate Meetings","text":"Our second-floor spaces, the Broadcast Room, L. B. Jackson Room, and Iron Works Lounge, offer sunlit, secluded rooms in the heart of downtown for the conversations that move a business forward.","img":"gather-meeting"},
+    {"title":"Team Retreats","text":"Seated dinners to remember at Luminosa, cocktail hours in rooftop sunlight, and laid-back time to stretch and connect in a lounge of your own.","img":"gather-retreat"}
+  ],
+  "spaces": [
+    {"slug":"rooftop","name":"The Rooftop","text":"The site of Asheville's first radio station, now a soulful bar and caffé in the sky. Three distinct patios and an indoor bar with 300 degrees of downtown and Blue Ridge views.","seated":45,"reception":90,"sqft":1850,"privacy":"Private","img":"space-rooftop"},
+    {"slug":"red-ribbon-society","name":"Red Ribbon Society","text":"A swanky subterranean hideaway in velvet and leather, set to jazz classics, whispered conversation, and Prohibition-era cocktails.","seated":24,"reception":40,"sqft":700,"privacy":"Private","img":"space-rrs"},
+    {"slug":"iron-works","name":"Iron Works Lounge","text":"A grand suite of second-floor flex space. Lush, lovely, and filled with light, with bay windows on all three sides of the building's point.","seated":56,"reception":70,"sqft":1410,"privacy":"Private","img":"space-ironworks"},
+    {"slug":"luminosa","name":"Luminosa","text":"The much-loved, much-lauded kitchen where Italian and Appalachian flavors unite, bookable in its entirety for your occasion.","seated":80,"reception":80,"sqft":2000,"privacy":"Semi-private","img":"space-luminosa"},
+    {"slug":"luminosa-apex","name":"Luminosa Apex","text":"It's the whole point. Dine in the private suite that presides over the corner of Wall Street and Battery Park.","seated":20,"reception":20,"sqft":300,"privacy":"Semi-private","img":"space-apex"},
+    {"slug":"lb-jackson","name":"L. B. Jackson Room","text":"A storied room, named for the building's developer, as well suited to board meetings as to banquets.","seated":32,"reception":45,"sqft":600,"privacy":"Private","img":"space-lbjackson"},
+    {"slug":"broadcast","name":"Broadcast Room","text":"Up the grand marble stairway and into the room where it happens.","seated":16,"reception":25,"sqft":314,"privacy":"Private","img":"space-broadcast"}
+  ],
+  "tripleseat": {"leadFormId":"29198","publicKey":"c44a37ef1ae5c1dbd7dcb99975da784bd6b6c5f2"}
+}
