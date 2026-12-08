@@ -31,8 +31,10 @@ Changing photos: add the file to the Website New folder, add a key to `content/i
 `npm i sharp@0.33 && node tools/images.mjs "<path to Website New>"` (only new or changed images are processed).
 
 ## Deploy (Netlify)
-Drag `dist/` onto Netlify, or connect a repo with publish directory `dist` (`netlify.toml` is included; the
-build command needs no dependencies). Redirects from every old WordPress URL are in `dist/_redirects`, and cache
+This repo is linked to the Netlify project `flatiron-by-claude`: every push to `main` publishes `dist/` as committed
+(no build step on Netlify, because the photo pipeline needs the originals in "Website New"). Build locally with
+`node tools/images.mjs && node tools/build.mjs`, then commit `dist/`. The repo is public because Netlify's free plan
+only builds private repos for the account owner; nothing in it is secret (the Mapbox key is a public browser key). Redirects from every old WordPress URL are in `dist/_redirects`, and cache
 and security headers in `dist/_headers`.
 
 ## What changed vs. the WordPress site
