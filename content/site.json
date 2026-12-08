@@ -1,56 +1,146 @@
 {
-  "name": "The Flat Iron Hotel",
-  "shortName": "The Flat Iron",
-  "url": "https://ashevilleflatiron.com",
-  "description": "A 71-room boutique hotel in Asheville's 1926 Flat Iron Building, with MICHELIN-recognized dining at Luminosa, a rooftop bar and caffé with Blue Ridge views, and a basement speakeasy.",
-  "phone": "828-579-2106",
-  "phoneIntl": "+18285792106",
-  "email": "theflatiron@theindigoroad.com",
-  "address": {"street":"20 Battery Park Ave","city":"Asheville","region":"NC","zip":"28801","country":"US"},
-  "geo": {"lat":35.59513,"lng":-82.55526},
-  "map": "https://maps.app.goo.gl/WghqboWi6muDkN5GA",
-  "checkin": "16:00",
-  "checkout": "11:00",
-  "rooms": 71,
-  "opened": "2024-05",
-  "built": 1926,
-  "social": {"instagram":"https://www.instagram.com/theflatironavl/","facebook":"https://www.facebook.com/flatironasheville/"},
-  "booking": "https://be.synxis.com/?Hotel=97524&Chain=5154&config=SBE_THE_FLAT_IRON_HOTEL_V1&theme=SBE_THE_FLAT_IRON_HOTEL_V1",
-  "giftCards": "https://wwws-usa1.givex.com/cws4.0/s4flatiron/e-gifts/",
-  "careers": "https://www.theindigoroad.com/careers/",
-  "parent": {"name":"The Indigo Road Hospitality Group","url":"https://www.theindigoroad.com/"},
-  "gtm": "GTM-K33TG6R",
-  "klaviyo": {"company":"VC8HRu","form":"YhT3kV"},
-  "typekit": "afm8upj",
-  "nav": [
-    {"label":"Rooms & Suites","href":"/rooms-and-suites/"},
-    {"label":"Dine & Drink","children":[
-      {"label":"Luminosa","href":"/dining/","note":"Wood-fired Italian-Appalachian"},
-      {"label":"The Flat Iron Rooftop","href":"/rooftop/","note":"Cocktails with a view"},
-      {"label":"The Rooftop Caffé","href":"/rooftop-caffe/","note":"Breakfast in the sky"},
-      {"label":"Red Ribbon Society","href":"/red-ribbon-society/","note":"Speakeasy below"}
-    ]},
-    {"label":"Gather & Celebrate","href":"/events/"},
-    {"label":"Special Offers","href":"/special-offers/"},
-    {"label":"Asheville","href":"/asheville/"},
-    {"label":"Our Story","href":"/history/"}
-  ],
-  "footerNav": [
-    {"label":"Gallery","href":"/gallery/"},
-    {"label":"1926 Gazette","href":"/1926/"},
-    {"label":"FAQs","href":"/frequently-asked-questions/"},
-    {"label":"Press","href":"/press/"},
-    {"label":"Careers","href":"https://www.theindigoroad.com/careers/"},
-    {"label":"Gift Cards","href":"https://wwws-usa1.givex.com/cws4.0/s4flatiron/e-gifts/"},
-    {"label":"Accessibility","href":"/accessibility-statement/"},
-    {"label":"Privacy","href":"/privacy-policy/"}
-  ],
-  "awards": [
-    {"title":"#1 Best New Hotel in the South","by":"Southern Living"},
-    {"title":"Best New Hotels in the World, 2025","by":"Travel + Leisure"},
-    {"title":"Best Hotels in the South, 2026","by":"Condé Nast Traveler"},
-    {"title":"Best Hotels in North Carolina, 2026","by":"U.S. News & World Report"},
-    {"title":"Green Star + Bib Gourmand for Luminosa","by":"The MICHELIN Guide"}
-  ],
-  "quote": {"text":"The hotel embodies Asheville's storied past, hard-earned resilience, and ever-welcoming present.","by":"Garden & Gun"}
+ "name": "The Flat Iron Hotel",
+ "shortName": "The Flat Iron",
+ "url": "https://ashevilleflatiron.com",
+ "description": "A 71-room boutique hotel in Asheville's 1926 Flat Iron Building, with MICHELIN-recognized dining at Luminosa, a rooftop bar and caffé with Blue Ridge views, and a basement speakeasy.",
+ "phone": "828-579-2106",
+ "phoneIntl": "+18285792106",
+ "email": "theflatiron@theindigoroad.com",
+ "address": {
+  "street": "20 Battery Park Ave",
+  "city": "Asheville",
+  "region": "NC",
+  "zip": "28801",
+  "country": "US"
+ },
+ "geo": {
+  "lat": 35.59513,
+  "lng": -82.55526
+ },
+ "map": "https://maps.app.goo.gl/WghqboWi6muDkN5GA",
+ "checkin": "16:00",
+ "checkout": "11:00",
+ "rooms": 71,
+ "opened": "2024-05",
+ "built": 1926,
+ "social": {
+  "instagram": "https://www.instagram.com/theflatironavl/",
+  "facebook": "https://www.facebook.com/flatironasheville/"
+ },
+ "booking": "https://be.synxis.com/?Hotel=97524&Chain=5154&config=SBE_THE_FLAT_IRON_HOTEL_V1&theme=SBE_THE_FLAT_IRON_HOTEL_V1",
+ "giftCards": "https://wwws-usa1.givex.com/cws4.0/s4flatiron/e-gifts/",
+ "careers": "https://www.theindigoroad.com/careers/",
+ "parent": {
+  "name": "The Indigo Road Hospitality Group",
+  "url": "https://www.theindigoroad.com/"
+ },
+ "gtm": "GTM-K33TG6R",
+ "klaviyo": {
+  "company": "VC8HRu",
+  "form": "YhT3kV"
+ },
+ "typekit": "afm8upj",
+ "nav": [
+  {
+   "label": "Rooms & Suites",
+   "href": "/rooms-and-suites/"
+  },
+  {
+   "label": "Dine & Drink",
+   "children": [
+    {
+     "label": "Luminosa",
+     "href": "/dining/",
+     "note": "Wood-fired Italian-Appalachian"
+    },
+    {
+     "label": "The Flat Iron Rooftop",
+     "href": "/rooftop/",
+     "note": "Cocktails with a view"
+    },
+    {
+     "label": "The Rooftop Caffé",
+     "href": "/rooftop-caffe/",
+     "note": "Breakfast in the sky"
+    },
+    {
+     "label": "Red Ribbon Society",
+     "href": "/red-ribbon-society/",
+     "note": "Speakeasy below"
+    }
+   ]
+  },
+  {
+   "label": "Gather & Celebrate",
+   "href": "/events/"
+  },
+  {
+   "label": "Special Offers",
+   "href": "/special-offers/"
+  },
+  {
+   "label": "Asheville",
+   "href": "/asheville/"
+  },
+  {
+   "label": "Our Story",
+   "href": "/history/"
+  }
+ ],
+ "footerNav": [
+  {
+   "label": "Gallery",
+   "href": "/gallery/"
+  },
+  {
+   "label": "FAQs",
+   "href": "/frequently-asked-questions/"
+  },
+  {
+   "label": "Press",
+   "href": "/press/"
+  },
+  {
+   "label": "Careers",
+   "href": "https://www.theindigoroad.com/careers/"
+  },
+  {
+   "label": "Gift Cards",
+   "href": "https://wwws-usa1.givex.com/cws4.0/s4flatiron/e-gifts/"
+  },
+  {
+   "label": "Accessibility",
+   "href": "/accessibility-statement/"
+  },
+  {
+   "label": "Privacy",
+   "href": "/privacy-policy/"
+  }
+ ],
+ "awards": [
+  {
+   "title": "#1 Best New Hotel in the South",
+   "by": "Southern Living"
+  },
+  {
+   "title": "Best New Hotels in the World, 2025",
+   "by": "Travel + Leisure"
+  },
+  {
+   "title": "Best Hotels in the South, 2026",
+   "by": "Condé Nast Traveler"
+  },
+  {
+   "title": "Best Hotels in North Carolina, 2026",
+   "by": "U.S. News & World Report"
+  },
+  {
+   "title": "Green Star + Bib Gourmand for Luminosa",
+   "by": "The MICHELIN Guide"
+  }
+ ],
+ "quote": {
+  "text": "The hotel embodies Asheville's storied past, hard-earned resilience, and ever-welcoming present.",
+  "by": "Garden & Gun"
+ }
 }

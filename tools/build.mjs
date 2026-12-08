@@ -3,7 +3,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
-import { root, site, imeta, esc, attr, slugify, tel, money, bookUrl, pic, preloadHero, svgMono, icons, layout, hotelSchema, hotelId, breadcrumbs, ASSETS } from './lib.mjs';
+import { root, site, images, imeta, esc, attr, slugify, tel, money, bookUrl, pic, preloadHero, svgMono, icons, layout, hotelSchema, hotelId, breadcrumbs, ASSETS } from './lib.mjs';
 
 const C = (f) => JSON.parse(fs.readFileSync(path.join(root, 'content', f), 'utf8'));
 const roomsData = C('rooms.json'), venues = C('venues.json'), menus = C('menus.json'), spaces = C('spaces.json');
@@ -21,7 +21,6 @@ function hero({ img, imgMobile, title, eyebrow, lede: l, actions = '', tone = 'd
   if (logo) return `<section class="hero hero--${size} hero--venue">
   <div class="hero__media">${pic(img, { sizes: '100vw', eager: true })}</div>
   <div class="hero__body wrap">
-    ${eyebrow ? `<p class="kicker">${eyebrow}</p>` : ''}
     <h1 class="hero__logo">${logo}<span class="sr">${name}</span></h1>
     <p class="hero__tag">${title}</p>
     ${l ? `<p class="hero__lede">${l}</p>` : ''}
@@ -32,7 +31,6 @@ function hero({ img, imgMobile, title, eyebrow, lede: l, actions = '', tone = 'd
   <div class="hero__media">${pic(img, { sizes: '100vw', eager: true })}</div>
   <div class="hero__body wrap">
     ${logo}
-    ${eyebrow ? `<p class="kicker">${eyebrow}</p>` : ''}
     <h1 class="hero__title">${title}</h1>
     ${l ? `<p class="hero__lede">${l}</p>` : ''}
     ${actions ? `<div class="actions">${actions}</div>` : ''}
@@ -60,9 +58,14 @@ function sectionHead(title, intro = '', id = '', cls = '') {
 
 function roomImages(slug) { return Object.keys(imeta).filter((k) => k.startsWith(`room-${slug}-`)).sort((a, b) => +a.split('-').pop() - +b.split('-').pop()); }
 
+/** Image that opens full screen in the shared lightbox. */
+function zoom(k, sizes) {
+  const m = imeta[k];
+  return `<button type="button" class="zoom" data-full="/assets/img/${k}-${m.widths.at(-1)}.webp" aria-label="View larger: ${attr(images[k].alt || '')}">${pic(k, { sizes })}</button>`;
+}
 function carousel(keys, label, sizes = '(min-width: 1000px) 55vw, 92vw') {
   return `<div class="carousel" data-carousel>
-  <ul class="carousel__track" aria-label="${attr(label)}" tabindex="0">${keys.map((k, i) => `<li class="carousel__slide">${pic(k, { sizes })}</li>`).join('')}</ul>
+  <ul class="carousel__track" aria-label="${attr(label)}" tabindex="0" data-lb-group>${keys.map((k, i) => `<li class="carousel__slide">${zoom(k, sizes)}</li>`).join('')}</ul>
   ${keys.length > 1 ? `<div class="carousel__ui"><button class="carousel__btn" data-dir="-1" aria-label="Previous photo">${icons.chevL}</button><span class="carousel__count" aria-hidden="true"><b>1</b> / ${keys.length}</span><button class="carousel__btn" data-dir="1" aria-label="Next photo">${icons.chevR}</button></div>` : ''}
 </div>`;
 }
@@ -72,8 +75,8 @@ function roomCard(r) {
   return `<li class="rcard" data-type="${r.type}">
   <a href="/rooms-and-suites/${r.slug}/" class="rcard__link">
     <div class="rcard__img">${pic(img, { sizes: '(min-width: 1100px) 25vw, (min-width: 700px) 45vw, 80vw' })}</div>
-    <p class="rcard__tag">“${esc(r.tagline)}”</p>
     <h3 class="rcard__name">${esc(r.name)}</h3>
+    <p class="rcard__phrase">“${esc(r.tagline)}”</p>
     <p class="rcard__meta">${esc(r.beds)}</p>
   </a>
 </li>`;
@@ -90,8 +93,8 @@ function hoursBlock(v) {
 function menuBlock(key, title = 'Menu') {
   const m = menus[key];
   return `<section class="menu-card" aria-labelledby="menu-${key}">
-  <div class="menu-card__head"><h2 id="menu-${key}">${title}</h2>
-  <nav class="chips" aria-label="Menu sections">${m.map((c) => `<a class="chip" href="#m-${key}-${slugify(c.name)}">${esc(c.name)}</a>`).join('')}</nav></div>
+  <h2 class="menu-card__title" id="menu-${key}">${title}</h2>
+  <nav class="menu-card__nav" aria-label="${attr(title)} sections" data-menunav><div class="menu-card__chips">${m.map((c) => `<a class="chip" href="#m-${key}-${slugify(c.name)}">${esc(c.name)}</a>`).join('')}</div></nav>
   <div class="menu-card__cols">${m.map((c) => `<section class="mcat" id="m-${key}-${slugify(c.name)}"><h3>${esc(c.name)}</h3><ul>${c.items.map(([n, d, p]) => `<li><span class="mi__n">${esc(n)}</span><span class="mi__p">${money(p)}</span>${d ? `<span class="mi__d">${esc(d)}</span>` : ''}</li>`).join('')}</ul></section>`).join('')}</div>
   ${menus.notes?.[key] ? `<p class="menu-card__note">${esc(menus.notes[key])}</p>` : ''}
   <p class="menu-card__note">Menus change with the seasons; prices in USD.</p>
@@ -99,7 +102,10 @@ function menuBlock(key, title = 'Menu') {
 }
 
 function strip(keys, label) {
-  return `<ul class="strip" aria-label="${attr(label)}">${keys.map((k) => `<li>${pic(k, { sizes: '(min-width: 900px) 30vw, 70vw' })}</li>`).join('')}</ul>`;
+  return `<div class="strip" data-strip>
+  <ul class="strip__track" aria-label="${attr(label)}" tabindex="0" data-lb-group>${keys.map((k) => `<li style="--ar:${(imeta[k].w / imeta[k].h).toFixed(3)}">${zoom(k, '(min-width: 900px) 34vw, 75vw')}</li>`).join('')}</ul>
+  <div class="strip__ui wrap"><button class="carousel__btn" data-dir="-1" aria-label="Previous photos">${icons.chevL}</button><button class="carousel__btn" data-dir="1" aria-label="Next photos">${icons.chevR}</button></div>
+</div>`;
 }
 
 function ctaBand({ title, text, href, label, img, tone = 'dark' }) {
@@ -126,30 +132,61 @@ function venueSchema(v, id, extra = {}) {
   return o;
 }
 
+/* ---------------- shared: photo row, Asheville map ---------------- */
+function photoRow(keys, label, cls = '') {
+  return `<ul class="prow ${cls}" aria-label="${attr(label)}">${keys.map((k) => `<li style="--ar:${(imeta[k].w / imeta[k].h).toFixed(3)}">${pic(k, { sizes: '(min-width: 1100px) 22vw, (min-width: 700px) 34vw, 62vw' })}</li>`).join('')}</ul>`;
+}
+const MAPBOX = 'pk.eyJ1Ijoic2hhbmVlZGF3c29uIiwiYSI6ImNtanViOWYyMDRuMzUzZHExZ3kxZmVqNW4ifQ.ghfnvP9Ksot7j0sHFLrUnw';
+const NEIGHBORS = ['asheville-bee-charmer', 'battery-park-book-exchange-and-champagne-bar', 'pritchard-park-drum-circle', 'grove-arcade', 'asheville-pinball-museum', 'basilica-of-saint-lawrence', 'the-chocolate-fetish', 'flour', 'sandw-building', 'harrahs-cherokee-center', 'public-service-building', 'woolworth-walk'];
+const walkLabel = (n) => (n >= 60 ? `${Math.floor(n / 60)} hr ${n % 60 ? (n % 60) + ' min' : ''}` : `${n} min`) + ' walk';
+/** Photo cards + lazy Mapbox map. full=true lists every place (guide page); otherwise starts on next-door neighbors. */
+function cityMap({ full = false } = {}) {
+  const cats = [...new Set(guide.places.map((p) => p.category))].sort();
+  const places = [...guide.places].sort((a, b) => {
+    const ia = NEIGHBORS.indexOf(a.slug), ib = NEIGHBORS.indexOf(b.slug);
+    if (!full && (ia !== -1 || ib !== -1)) return (ia === -1 ? 99 : ia) - (ib === -1 ? 99 : ib);
+    return a.walk - b.walk || a.name.localeCompare(b.name);
+  });
+  const start = full ? 'all' : 'near';
+  const staticMap = `https://api.mapbox.com/styles/v1/mapbox/light-v10/static/pin-l+243532(${site.geo.lng},${site.geo.lat})/${site.geo.lng},${site.geo.lat},15.2,0/720x640@2x?access_token=${MAPBOX}&attribution=false&logo=false`;
+  return `<div class="city" data-city data-token="${MAPBOX}" data-lng="${site.geo.lng}" data-lat="${site.geo.lat}">
+  <div class="filter city__filter" role="radiogroup" aria-label="Show places">
+    ${full ? '<label class="chip"><input type="radio" name="city" value="all" checked><span>All</span></label>' : ''}
+    <label class="chip"><input type="radio" name="city" value="near"${full ? '' : ' checked'}><span>Next-door neighbors</span></label>
+    ${cats.map((c) => `<label class="chip"><input type="radio" name="city" value="${slugify(c)}"><span>${esc(c)}</span></label>`).join('')}
+  </div>
+  <div class="city__grid">
+    <ul class="city__list" aria-live="polite">${places.map((p) => {
+      const show = start === 'all' || NEIGHBORS.includes(p.slug);
+      return `<li class="pcard" id="${full ? p.slug : 'near-' + p.slug}" data-cat="${slugify(p.category)}"${NEIGHBORS.includes(p.slug) ? ' data-near' : ''}${show ? '' : ' hidden'} data-lng="${p.lng}" data-lat="${p.lat}" data-name="${attr(p.name)}" data-url="${attr(p.url || '')}">
+      <button type="button" class="pcard__btn" aria-label="Show ${attr(p.name)} on the map"></button>
+      <span class="pcard__img"><img src="/assets/img/dest-${p.slug}-300.webp" alt="" width="150" height="150" loading="lazy" decoding="async"></span>
+      <span class="pcard__body"><span class="pcard__name">${esc(p.name)}</span><span class="pcard__meta">${icons.walk}${walkLabel(p.walk)}<span class="pcard__cat">${esc(p.category)}</span></span><span class="pcard__blurb">${esc(p.blurb)}</span>
+      ${full ? `<span class="pcard__links">${p.url ? `<a href="${attr(p.url)}" rel="noopener">Website</a>` : ''}<a href="https://www.google.com/maps/dir/?api=1&amp;origin=20+Battery+Park+Ave+Asheville+NC&amp;destination=${encodeURIComponent(p.name + ', ' + (p.address || 'Asheville, NC'))}&amp;travelmode=walking" rel="noopener">Directions</a></span>` : ''}</span>
+    </li>`; }).join('')}</ul>
+    <div class="city__map" data-map><img class="city__static" src="${staticMap}" alt="Map of downtown Asheville around the Flat Iron Hotel" loading="lazy" width="720" height="640"></div>
+  </div>
+</div>`;
+}
+
 /* ---------------- HOME ---------------- */
 function home() {
   const R = roomsData.rooms;
-  const near = guide.places.slice(0, 8);
   const floors = [
-    { lvl: 'Roof', name: 'The Flat Iron Rooftop', href: '/rooftop/', note: 'Cocktails across three patios, from 4pm (2pm weekends)', logo: 'rooftop', img: 'roof-sunset' },
-    { lvl: 'Roof, mornings', name: 'The Rooftop Caffé', href: '/rooftop-caffe/', note: 'Breakfast in the sky, from 7am', logo: 'caffe', img: 'caffe-couple' },
+    { lvl: 'Roof', name: 'The Flat Iron Rooftop', href: '/rooftop/', note: 'Cocktails across three patios, from 4pm (2pm weekends)', img: 'roof-sunset' },
+    { lvl: 'Roof, mornings', name: 'The Rooftop Caffé', href: '/rooftop-caffe/', note: 'Breakfast in the sky, from 7am', img: 'caffe-couple' },
     { lvl: 'Guest floors', name: 'Rooms & Suites', href: '/rooms-and-suites/', note: '71 former offices, a free treat pantry on every floor', img: 'room-apex-1' },
     { lvl: 'Second floor', name: 'Iron Works Lounge', href: '/events/', note: 'A lounge for guests and a home for gatherings', img: 'space-ironworks' },
-    { lvl: 'Ground floor', name: 'Luminosa', href: '/dining/', note: 'MICHELIN Green Star + Bib Gourmand', logo: 'luminosa', img: 'lumi-spread' },
-    { lvl: 'Below ground', name: 'Red Ribbon Society', href: '/red-ribbon-society/', note: 'The speakeasy in the old boiler room', logo: 'rrs-light', img: 'rrs-home' },
+    { lvl: 'Ground floor', name: 'Luminosa', href: '/dining/', note: 'MICHELIN Green Star + Bib Gourmand', img: 'lumi-spread' },
+    { lvl: 'Below ground', name: 'Red Ribbon Society', href: '/red-ribbon-society/', note: 'The speakeasy in the old boiler room', img: 'rrs-home' },
   ];
+  const lumi = venues.luminosa;
   const body = `
-<section class="hero hero--home" data-era="2026">
-  <div class="hero__media">
-    <div class="era era--2026">${pic('hero-home', { sizes: '100vw', eager: true })}</div>
-    <div class="era era--1926">${pic('home-historic', { sizes: '100vw', alt: 'The Flat Iron Building in its early years' })}</div>
-  </div>
+<section class="hero hero--home">
+  <div class="hero__media">${pic('hero-home', { sizes: '100vw', eager: true })}</div>
   <div class="hero__body wrap">
-    <div class="eras" role="group" aria-label="Show the building in">
-      <button type="button" data-era-btn="1926" aria-pressed="false">1926</button><button type="button" data-era-btn="2026" aria-pressed="true">2026</button>
-    </div>
     <h1 class="hero__title">Iconic hospitality at Asheville’s heart</h1>
-    <p class="hero__lede"><span class="era-copy era-copy--2026">A 71-room boutique hotel in the restored 1926 Flat Iron Building, with MICHELIN-recognized dining, a rooftop with Blue Ridge views, and a speakeasy below.</span><span class="era-copy era-copy--1926">Built in a single year and opened to tenants in 1926, the Flat Iron housed detectives, dancers, and Asheville’s first radio station.</span></p>
+    <p class="hero__lede">A 71-room boutique hotel in the restored 1926 Flat Iron Building, with MICHELIN-recognized dining, a rooftop with Blue Ridge views, and a speakeasy below.</p>
   </div>
 </section>
 <div class="wrap bookwrap">${bookingBar()}</div>
@@ -160,6 +197,7 @@ function home() {
 
 <section class="intro wrap">
   <div class="intro__text">
+    ${pic('cut-stamp', { sizes: '96px', cls: 'intro__seal', alt: '' })}
     <h2 class="display">Welcome, fellow traveler</h2>
     <p class="lede">Come delight in Asheville’s beloved 1926 office building, restored as a boutique hotel and house of taste. Wood-fired Italian-Appalachian cooking, elegant comfort, historic touches, Blue Ridge views, and swanky secrets are all waiting one elevator ride away.</p>
     <ul class="ticks">
@@ -170,8 +208,10 @@ function home() {
     </ul>
     <p class="actions">${btn('/rooms-and-suites/', 'See rooms & suites')} ${btn('/history/', 'Read our story', 'btn--line')}</p>
   </div>
-  <figure class="intro__img wedge">${pic('home-elevator', { sizes: '(min-width: 900px) 40vw, 90vw' })}<figcaption>The restored 1926 elevator, still run by hand.</figcaption></figure>
-  ${pic('cut-stamp', { sizes: '120px', cls: 'intro__stamp', alt: '' })}
+  <div class="intro__pics">
+    <figure class="intro__a">${pic('home-elevator', { sizes: '(min-width: 900px) 26vw, 60vw' })}</figure>
+    <figure class="intro__b">${pic('caffe-couple', { sizes: '(min-width: 900px) 22vw, 50vw' })}</figure>
+  </div>
 </section>
 
 <section class="rooms-teaser" aria-labelledby="rooms-h">
@@ -180,33 +220,46 @@ function home() {
   <p class="wrap center">${btn('/rooms-and-suites/', 'Compare all rooms', 'btn--line')}</p>
 </section>
 
+${photoRow(['strip-hallway', 'home-piano', 'strip-king', 'hist-postcard', 'strip-parkway', 'home-lobby'], 'Around the hotel')}
+
 <section class="floors theme-dark" aria-labelledby="floors-h">
   <div class="wrap floors__inner">
     <div class="floors__intro">
       <h2 id="floors-h" class="display">Flavor on every floor</h2>
       <p>The kitchen at Luminosa feeds the whole building, from the three-cornered rooftop where the first country star made his radio debut, to the sultry speakeasy beneath the street.</p>
-      ${svgMono('emblem-light', 'floors__emblem')}
+      <p class="floors__aside">Also: complimentary treats, coffee, tea, and sparkling water in the guest pantry on every floor.</p>
     </div>
     <ol class="floors__list" aria-label="The Flat Iron, top to bottom">
-      ${floors.map((f) => `<li class="floor"><a href="${f.href}"><span class="floor__lvl">${f.lvl}</span><span class="floor__name">${esc(f.name)}</span><span class="floor__note">${esc(f.note)}</span><span class="floor__img">${pic(f.img, { sizes: '160px' })}</span></a></li>`).join('')}
+      ${floors.map((f) => `<li class="floor"><a href="${f.href}"><span class="floor__lvl">${f.lvl}</span><span class="floor__name">${esc(f.name)}</span><span class="floor__note">${esc(f.note)}</span><span class="floor__img">${pic(f.img, { sizes: '200px' })}</span></a></li>`).join('')}
     </ol>
   </div>
 </section>
 
-<section class="feature wrap" aria-labelledby="lumi-h">
-  <figure class="feature__img wedge wedge--l">${pic('lumi-spread', { sizes: '(min-width: 900px) 55vw, 100vw' })}</figure>
-  <div class="feature__text">
-    <p class="badges"><img src="/assets/svg/green-star.svg" alt="MICHELIN Green Star" width="40" height="40" loading="lazy"><img src="/assets/svg/bib.svg" alt="MICHELIN Bib Gourmand" width="40" height="40" loading="lazy"></p>
-    <h2 id="lumi-h" class="display">Luminosa: modern Appalachian meets Italian tradition</h2>
-    <p>Scratch-made pizzas and pastas, wood-fired vegetables from local growers, and cocktails built from what the kitchen saves. Winner of a MICHELIN Green Star and Bib Gourmand. More importantly: a local favorite.</p>
-    <p class="actions">${btn(venues.luminosa.reserve, 'Reserve a table')} ${btn('/dining/', 'Discover Luminosa', 'btn--line')}</p>
+<section class="lumi-band theme-lumi" aria-labelledby="lumi-h">
+  <div class="wrap lumi-band__inner">
+    <div class="lumi-band__text">
+      <h2 id="lumi-h">${svgMono('luminosa', 'lumi-band__logo', 'Luminosa')}</h2>
+      <p class="lumi-band__tag">Modern Appalachian meets Italian tradition</p>
+      <p class="lede">Scratch-made pizzas and pastas, vegetables from local growers cooked over a live wood fire, and cocktails built from what the kitchen saves. More importantly: a local favorite.</p>
+      <ul class="lumi-band__awards">
+        <li><img src="/assets/svg/green-star.svg" alt="" width="52" height="52" loading="lazy"><span><strong>MICHELIN Green Star</strong>for sustainable gastronomy</span></li>
+        <li><img src="/assets/svg/bib.svg" alt="" width="52" height="52" loading="lazy"><span><strong>Bib Gourmand</strong>for great food at a good value</span></li>
+      </ul>
+      <p class="lumi-band__chefs">${esc(lumi.chefs)}</p>
+      <p class="actions">${btn(lumi.reserve, 'Reserve a table')} ${btn('/dining/', 'Discover Luminosa', 'btn--line')}</p>
+    </div>
+    <div class="lumi-band__pics">
+      <figure class="lb1">${pic('lumi-spread', { sizes: '(min-width: 900px) 34vw, 92vw' })}</figure>
+      <figure class="lb2">${pic('lumi-woodfired', { sizes: '(min-width: 900px) 20vw, 45vw' })}</figure>
+      <figure class="lb3">${pic('lumi-graham-plating', { sizes: '(min-width: 900px) 20vw, 45vw' })}</figure>
+    </div>
   </div>
 </section>
 
 <section class="offer-hero theme-dark" aria-labelledby="stars-h">
   <div class="offer-hero__media">${pic('lumi-iconic', { sizes: '100vw' })}</div>
   <div class="wrap offer-hero__body">
-    <p class="kicker">A MICHELIN-inspired package</p>
+    <p class="offer-hero__kick">A MICHELIN-inspired package</p>
     <h2 id="stars-h" class="display">Savor the Stars</h2>
     <ol class="steps">
       <li><span>Evening</span>Dinner at Luminosa with a food &amp; beverage credit</li>
@@ -218,10 +271,12 @@ function home() {
   </div>
 </section>
 
+${photoRow(['strip-jackson', 'gal-asheville-11', 'strip-grove', 'offer-hiker', 'strip-orangepeel', 'gal-asheville-16'], 'Around Asheville')}
+
 <section class="near wrap" aria-labelledby="near-h">
-  ${sectionHead('The heart of Asheville', 'Step outside and you’re already there. A few next-door favorites, with walking times from the lobby.', 'near-h')}
-  <ol class="near__list">${near.map((d) => `<li><span class="near__min">${d.walk}<small>min</small></span><span class="near__name">${esc(d.name)}</span><span class="near__blurb">${esc(d.blurb)}</span></li>`).join('')}</ol>
-  <p class="center">${btn('/asheville/', 'Explore all 65 places', 'btn--line')}</p>
+  ${sectionHead('The heart of Asheville', 'Step outside and you’re already there. Tap a place to see the walk from our front door.', 'near-h')}
+  ${cityMap()}
+  <p class="center near__more">${btn('/asheville/', 'Explore all 65 places', 'btn--line')}</p>
 </section>
 
 ${ctaBand({ title: 'Gather where the land meets the sky', text: 'Rooftop toasts, speakeasy suppers, sunlit meetings, and weddings for 10 to 100 guests.', href: '/events/', label: 'Plan an event', img: 'gather-hero' })}
@@ -237,7 +292,7 @@ ${ctaBand({ title: 'Gather where the land meets the sky', text: 'Rooftop toasts,
 function rooms() {
   const R = roomsData.rooms;
   const body = `
-${hero({ img: 'rooms-hero', title: 'Rooms & Suites', eyebrow: esc(roomsData.intro.eyebrow), lede: esc(roomsData.intro.lede), size: 'mid' })}
+${hero({ img: 'rooms-hero', title: 'Rooms & Suites', lede: esc(roomsData.intro.lede), size: 'mid' })}
 <div class="wrap bookwrap">${bookingBar()}</div>
 <section class="wrap roomlist" aria-label="All rooms">
   <div class="filter" role="radiogroup" aria-label="Show">
@@ -246,8 +301,8 @@ ${hero({ img: 'rooms-hero', title: 'Rooms & Suites', eyebrow: esc(roomsData.intr
   ${R.map((r, i) => `<article class="room" id="${r.slug}" data-type="${r.type}">
     ${carousel(roomImages(r.images), r.name + ' photos')}
     <div class="room__text">
-      <p class="room__tag">“${esc(r.tagline)}”</p>
       <h2 class="room__name"><a href="/rooms-and-suites/${r.slug}/">${esc(r.name)}</a></h2>
+      <p class="room__phrase">“${esc(r.tagline)}”</p>
       <dl class="facts"><div><dt>Beds</dt><dd>${esc(r.beds)}</dd></div><div><dt>Guests</dt><dd>Up to ${r.guests}</dd></div>${r.perks ? `<div><dt>Perks</dt><dd>${r.perks.map(esc).join(', ')}</dd></div>` : ''}</dl>
       <p>${esc(r.description)}</p>
       <p class="actions">${btn(bookUrl({ room: r.code }), 'Book this room')}${r.accessibleCode ? ' ' + btn(bookUrl({ room: r.accessibleCode }), 'Book accessible', 'btn--line') : ''} <a class="more" href="/rooms-and-suites/${r.slug}/">Room details</a></p>
@@ -276,8 +331,8 @@ ${ctaBand({ title: 'Seize the day, spend the night', text: 'Planning a retreat, 
 <article class="roompage wrap">
   <div class="roompage__media">${carousel(imgs, r.name + ' photos', '(min-width: 1000px) 60vw, 100vw')}</div>
   <div class="roompage__text">
-    <p class="room__tag">“${esc(r.tagline)}”</p>
     <h1 class="room__name">${esc(r.name)}</h1>
+    <p class="room__phrase">“${esc(r.tagline)}”</p>
     <dl class="facts"><div><dt>Beds</dt><dd>${esc(r.beds)}</dd></div><div><dt>Guests</dt><dd>Up to ${r.guests}</dd></div><div><dt>Type</dt><dd>${r.type === 'suite' ? 'Suite' : 'Room'}</dd></div>${r.perks ? `<div><dt>Perks</dt><dd>${r.perks.map(esc).join(', ')}</dd></div>` : ''}</dl>
     <p class="lede">${esc(r.description)}</p>
     <p class="actions">${btn(bookUrl({ room: r.code }), 'Book this room')}${r.accessibleCode ? ' ' + btn(bookUrl({ room: r.accessibleCode }), 'Book accessible', 'btn--line') : ''}</p>
@@ -307,30 +362,31 @@ function luminosa() {
   venuePage('luminosa', {
     id: 'restaurant', hero: 'lumi-pasta-plate', theme: 'lumi',
     title: 'Luminosa | MICHELIN Green Star Restaurant in Asheville',
-    description: 'Luminosa, at the Flat Iron Hotel, pairs wood-fired Italian tradition with modern Appalachian foodways. MICHELIN Green Star and Bib Gourmand. Reserve on OpenTable.',
+    description: 'Luminosa, at the Flat Iron Hotel, pairs wood-fired Italian tradition with modern Appalachian foodways. MICHELIN Green Star and Bib Gourmand. Dinner nightly, Sunday brunch.',
     schemaExtra: { servesCuisine: venues.luminosa.cuisine, acceptsReservations: venues.luminosa.reserve, award: venues.luminosa.awards, sameAs: [venues.luminosa.site, venues.luminosa.michelin.url] },
     body: (v) => `
-${hero({ img: 'lumi-pasta-plate', title: 'Wood-fired Italian tradition, the Blue Ridge way', eyebrow: 'Ground floor', lede: esc(v.lede), name: 'Luminosa', logo: svgMono('luminosa', 'vlogo'), actions: btn(v.reserve, 'Reserve on OpenTable', 'btn--light') + btn(v.site, 'Visit luminosaavl.com', 'btn--line-light') })}
+${hero({ img: 'lumi-pasta-plate', title: 'Wood-fired Italian tradition, the Blue Ridge way', lede: esc(v.lede), name: 'Luminosa', logo: svgMono('luminosa', 'vlogo'), actions: btn(v.reserve, 'Reserve on OpenTable', 'btn--light') + btn(v.site, 'Visit luminosaavl.com', 'btn--line-light') })}
 <section class="wrap split">
   <div>
     <p class="badges"><img src="/assets/svg/green-star.svg" alt="" width="44" height="44"><img src="/assets/svg/bib.svg" alt="" width="44" height="44"></p>
     <h2 class="display">A MICHELIN Green Star and Bib Gourmand</h2>
     <p class="lede">${esc(v.michelin.text)} <a href="${v.michelin.url}">Read the MICHELIN Guide review</a>.</p>
-    <p>Led by ${esc(v.chefs)}, the kitchen cooks over live oak and treats vegetables like the main event.</p>
+    <p>Led by ${esc(v.chefs)}, the kitchen cooks over a live wood fire, makes its pasta by hand every day, and treats vegetables like the main event.</p>
   </div>
-  <figure class="wedge">${pic('lumi-chefs', { sizes: '(min-width: 900px) 40vw, 90vw' })}<figcaption>${esc(v.chefs)}</figcaption></figure>
+  <figure class="split__img">${pic('lumi-graham-plating', { sizes: '(min-width: 900px) 40vw, 90vw' })}</figure>
 </section>
 <section class="quote wrap"><blockquote><p>“${esc(v.chefQuote.text)}”</p><cite>${esc(v.chefQuote.by)}</cite></blockquote></section>
-${strip(['lumi-dough', 'lumi-fired-veggies', 'lumi-green-pasta', 'lumi-kitchen', 'lumi-semifreddo', 'lumi-server'], 'Luminosa photos')}
+${strip(['lumi-dough', 'lumi-rutabaga', 'lumi-green-pasta', 'lumi-host-desk', 'lumi-woodfired', 'lumi-semifreddo', 'lumi-kitchen', 'lumi-candlelit', 'lumi-server'], 'Luminosa photos')}
 <section class="wrap split split--rev">
-  <figure class="wedge wedge--l">${pic('lumi-lemon-pizza', { sizes: '(min-width: 900px) 40vw, 90vw' })}</figure>
+  <figure class="split__img">${pic('lumi-guests', { sizes: '(min-width: 900px) 45vw, 90vw' })}</figure>
   <div>
-    <h2 class="display">The Lemon Pizza</h2>
-    <p class="lede">${esc(v.signature.story)}</p>
-    <p class="detail">${esc(v.signature.detail)}</p>
-    <h3 class="h-small">What to expect</h3>
-    <ul class="ticks">${v.features.map((f) => `<li>${esc(f)}</li>`).join('')}</ul>
+    <h2 class="display">What to expect</h2>
+    <ul class="ticks ticks--lg">${v.features.map((f) => `<li>${esc(f)}</li>`).join('')}</ul>
   </div>
+</section>
+<section class="wrap split split--hours">
+  <div class="mosaic2">${pic('lumi-dining-hall', { sizes: '(min-width: 900px) 28vw, 45vw' })}${pic('lumi-spread', { sizes: '(min-width: 900px) 28vw, 45vw' })}</div>
+  ${hoursBlock(v)}
 </section>
 <section class="reviews wrap" aria-label="What guests say"><ul>${v.reviews.map((r) => `<li><blockquote><p>“${esc(r)}”</p></blockquote></li>`).join('')}</ul></section>
 <section class="wrap info3">
@@ -338,8 +394,15 @@ ${strip(['lumi-dough', 'lumi-fired-veggies', 'lumi-green-pasta', 'lumi-kitchen',
   <div><h3 class="h-small">Find us</h3><p>Ground floor of the Flat Iron Hotel<br>20 Battery Park Ave, Asheville<br><a href="${tel(v.phone)}">${v.phone}</a></p></div>
   <div><h3 class="h-small">Dietary needs</h3><p>Vegan, vegetarian, and gluten-free options on every menu. Let your server know and the kitchen will adapt.</p></div>
 </section>
-${ctaBand({ title: 'Dine in style with the people who matter most', text: 'Private dining rooms or a full restaurant buyout for up to 80 guests.', href: '/events/#spaces', label: 'Plan a private dinner', img: 'lumi-dining-hall' })}`,
+${ctaBand({ title: 'Dine in style with the people who matter most', text: 'A semi-private dining room for 20, or the whole restaurant for up to 88 guests.', href: '/events/#spaces', label: 'Plan a private dinner', img: 'lumi-dining-hall' })}`,
   });
+}
+
+function crosslink(href, img, line, name) {
+  return `<section class="wrap crosslink"><a href="${href}">
+  <span class="crosslink__img">${pic(img, { sizes: '(min-width: 900px) 60vw, 100vw' })}</span>
+  <span class="crosslink__body"><span class="crosslink__line">${line}</span><strong>${name}</strong><span class="crosslink__go">${icons.arrow}</span></span>
+</a></section>`;
 }
 
 function rooftop() {
@@ -348,20 +411,18 @@ function rooftop() {
     title: 'The Flat Iron Rooftop | Rooftop Bar in Downtown Asheville',
     description: 'Cocktails, local pours, and Luminosa bites on three patios with Blue Ridge views, atop the 1926 Flat Iron Building. Hours, menu, and history.',
     body: (v) => `
-${hero({ img: 'roof-horizon', title: 'Spirits, song, and sky', eyebrow: 'Top floor', lede: esc(v.lede), name: 'The Flat Iron Rooftop', logo: svgMono('rooftop', 'vlogo') })}
+${hero({ img: 'roof-horizon', title: 'Spirits, song, and sky', lede: esc(v.lede), name: 'The Flat Iron Rooftop', logo: svgMono('rooftop', 'vlogo') })}
 <section class="wrap split">
   <div class="poem">${v.poem.map((l) => `<p>${esc(l)}</p>`).join('')}</div>
   ${hoursBlock(v)}
 </section>
-${strip(['roof-sunset', 'roof-patio1', 'roof-drinks', 'roof-patio2', 'roof-night', 'roof-patio3'], 'Rooftop photos')}
+${strip(['roof-sunset', 'roof-bunting', 'roof-drinks', 'roof-patio1', 'roof-interior', 'roof-patio2', 'roof-night', 'roof-patio3'], 'Rooftop photos')}
 <section class="wrap split split--rev history-note">
-  <figure>${pic('roof-wwnc', { sizes: '(min-width: 900px) 40vw, 90vw' })}<figcaption>Rehearsal at WWNC, broadcasting from this floor in the 1920s.</figcaption></figure>
-  <div><h2 class="display">Asheville’s first radio station played here</h2><p class="lede">${esc(v.history)}</p><p>Look for the radio-era photographs and records on the walls, and listen for the drum circle in Pritchard Park on Friday nights.</p></div>
+  <figure>${pic('roof-towers', { sizes: '(min-width: 900px) 40vw, 90vw' })}<figcaption>WWNC staff beneath the radio towers on the Flat Iron roof.</figcaption></figure>
+  <div><h2 class="display">Asheville’s first radio station played here</h2><p class="lede">${esc(v.history)}</p><p>On Friday nights, listen for the drum circle drifting up from Pritchard Park.</p></div>
 </section>
 <div class="wrap">${menuBlock('rooftop')}</div>
-<section class="wrap crosslink">
-  <a href="/rooftop-caffe/">${pic('caffe-couple', { sizes: '(min-width: 900px) 40vw, 90vw' })}<span>And when the day breaks, breakfast awaits.</span><strong>Visit the Rooftop Caffé</strong></a>
-</section>
+${crosslink('/rooftop-caffe/', 'caffe-couple-wide', 'And when the day breaks, breakfast awaits.', 'The Rooftop Caffé')}
 ${ctaBand({ title: 'Book the rooftop', text: 'Three patios and an indoor bar for up to 90 at a reception, or 45 seated.', href: '/events/#spaces', label: 'Plan an event', img: 'space-rooftop' })}`,
   });
 }
@@ -370,19 +431,17 @@ function caffe() {
   venuePage('caffe', {
     id: 'cafe', hero: 'caffe-overlook', theme: 'caffe',
     title: 'The Rooftop Caffé | Rooftop Breakfast in Asheville',
-    description: 'North Carolina’s only rooftop breakfast: coffee, pastries, and breakfast sandwiches from Luminosa’s kitchen, served from 7am on the Flat Iron rooftop.',
+    description: 'Breakfast on the Flat Iron rooftop: coffee, tea, house-baked pastries, and breakfast sandwiches from Luminosa’s kitchen, served from 7am with views of downtown Asheville.',
     schemaExtra: { servesCuisine: ['Breakfast', 'Coffee'] },
     body: (v) => `
-${hero({ img: 'caffe-overlook', title: 'Start your day in the sky', eyebrow: 'Top floor, mornings', lede: esc(v.lede), name: 'The Rooftop Caffé', logo: svgMono('caffe', 'vlogo') })}
+${hero({ img: 'caffe-overlook', title: 'Start your day in the sky', lede: esc(v.lede), name: 'The Rooftop Caffé', logo: svgMono('caffe', 'vlogo') })}
 <section class="wrap split">
-  <div><h2 class="display">Breakfast, on a rooftop</h2><p class="lede">Superbly crafted coffee and tea, house-baked pastries, and soufflé-egg sandwiches from the hyperlocal kitchen at Luminosa. The setting: a former radio station between three patios, each looking out where the city meets the land and the land meets the sky.</p><p>Staying with us in the Nook? Your $25 credit works here.</p></div>
+  <div><h2 class="display">Breakfast, on a rooftop</h2><p class="lede">Superbly crafted coffee and tea, house-baked pastries, and soufflé-egg sandwiches from the hyperlocal kitchen at Luminosa. The setting: a former radio station between three patios, each looking out where the city meets the land and the land meets the sky.</p><p class="note-card">If you’re staying with us in the Nook room, your $25 credit works here.</p></div>
   ${hoursBlock(v)}
 </section>
-${strip(['caffe-bacon', 'caffe-granola', 'caffe-muffins', 'caffe-pour', 'caffe-spread', 'caffe-iced'], 'Caffé photos')}
+${strip(['caffe-peek', 'caffe-bacon', 'caffe-granola', 'caffe-muffins', 'caffe-pour', 'caffe-spread', 'caffe-iced'], 'Caffé photos')}
 <div class="wrap">${menuBlock('caffe')}</div>
-<section class="wrap crosslink">
-  <a href="/rooftop/">${pic('roof-sunset', { sizes: '(min-width: 900px) 40vw, 90vw' })}<span>As the day wanes, return to the sky.</span><strong>Visit the Rooftop bar</strong></a>
-</section>`,
+${crosslink('/rooftop/', 'roof-sunset', 'As the day wanes, return to the sky.', 'The Flat Iron Rooftop')}`,
   });
 }
 
@@ -391,24 +450,24 @@ function rrs() {
     id: 'bar', hero: 'rrs-hero', theme: 'rrs',
     title: 'Red Ribbon Society | Speakeasy Bar in Downtown Asheville',
     description: 'Asheville’s truest speakeasy, in the Flat Iron’s old boiler room: Prohibition-era cocktails with hyperlocal ingredients, wood-fired bites, and velvet and brass.',
-    schemaExtra: { sameAs: [venues.rrs.instagram] },
     body: (v) => `
-${hero({ img: 'rrs-hero', title: 'Descend and delight', eyebrow: 'Below ground', lede: esc(v.lede), name: 'Red Ribbon Society', logo: svgMono('rrs-light', 'vlogo vlogo--rrs') })}
+${hero({ img: 'rrs-hero', title: 'Descend and delight', lede: esc(v.lede), name: 'Red Ribbon Society', logo: svgMono('rrs-light', 'vlogo vlogo--rrs') })}
 <section class="wrap split">
-  <div><h2 class="display">Prohibition cocktails with Asheville flair</h2><p class="lede">Find the hallway, take the stairs, and leave the street behind. Cocktails here are built from weeds, cuttings, and remnants from Luminosa’s kitchen, poured to jazz classics and whispered conversation.</p><p><a href="${v.instagram}">Follow @redribbonsociety</a> for what’s shaking tonight.</p></div>
+  <div><h2 class="display">Prohibition cocktails with Asheville flair</h2><p class="lede">Find the hallway, take the stairs, and leave the street behind. Cocktails here are built from weeds, cuttings, and remnants from Luminosa’s kitchen, poured to jazz classics and whispered conversation.</p></div>
   ${hoursBlock(v)}
 </section>
-${strip(['rrs-descent', 'rrs-bar', 'rrs-pour', 'rrs-cocktail', 'rrs-tray', 'rrs-light'], 'Red Ribbon Society photos')}
+${strip(['rrs-descent', 'rrs-descent-3', 'rrs-bar', 'rrs-chemist', 'rrs-rosita', 'rrs-pour', 'rrs-tray', 'rrs-kewanee', 'rrs-light'], 'Red Ribbon Society photos')}
 <div class="wrap">${menuBlock('rrs')}</div>
 ${ctaBand({ title: 'The most secluded gatherings in town', text: 'Book Red Ribbon Society for up to 24 seated or 40 standing.', href: '/events/#spaces', label: 'Plan a private event', img: 'rrs-events' })}`,
   });
 }
 
 /* ---------------- EVENTS ---------------- */
+const spaceImgs = { rooftop: ['space-rooftop', 'roof-patio3', 'roof-patio2', 'roof-patio1', 'roof-night'], 'red-ribbon-society': ['space-rrs', 'gather-rrs-2', 'space-rrs-2', 'gather-rrs-4'], 'iron-works': ['space-ironworks', 'gather-iw-2', 'gather-iw-3', 'space-ironworks-2', 'gather-iw-5', 'gather-iw-6'], luminosa: ['space-luminosa', 'gather-lumi-2', 'gather-lumi-3', 'gather-lumi-4', 'gather-lumi-5', 'gather-lumi-6', 'gather-lumi-7', 'gather-lumi-pdr'], 'luminosa-apex': ['space-apex', 'gather-apex-2', 'gather-apex-3', 'gather-apex-4'], 'lb-jackson': ['space-lbjackson'], broadcast: ['space-broadcast'] };
 function events() {
   const S = spaces;
   const body = `
-${hero({ img: 'gather-hero', title: 'Gather & Celebrate', eyebrow: 'Private events', lede: esc(S.intro.lede), actions: btn('#inquire', 'Start an inquiry', 'btn--light'), size: 'mid' })}
+${hero({ img: 'gather-hero', title: 'Gather & Celebrate', lede: esc(S.intro.lede), actions: btn('#inquire', 'Start an inquiry', 'btn--light'), size: 'mid' })}
 <section class="wrap occasions" aria-labelledby="occ-h">
   ${sectionHead('Every kind of occasion', '', 'occ-h')}
   <ul class="occ">${S.occasions.map((o) => `<li><figure>${pic(o.img, { sizes: '(min-width: 1000px) 30vw, 80vw' })}</figure><h3>${esc(o.title)}</h3><p>${esc(o.text)}</p></li>`).join('')}</ul>
@@ -420,7 +479,7 @@ ${hero({ img: 'gather-hero', title: 'Gather & Celebrate', eyebrow: 'Private even
     <thead><tr><th scope="col">Space</th><th scope="col">Seated</th><th scope="col">Reception</th><th scope="col">Sq ft</th><th scope="col">Privacy</th></tr></thead>
     <tbody>${S.spaces.map((s) => `<tr><th scope="row"><a href="#space-${s.slug}">${esc(s.name)}</a></th><td>${s.seated}</td><td>${s.reception}</td><td>${s.sqft.toLocaleString()}</td><td>${s.privacy}</td></tr>`).join('')}</tbody>
   </table></div>
-  <div class="spaces">${S.spaces.map((s) => `<article class="space" id="space-${s.slug}"><figure>${pic(s.img, { sizes: '(min-width: 900px) 45vw, 92vw' })}</figure><div><h3>${esc(s.name)}</h3><p>${esc(s.text)}</p><p class="space__cap">${s.seated} seated · ${s.reception} reception · ${s.sqft.toLocaleString()} sq ft · ${s.privacy}</p></div></article>`).join('')}</div>
+  <div class="spaces">${S.spaces.map((s) => `<article class="space" id="space-${s.slug}">${carousel(spaceImgs[s.slug] || [s.img], s.name + ' photos', '(min-width: 900px) 50vw, 92vw')}<div><h3>${esc(s.name)}</h3><p>${esc(s.text)}</p><p class="space__cap">${s.seated} seated · ${s.reception} reception · ${s.sqft.toLocaleString()} sq ft · ${s.privacy}</p></div></article>`).join('')}</div>
 </section>
 <section class="inquire theme-dark" id="inquire" aria-labelledby="inq-h">
   <div class="wrap inquire__inner">
@@ -442,10 +501,10 @@ function offerCta(o) { return o.cta === 'book' ? btn(bookUrl({ rate: o.rate }), 
 function offersPages() {
   const list = offers.offers.filter((o) => o.active !== false);
   const body = `
-${hero({ img: 'offer-winter', title: 'Special Offers', eyebrow: 'Packages & rates', lede: esc(offers.intro.lede), size: 'mid' })}
+${hero({ img: 'offer-winter', title: 'Special Offers', lede: esc(offers.intro.lede), size: 'mid' })}
 <section class="wrap offers">${list.map((o, i) => `<article class="offer${i % 2 ? ' offer--rev' : ''}">
-  <figure class="wedge${i % 2 ? '' : ' wedge--l'}">${pic(o.img, { sizes: '(min-width: 900px) 45vw, 92vw' })}</figure>
-  <div><p class="kicker kicker--dark">${esc(o.season)}</p><h2 class="display"><a href="/special-offers/${o.slug}/">${esc(o.name)}</a></h2><p class="lede">${esc(o.teaser)}</p>${o.includes ? `<ul class="ticks">${o.includes.map((x) => `<li>${esc(x)}</li>`).join('')}</ul>` : ''}<p class="terms">${esc(o.terms)}</p><p class="actions">${offerCta(o)} <a class="more" href="/special-offers/${o.slug}/">Offer details</a></p></div>
+  <figure>${pic(o.img, { sizes: '(min-width: 900px) 45vw, 92vw' })}</figure>
+  <div><h2 class="display"><a href="/special-offers/${o.slug}/">${esc(o.name)}</a></h2><p class="offer__when">${esc(o.season)}</p><p class="lede">${esc(o.teaser)}</p>${o.includes ? `<ul class="ticks">${o.includes.map((x) => `<li>${esc(x)}</li>`).join('')}</ul>` : ''}<p class="terms">${esc(o.terms)}</p><p class="actions">${offerCta(o)} <a class="more" href="/special-offers/${o.slug}/">Offer details</a></p></div>
 </article>`).join('')}</section>
 ${ctaBand({ title: 'An offer for later', text: 'When a new package rolls out (and they always do), subscribers hear first.', href: '#news-h', label: 'Get Postcards from the Flat Iron', tone: 'paper' })}`;
   page('/special-offers/', layout({ path: '/special-offers/', title: 'Hotel Deals & Packages in Asheville', description: 'Book direct for exclusive Flat Iron Hotel packages: Winter Escape savings, the MICHELIN-inspired Savor the Stars night, and a guided fly fishing experience.', body, headerTone: 'over', preload: preloadHero('offer-winter'),
@@ -454,8 +513,8 @@ ${ctaBand({ title: 'An offer for later', text: 'When a new package rolls out (an
     const body = `
 <nav class="crumbs wrap" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/special-offers/">Special Offers</a> / <span aria-current="page">${esc(o.name)}</span></nav>
 <article class="wrap split offerpage">
-  <figure class="wedge wedge--l">${pic(o.img, { sizes: '(min-width: 900px) 50vw, 100vw', eager: true })}</figure>
-  <div><p class="kicker kicker--dark">${esc(o.season)}</p><h1 class="display">${esc(o.name)}</h1><p class="lede">${esc(o.text)}</p>${o.includes ? `<h2 class="h-small">Included</h2><ul class="ticks">${o.includes.map((x) => `<li>${esc(x)}</li>`).join('')}</ul>` : ''}<p class="terms">${esc(o.terms)}</p><p class="actions">${offerCta(o)}</p></div>
+  <figure>${pic(o.img, { sizes: '(min-width: 900px) 50vw, 100vw', eager: true })}</figure>
+  <div><h1 class="display">${esc(o.name)}</h1><p class="offer__when">${esc(o.season)}</p><p class="lede">${esc(o.text)}</p>${o.includes ? `<h2 class="h-small">Included</h2><ul class="ticks">${o.includes.map((x) => `<li>${esc(x)}</li>`).join('')}</ul>` : ''}<p class="terms">${esc(o.terms)}</p><p class="actions">${offerCta(o)}</p></div>
 </article>
 ${o.cta === 'book' ? `<div class="wrap bookwrap">${bookingBar({ rate: o.rate })}</div>` : ''}`;
     page(`/special-offers/${o.slug}/`, layout({ path: `/special-offers/${o.slug}/`, title: `${o.name} | Special Offers`, description: `${o.name} at the Flat Iron Hotel, Asheville. ${o.teaser}`, body, ogImage: o.img, bookOpts: { rate: o.rate },
@@ -465,22 +524,12 @@ ${o.cta === 'book' ? `<div class="wrap bookwrap">${bookingBar({ rate: o.rate })}
 
 /* ---------------- ASHEVILLE GUIDE ---------------- */
 function asheville() {
-  const cats = [...new Set(guide.places.map((p) => p.category))].sort();
   const body = `
-${hero({ img: 'gal-asheville-5', title: 'Guide to Asheville', eyebrow: 'The city with a hundred faces', lede: esc(guide.intro.lede), size: 'mid' })}
-<section class="wrap guide" aria-label="Places">
-  <div class="filter" role="radiogroup" aria-label="Filter by category">
-    <label class="chip"><input type="radio" name="gcat" value="all" checked><span>All</span></label>
-    ${cats.map((c) => `<label class="chip"><input type="radio" name="gcat" value="${slugify(c)}"><span>${esc(c)}</span></label>`).join('')}
-  </div>
-  <ol class="places">${guide.places.map((d) => `<li class="place" data-cat="${slugify(d.category)}" id="${d.slug}">
-    <span class="place__min"><b>${d.walk >= 60 ? Math.floor(d.walk / 60) + 'h ' + (d.walk % 60) : d.walk}</b><small>${d.walk >= 60 ? 'm walk' : 'min walk'}</small></span>
-    <div class="place__body"><h2>${esc(d.name)}</h2><p>${esc(d.blurb)}</p><p class="place__meta"><span>${esc(d.category)}</span>${d.drive && d.walk > 15 ? `<span>${d.drive} min drive</span>` : ''}</p></div>
-    <p class="place__links">${d.url ? `<a href="${attr(d.url)}" rel="noopener">Website</a>` : ''}<a href="https://www.google.com/maps/dir/?api=1&amp;origin=20+Battery+Park+Ave+Asheville+NC&amp;destination=${encodeURIComponent(d.name + ', ' + (d.address || 'Asheville, NC'))}&amp;travelmode=walking" rel="noopener">Directions</a></p>
-  </li>`).join('')}</ol>
-</section>
-${ctaBand({ title: 'Let us plan the day', text: 'Our concierge team will build your Asheville itinerary before you arrive, from dinner reservations to the best running routes.', href: `mailto:${site.email}`, label: 'Email the concierge', img: 'gal-asheville-12' })}`;
-  page('/asheville/', layout({ path: '/asheville/', title: 'Things to Do Near the Flat Iron Hotel in Downtown Asheville', description: '65 favorite restaurants, bars, galleries, museums, and music venues near the Flat Iron Hotel in downtown Asheville, sorted by walking time.', body, headerTone: 'over', preload: preloadHero('gal-asheville-5'),
+${hero({ img: 'gal-asheville-5', title: 'Guide to Asheville', lede: esc(guide.intro.lede), size: 'mid' })}
+${photoRow(['strip-jackson', 'gal-asheville-11', 'strip-grove', 'offer-hiker', 'strip-orangepeel', 'gal-asheville-16'], 'Asheville scenes', 'prow--tight')}
+<section class="wrap guide" aria-label="Places">${cityMap({ full: true })}</section>
+${ctaBand({ title: 'Ask the front desk', text: 'Our team lives here and loves it. Stop by on your way out, or call ahead for dinner ideas, directions, and what’s on this week.', href: tel(site.phone), label: `Call ${site.phone}`, img: 'gal-asheville-12' })}`;
+  page('/asheville/', layout({ path: '/asheville/', title: 'Things to Do Near the Flat Iron Hotel in Downtown Asheville', description: '65 favorite restaurants, bars, galleries, museums, and music venues near the Flat Iron Hotel in downtown Asheville, with walking times and a map.', body, headerTone: 'over', preload: preloadHero('gal-asheville-5'),
     schema: [breadcrumbs([['Home', '/'], ['Asheville Guide', '/asheville/']]), { '@type': 'ItemList', name: 'Places near the Flat Iron Hotel', itemListElement: guide.places.map((d, i) => ({ '@type': 'ListItem', position: i + 1, item: { '@type': 'Place', name: d.name, description: d.blurb, ...(d.address ? { address: d.address } : {}), ...(d.lat ? { geo: { '@type': 'GeoCoordinates', latitude: d.lat, longitude: d.lng } } : {}), ...(d.url ? { url: d.url } : {}) } })) }] }));
 }
 
@@ -496,44 +545,14 @@ function history() {
     ['2024', 'Doors open again', 'In May 2024, the Flat Iron Hotel welcomes its first guests and diners. That December, a handcrafted star shines from the roof once more.', 'hist-opening'],
   ];
   const body = `
-${hero({ img: 'hist-skyline', title: 'What a century of love can do', eyebrow: 'Our story', lede: 'For nearly 100 years, the Flat Iron was an office building at the center of Asheville. Here is how a wedge of brick and limestone became one of the South’s most celebrated hotels.', size: 'mid' })}
+${hero({ img: 'hist-skyline', title: 'What a century of love can do', lede: 'For nearly 100 years, the Flat Iron was an office building at the center of Asheville. Here is how a wedge of brick and limestone became one of the South’s most celebrated hotels.', size: 'mid' })}
 <section class="wrap timeline" aria-label="Timeline">
   <ol>${tl.map(([y, h, t, img]) => `<li class="tl"><p class="tl__year">${y}</p><div class="tl__body"><h2>${h}</h2><p>${t}</p></div><figure class="tl__img">${pic(img, { sizes: '(min-width: 900px) 30vw, 90vw' })}</figure></li>`).join('')}</ol>
 </section>
 <section class="quote wrap"><blockquote><p>“${esc(site.quote.text)}”</p><cite>${esc(site.quote.by)}</cite></blockquote></section>
-${ctaBand({ title: 'Read all about it', text: 'Stories from the building, the kitchen, and the street, in the Flat Iron Gazette.', href: '/1926/', label: 'Open the 1926 Gazette', img: 'hist-wwnc' })}`;
+${ctaBand({ title: 'Stay in a piece of history', text: 'Seventy-one former offices, a hand-operated elevator, and a century of stories, one floor at a time.', href: '/rooms-and-suites/', label: 'See rooms & suites', img: 'hist-wwnc' })}`;
   page('/history/', layout({ path: '/history/', title: 'History of the Flat Iron Building, Asheville (1926)', description: 'The story of Asheville’s 1926 Flat Iron Building: architect Albert C. Wirth, WWNC radio, Jimmie Rodgers’ first broadcast, and its 2024 rebirth as a hotel.', body, headerTone: 'over', preload: preloadHero('hist-skyline'),
     schema: [breadcrumbs([['Home', '/'], ['Our Story', '/history/']]), { '@type': 'LandmarksOrHistoricalBuildings', name: 'Flat Iron Building (Asheville, North Carolina)', address: { '@type': 'PostalAddress', streetAddress: '20 Battery Park Ave', addressLocality: 'Asheville', addressRegion: 'NC', postalCode: '28801' }, description: 'A nine-story Beaux-Arts wedge-shaped office building designed by Albert C. Wirth, completed in 1926 and restored as the Flat Iron Hotel in 2024.', sameAs: 'https://en.wikipedia.org/wiki/Flat_Iron_Building_(Asheville,_North_Carolina)' }] }));
-}
-
-function gazette() {
-  const stories = [
-    ['Historic elevator rides again!', 'A century of service resumes after years of restoration. Step in past the sliding gates with an attendant, and your ascent begins.', '/history/', 'home-elevator', 'lead'],
-    ['Entranced by the entrance', 'Step into the lobby and you’re enveloped in a fantasia of dancing cats, prankster pigs, and rolling hills, presided over by a red piano.', '/history/', 'g-piano'],
-    ['Breakfast in the sky, a first for North Carolina', 'Biscuit sandwiches, iced coffee, and fresh cookies (why, of course you can start the day with cookies).', '/rooftop-caffe/', 'g-caffe'],
-    ['Chefs fight floods with fire', 'In a hurricane’s wake, where others might have packed up, Graham House, Sean McMullen, and their team dug deep. The result? A MICHELIN-winning stake in the ground.', '/dining/', 'g-the-boys'],
-    ['Lemon pizza astonishes and delights', 'Chef House’s must-try pie, crispy, cheesy, and tangy, has swept Asheville into culinary euphoria.', '/dining/', 'g-lemon'],
-    ['Locals found cozying up on rooftop', 'Are you a grand patio, cozy patio, or pointy patio sort of person? One finds out quickly up here.', '/rooftop/', 'g-rooftop'],
-    ['Is the Apex Suite the peak of everything?', 'Back from a day of gallivanting, and look: a chaise lounge waiting for a happy soul to plop down.', '/rooms-and-suites/apex/', 'g-apex'],
-    ['Housekeepers tell all!', 'Each ribbon on your welcome iron is hand-tied, in batches of a hundred or more.', '/rooms-and-suites/', 'g-iron-on-bed'],
-    ['Secret hangout discovered beneath Wall Street', 'Velvet, brass, and Prohibition-era cocktails in the old boiler room.', '/red-ribbon-society/', 'g-ribbon'],
-    ['On Fridays, we go drumming', 'The Flat Iron looks right over Pritchard Park, where a revered drum circle continues to this day.', '/asheville/', 'g-drums'],
-    ['“Death before spring mix!” say chefs', '“We treat vegetables like a protein; we give them the respect they deserve.”', '/dining/', 'g-graham'],
-    ['A star shines over Asheville again', 'Ninety-five years after the first, a handcrafted star lights the roof each December.', '/history/', 'g-star'],
-  ];
-  const [leadStory, ...rest] = stories;
-  const body = `
-<div class="gazette">
-  <header class="gz__mast wrap">
-    <p class="gz__dateline"><span>Asheville, N.C.</span><span>Est. 1926</span><span>Price: one elevator ride</span></p>
-    <h1 class="gz__title">${svgMono('newspaper', 'gz__logo', 'The Flat Iron Gazette')}</h1>
-    <p class="gz__sub">Asheville icon reborn as hotel &amp; restaurant: hundred-year-old office tower strides into its second century</p>
-  </header>
-  <section class="gz__lead wrap"><a href="${leadStory[2]}"><figure>${pic(leadStory[3], { sizes: '(min-width: 900px) 60vw, 100vw', eager: true })}</figure><h2>${esc(leadStory[0])}</h2><p>${esc(leadStory[1])}</p></a></section>
-  <section class="gz__grid wrap">${rest.map(([h, t, href, img]) => `<article><a href="${href}"><figure>${pic(img, { sizes: '(min-width: 900px) 30vw, 90vw' })}</figure><h2>${esc(h)}</h2><p>${esc(t)}</p></a></article>`).join('')}</section>
-  <p class="wrap center"><a class="btn btn--line" href="/history/">The full history</a></p>
-</div>`;
-  page('/1926/', layout({ path: '/1926/', title: 'The Flat Iron Gazette | Welcome to 1926', description: 'Headlines from the Flat Iron Hotel: the historic elevator, rooftop breakfast, Luminosa’s lemon pizza, a speakeasy beneath Wall Street, and more.', body, theme: 'news', preload: preloadHero('home-elevator', '(min-width: 900px) 60vw, 100vw'), schema: [breadcrumbs([['Home', '/'], ['1926 Gazette', '/1926/']])] }));
 }
 
 /* ---------------- GALLERY ---------------- */
@@ -541,15 +560,15 @@ function gallery() {
   const groups = { hotel: 'The Hotel', fb: 'Food & Drink', asheville: 'Asheville' };
   const keys = Object.keys(imeta).filter((k) => k.startsWith('gal-'));
   const body = `
-<section class="wrap page-head"><p class="kicker kicker--dark">Gallery</p><h1 class="display">A sight to behold</h1><p class="lede">The hotel, the plates and pours, and the city just outside.</p></section>
+<section class="wrap page-head"><h1 class="display">A sight to behold</h1><p class="lede">The hotel, the plates and pours, and the city just outside.</p></section>
 <section class="wrap" aria-label="Photos">
   <div class="filter" role="radiogroup" aria-label="Filter photos">
     <label class="chip"><input type="radio" name="gal" value="all" checked><span>All</span></label>
     ${Object.entries(groups).map(([k, v]) => `<label class="chip"><input type="radio" name="gal" value="${k}"><span>${esc(v)}</span></label>`).join('')}
   </div>
-  <ul class="masonry" data-lightbox>${keys.map((k) => `<li data-cat="${k.split('-')[1]}"><button type="button" aria-label="Enlarge: ${attr(imeta[k] && (C('images.json')[k].alt))}" data-full="/assets/img/${k}-${imeta[k].widths.at(-1)}.webp">${pic(k, { sizes: '(min-width: 1100px) 25vw, (min-width: 700px) 33vw, 50vw' })}</button></li>`).join('')}</ul>
+  <ul class="masonry" data-lb-group>${keys.map((k) => `<li data-cat="${k.split('-')[1]}">${zoom(k, '(min-width: 1100px) 25vw, (min-width: 700px) 33vw, 50vw')}</li>`).join('')}</ul>
 </section>
-<dialog class="lightbox" aria-label="Photo viewer"><button class="lightbox__close" aria-label="Close">${icons.close}</button><button class="lightbox__nav lightbox__prev" aria-label="Previous">${icons.chevL}</button><img alt=""><button class="lightbox__nav lightbox__next" aria-label="Next">${icons.chevR}</button><p class="lightbox__cap"></p></dialog>`;
+`;
   page('/gallery/', layout({ path: '/gallery/', title: 'Photo Gallery', description: 'Photos of the Flat Iron Hotel in downtown Asheville: rooms and suites, Luminosa, the rooftop bar and caffé, Red Ribbon Society, and the city around us.', body, schema: [breadcrumbs([['Home', '/'], ['Gallery', '/gallery/']])] }));
 }
 
@@ -563,7 +582,7 @@ function faqPage() {
     .replace('our event inquiry form', '<a href="/events/#inquire">our event inquiry form</a>')
     .replace('Book on OpenTable', `Book on <a href="${venues.luminosa.reserve}">OpenTable</a>`);
   const body = `
-<section class="wrap page-head"><p class="kicker kicker--dark">FAQs</p><h1 class="display">${esc(faq.intro.title)}</h1><p class="lede">${linkify(faq.intro.lede)}</p>
+<section class="wrap page-head"><h1 class="display">${esc(faq.intro.title)}</h1><p class="lede">${linkify(faq.intro.lede)}</p>
 <nav class="chips" aria-label="FAQ topics">${faq.groups.map((g) => `<a class="chip" href="#${g.id}">${esc(g.name)}</a>`).join('')}</nav></section>
 <div class="wrap faq">${faq.groups.map((g) => `<section id="${g.id}" aria-labelledby="${g.id}-h"><h2 id="${g.id}-h">${esc(g.name)}</h2>${g.items.map(([q, a]) => `<details><summary>${esc(q)}</summary><p>${linkify(a)}</p></details>`).join('')}</section>`).join('')}</div>`;
   page('/frequently-asked-questions/', layout({ path: '/frequently-asked-questions/', title: 'FAQs: Parking, Pets, Check-in & More', description: 'Flat Iron Hotel FAQs: check-in 4pm, check-out 11am, $30 valet parking, dog-friendly rooms, Marriott Bonvoy points, accessibility, dining, and events.', body,
@@ -573,9 +592,11 @@ function faqPage() {
 /* ---------------- PRESS ---------------- */
 function pressPage() {
   const body = `
-<section class="wrap page-head"><p class="kicker kicker--dark">Press</p><h1 class="display">${esc(press.intro.title)}</h1><p class="lede">When reporters come to rest under this copper-ridged roof, they leave with plenty to say. Press inquiries: <a href="mailto:theflatironhotel@sprouthouseagency.com">theflatironhotel@sprouthouseagency.com</a></p></section>
-<section class="wrap"><ul class="press">${press.items.map((p) => `<li><a href="${attr(p.url)}" rel="noopener"><span class="press__outlet">${esc(p.outlet)}</span><span class="press__title">${esc(p.title)}</span><span class="press__ex">${esc(p.excerpt)}</span><span class="press__go">Read the story</span></a></li>`).join('')}</ul></section>`;
-  page('/press/', layout({ path: '/press/', title: 'Press & Awards', description: 'The Flat Iron Hotel in the news: Travel + Leisure, Southern Living, Garden & Gun, CNN, U.S. News, and the MICHELIN Guide on Luminosa.', body, schema: [breadcrumbs([['Home', '/'], ['Press', '/press/']])] }));
+${hero({ img: 'press-halls', title: 'The word on the street', lede: 'When reporters come to rest under this copper-ridged roof, they leave with plenty to say. Press inquiries: <a href="mailto:theflatironhotel@sprouthouseagency.com">theflatironhotel@sprouthouseagency.com</a>', size: 'mid' })}
+<section class="wrap pressgrid-wrap"><ul class="pressgrid">${press.items.map((p) => `<li><a href="${attr(p.url)}" rel="noopener">
+  <span class="pressgrid__img">${pic(p.img, { sizes: '(min-width: 1100px) 30vw, (min-width: 700px) 45vw, 92vw' })}</span>
+  <span class="press__outlet">${esc(p.outlet)}</span><span class="press__title">${esc(p.title)}</span><span class="press__ex">${esc(p.excerpt)}</span><span class="press__go">Read the story ${icons.arrow}</span></a></li>`).join('')}</ul></section>`;
+  page('/press/', layout({ path: '/press/', title: 'Press & Awards', description: 'The Flat Iron Hotel in the news: Travel + Leisure, Southern Living, Garden & Gun, CNN, U.S. News, and the MICHELIN Guide on Luminosa.', body, headerTone: 'over', preload: preloadHero('press-halls'), schema: [breadcrumbs([['Home', '/'], ['Press', '/press/']])] }));
 }
 
 /* ---------------- LEGAL ---------------- */
@@ -599,7 +620,7 @@ function legal(file, p, title, desc, heroImg) {
 function notFound() {
   const body = `<section class="nf">
   <div class="nf__media">${pic('404-elevator', { sizes: '100vw', eager: true })}</div>
-  <div class="wrap nf__body"><p class="kicker">404</p><h1 class="display">Wrong floor</h1><p class="lede">The page you’re after isn’t on this floor. Let the attendant take you somewhere better.</p>
+  <div class="wrap nf__body"><p class="nf__code" aria-hidden="true">404</p><h1 class="display">Wrong floor</h1><p class="lede">The page you’re after isn’t on this floor. Let the attendant take you somewhere better.</p>
   <ul class="nf__links"><li><a href="/rooms-and-suites/">Rooms &amp; Suites</a></li><li><a href="/dining/">Luminosa</a></li><li><a href="/rooftop/">The Rooftop</a></li><li><a href="/red-ribbon-society/">Red Ribbon Society</a></li><li><a href="/">The lobby</a></li></ul></div>
 </section>`;
   page('/404.html', layout({ path: '/404.html', title: 'Page not found', description: 'This page could not be found.', body, noindex: true, theme: 'dark', headerTone: 'over' }), { file: '404.html', noSitemap: true });
@@ -620,7 +641,7 @@ function extras() {
 - Opened as a hotel: May 2024, after a five-year restoration of the 1926 Flat Iron Building (architect Albert C. Wirth; developer L. B. Jackson).
 - Rooms: 71, in eight types (Apex King Suite, King, Double Queen, Premier King Suite, Double Queen Suite, Queen, Bunk Suite, Nook). Accessible Queen and Double Queen rooms available.
 - Check-in 4pm; check-out 11am; minimum check-in age 21. Valet parking $30/day. Dogs welcome (up to two, 50 lb each, $150 per stay). Non-smoking.
-- Dining: Luminosa (MICHELIN Green Star + Bib Gourmand; Italian and modern Appalachian; Executive Chef Graham House). The Flat Iron Rooftop (bar). The Rooftop Caffé (breakfast; North Carolina's only rooftop breakfast). Red Ribbon Society (basement speakeasy).
+- Dining: Luminosa (MICHELIN Green Star + Bib Gourmand; Italian and modern Appalachian; Executive Chef Graham House, Chef de Cuisine Jacob Maust; dinner nightly, Sunday brunch). The Flat Iron Rooftop (bar). The Rooftop Caffé (breakfast on the roof). Red Ribbon Society (basement speakeasy).
 - Recognition: ${site.awards.map((a) => `${a.title} (${a.by})`).join('; ')}.
 - Events: 10 to 100 guests across seven spaces, from the rooftop (90 reception) to the Broadcast Room (16 seated).
 
@@ -651,7 +672,8 @@ ${roomsData.rooms.map((r) => `- [${r.name}](${U}/rooms-and-suites/${r.slug}/): $
 /offer/:slug/                /special-offers/:slug/                 301
 /offer/fall-for-asheville/   /special-offers/                       302
 /north-carolina-hotel-deals/ /special-offers/                       301
-/1926-2/                     /1926/                                 301
+/1926-2/                     /history/                              301
+/1926/                       /history/                              301
 /the-hotel/                  /history/                              301
 /destination/*               /asheville/                            301
 /destination-category/*      /asheville/                            301
@@ -690,7 +712,7 @@ ASSETS.css = `/assets/site.${hash(css)}.css`;
 ASSETS.cssInline = css;
 ASSETS.js = `/assets/site.${hash(js)}.js`;
 
-home(); rooms(); luminosa(); rooftop(); caffe(); rrs(); events(); offersPages(); asheville(); history(); gazette(); gallery(); faqPage(); pressPage();
+home(); rooms(); luminosa(); rooftop(); caffe(); rrs(); events(); offersPages(); asheville(); history(); gallery(); faqPage(); pressPage();
 legal('privacy.txt', '/privacy-policy/', 'Privacy Policy', 'How the Flat Iron Hotel collects, uses, and protects your personal information.');
 legal('accessibility.txt', '/accessibility-statement/', 'Accessibility', 'Accessible rooms, public spaces, and website accessibility at the Flat Iron Hotel in Asheville.');
 notFound();

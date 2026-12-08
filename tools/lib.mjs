@@ -101,7 +101,7 @@ export function hotelSchema() {
     knowsLanguage: ['en', 'es', 'ru'],
     foundingDate: '2024-05',
     award: site.awards.map((x) => `${x.title}, ${x.by}`),
-    amenityFeature: ['Free high-speed Wi-Fi', 'Valet parking', 'Pet friendly', 'Restaurant', 'Rooftop bar', 'Speakeasy bar', 'Breakfast café', 'Meeting rooms', 'Event spaces', 'Restored 1926 elevator', 'Wheelchair-accessible public spaces', 'Luggage storage', 'Concierge', 'Daily housekeeping']
+    amenityFeature: ['Free high-speed Wi-Fi', 'Valet parking', 'Pet friendly', 'Restaurant', 'Rooftop bar', 'Speakeasy bar', 'Breakfast café', 'Meeting rooms', 'Event spaces', 'Restored 1926 elevator', 'Wheelchair-accessible public spaces', 'Luggage storage', 'Daily housekeeping']
       .map((name) => ({ '@type': 'LocationFeatureSpecification', name, value: true })),
     containsPlace: [
       { '@id': `${site.url}/dining/#restaurant` },
@@ -121,8 +121,17 @@ export function breadcrumbs(trail) {
 }
 
 /* ---------- Shell ---------- */
+export function contactList(cls = '') {
+  const a = site.address;
+  return `<ul class="contact ${cls}">
+    <li>${icons.pin}<a href="${site.map}">${a.street}, ${a.city}, ${a.region} ${a.zip}</a></li>
+    <li>${icons.phone}<a href="${tel(site.phone)}">${site.phone}</a></li>
+    <li>${icons.mail}<a href="mailto:${site.email}">${site.email}</a></li>
+  </ul>`;
+}
+const dine = () => site.nav.find((n) => n.children);
 const navHtml = () => site.nav.map((n) => n.children
-  ? `<li class="menu__group"><span class="menu__label">${esc(n.label)}</span><ul>${n.children.map((c) => `<li><a href="${c.href}"><span class="menu__big">${esc(c.label)}</span><span class="menu__note">${esc(c.note)}</span></a></li>`).join('')}</ul></li>`
+  ? `<li class="menu__group"><span class="menu__big menu__big--group">${esc(n.label)}</span><ul class="menu__sub">${n.children.map((c) => `<li><a href="${c.href}"><span class="menu__subname">${esc(c.label)}</span><span class="menu__note">${esc(c.note)}</span></a></li>`).join('')}</ul></li>`
   : `<li><a href="${n.href}"><span class="menu__big">${esc(n.label)}</span></a></li>`).join('');
 
 export function layout({ path: p, title, description, body, theme = 'paper', schema = [], ogImage, preload = '', headerTone = 'light', noindex = false, bookOpts = {} }) {
@@ -160,7 +169,10 @@ ${preload}
   <div class="hdr__bar">
     <a class="hdr__logo" href="/" aria-label="The Flat Iron Hotel, home">${svgMono('logo-light', 'logo')}</a>
     <nav class="hdr__quick" aria-label="Quick links">
-      <a href="/rooms-and-suites/">Rooms</a><a href="/dining/">Dine</a><a href="/events/">Gather</a><a href="/special-offers/">Offers</a>
+      <a href="/rooms-and-suites/">Rooms</a>
+      <div class="hdr__dd"><button type="button" aria-expanded="false" aria-controls="dd-dine">Dine &amp; Drink</button>
+        <ul id="dd-dine" class="hdr__ddlist">${dine().children.map((c) => `<li><a href="${c.href}"><span>${esc(c.label)}</span><small>${esc(c.note)}</small></a></li>`).join('')}</ul></div>
+      <a href="/events/">Gather</a><a href="/special-offers/">Offers</a>
     </nav>
     <a class="btn btn--red hdr__book" href="${bookUrl(bookOpts)}" data-book>Book</a>
     <button class="hdr__menu" aria-expanded="false" aria-controls="menu" aria-label="Menu"><span class="burger" aria-hidden="true"></span><span class="hdr__menu-t">Menu</span></button>
@@ -171,8 +183,8 @@ ${preload}
     <nav aria-label="Main"><ul class="menu__list">${navHtml()}</ul></nav>
     <aside class="menu__side">
       ${svgMono('emblem-light', 'menu__emblem')}
-      <p class="menu__addr"><a href="${site.map}">${a.street}<br>${a.city}, ${a.region} ${a.zip}</a></p>
-      <p><a href="${tel(site.phone)}">${site.phone}</a><br><a href="mailto:${site.email}">${site.email}</a></p>
+      ${contactList('contact--light')}
+      <figure class="menu__photo">${pic('space-rooftop', { sizes: '(min-width: 800px) 30vw, 90vw', alt: 'The Flat Iron Rooftop at dusk' })}</figure>
       <ul class="menu__small">${site.footerNav.map((n) => `<li><a href="${n.href}">${esc(n.label)}</a></li>`).join('')}</ul>
     </aside>
   </div>
@@ -180,6 +192,7 @@ ${preload}
 <main id="main">
 ${body}
 </main>
+<dialog class="lightbox" aria-label="Photo viewer"><button class="lightbox__close" aria-label="Close">${icons.close}</button><button class="lightbox__nav lightbox__prev" aria-label="Previous photo">${icons.chevL}</button><figure class="lightbox__fig"><img alt=""><figcaption class="lightbox__cap"></figcaption></figure><button class="lightbox__nav lightbox__next" aria-label="Next photo">${icons.chevR}</button></dialog>
 ${footer()}
 <nav class="dock" aria-label="Quick actions">
   <a href="${tel(site.phone)}">${icons.phone}<span>Call</span></a>
@@ -196,8 +209,10 @@ ${footer()}
 }
 
 function footer() {
-  const a = site.address;
   return `<footer class="ftr">
+  <div class="ftr__photo">${pic('home-footer', { sizes: '100vw', alt: 'The Flat Iron Hotel in downtown Asheville, seen from the hills' })}
+    <span class="ftr__stamp">${pic('cut-stamp', { sizes: '150px', alt: '' })}</span>
+  </div>
   <section class="news" aria-labelledby="news-h">
     <div class="wrap news__inner">
       <div>
@@ -212,17 +227,14 @@ function footer() {
   </section>
   <div class="wrap ftr__grid">
     <div class="ftr__brand">
-      ${svgMono('emblem-light', 'ftr__emblem')}
-      <p class="ftr__tag">A 1926 icon at the heart of Asheville.</p>
+      ${svgMono('logo-light', 'ftr__logo')}
+      <p class="ftr__tag">An Asheville icon since 1926.</p>
+      ${contactList('contact--light')}
+      <p class="ftr__note">Check-in 4pm, check-out 11am. Valet parking $30 a night.</p>
       <ul class="ftr__social">
         <li><a href="${site.social.instagram}" aria-label="Instagram">${icons.ig}</a></li>
         <li><a href="${site.social.facebook}" aria-label="Facebook">${icons.fb}</a></li>
       </ul>
-    </div>
-    <div>
-      <h2 class="ftr__h">Visit</h2>
-      <address><a href="${site.map}">${a.street}<br>${a.city}, ${a.region} ${a.zip}</a><br><a href="${tel(site.phone)}">${site.phone}</a><br><a href="mailto:${site.email}">${site.email}</a></address>
-      <p class="ftr__note">Check-in 4pm, check-out 11am<br>Valet parking $30 per day</p>
     </div>
     <nav aria-label="Stay and dine">
       <h2 class="ftr__h">Stay &amp; dine</h2>
@@ -232,6 +244,10 @@ function footer() {
       <h2 class="ftr__h">More</h2>
       <ul><li><a href="/asheville/">Asheville Guide</a></li><li><a href="/history/">Our Story</a></li>${site.footerNav.map((n) => `<li><a href="${n.href}">${esc(n.label)}</a></li>`).join('')}</ul>
     </nav>
+    <figure class="ftr__pics" aria-hidden="true">
+      <span>${pic('home-elevator', { sizes: '180px', alt: '' })}</span>
+      <span>${pic('rrs-home', { sizes: '180px', alt: '' })}</span>
+    </figure>
   </div>
   <div class="wrap ftr__base">
     <p>© ${new Date().getFullYear()} ${site.name}. Operated by <a href="${site.parent.url}">${site.parent.name}</a>.</p>

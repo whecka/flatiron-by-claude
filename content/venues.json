@@ -3,7 +3,6 @@
   "slug": "dining",
   "name": "Luminosa",
   "schemaType": "Restaurant",
-  "eyebrow": "Ground floor",
   "title": "Luminosa",
   "tagline": "Wood-fired Italian tradition, the Blue Ridge way",
   "lede": "A genre-breaking restaurant where wood-fired Italian recipes meet modern Appalachian foodways. Winner of a MICHELIN Green Star and Bib Gourmand, and, more importantly, a local favorite.",
@@ -15,7 +14,7 @@
    "MICHELIN Green Star",
    "MICHELIN Bib Gourmand"
   ],
-  "chefs": "Executive Chef Graham House and Chef de Cuisine Sean McMullen",
+  "chefs": "Executive Chef Graham House and Chef de Cuisine Jacob Maust",
   "reserve": "https://www.opentable.com/booking/restref/availability?rid=1346395",
   "site": "https://www.luminosaavl.com/",
   "email": "luminosa@theindigoroad.com",
@@ -26,13 +25,8 @@
    "Seasonal cocktails made from remnant ingredients, including zero-proof options",
    "Courses cooked over a live oak-wood fire",
    "Family-style dining on request",
-   "Brunch on the patio along the building's facade"
+   "Sunday brunch on the patio along the building's facade"
   ],
-  "signature": {
-   "name": "Lemon Pizza",
-   "story": "Chef House first made it for his wife, in homage to the lemon tree outside her childhood home.",
-   "detail": "Smoked mozzarella · Ricotta · Fennel · Basil"
-  },
   "chefQuote": {
    "text": "We're very veg-focused chefs; we love treating vegetables with the same care that someone treats a ribeye steak.",
    "by": "Executive Chef Graham House"
@@ -46,13 +40,50 @@
    "This is a gem that focuses on locally sourced ingredients that anyone in Asheville or traveling through should not miss.",
    "The chefs beautifully blend Appalachian and Italian cuisines. The bone marrow tater tots and carpaccio were stunning.",
    "This space is beautiful and nestled in downtown Asheville. The entire staff was incredibly kind and attentive."
+  ],
+  "where": "20 Battery Park Avenue, ground floor",
+  "map": "https://maps.app.goo.gl/XCen6sjAeSMkSk7v8",
+  "hours": [
+   [
+    "Sun",
+    "Brunch 11am – 2pm"
+   ],
+   [
+    "Sun–Thu",
+    "Dinner 5pm – 9pm"
+   ],
+   [
+    "Fri–Sat",
+    "Dinner 5pm – 10pm"
+   ]
+  ],
+  "hoursSpec": [
+   [
+    "Su",
+    "11:00",
+    "14:00"
+   ],
+   [
+    "Su",
+    "Mo",
+    "Tu",
+    "We",
+    "Th",
+    "17:00",
+    "21:00"
+   ],
+   [
+    "Fr",
+    "Sa",
+    "17:00",
+    "22:00"
+   ]
   ]
  },
  "rooftop": {
   "slug": "rooftop",
   "name": "The Flat Iron Rooftop",
   "schemaType": "BarOrPub",
-  "eyebrow": "Top floor",
   "title": "The Flat Iron Rooftop",
   "tagline": "Spirits, song, and sky",
   "lede": "On the site of Asheville's first radio station, a new tune plays. Seasonal cocktails, local pours, and bites from Luminosa, served across three patios with views of downtown and the Blue Ridge.",
@@ -116,10 +147,9 @@
   "slug": "rooftop-caffe",
   "name": "The Rooftop Caffé",
   "schemaType": "CafeOrCoffeeShop",
-  "eyebrow": "Top floor, mornings",
   "title": "The Rooftop Caffé",
   "tagline": "Start your day in the sky",
-  "lede": "We'll keep it simple: it's breakfast, on a rooftop. Coffee, tea, pastries, and sandwiches from the kitchen at Luminosa, served between three patios where the city meets the mountains. North Carolina's only rooftop breakfast.",
+  "lede": "We'll keep it simple: it's breakfast, on a rooftop. Coffee, tea, pastries, and sandwiches from the kitchen at Luminosa, served between three patios where the city meets the mountains.",
   "where": "20 Battery Park Avenue, top floor",
   "map": "https://maps.app.goo.gl/XCen6sjAeSMkSk7v8",
   "phone": "828-579-2106",
@@ -156,7 +186,6 @@
   "slug": "red-ribbon-society",
   "name": "Red Ribbon Society",
   "schemaType": "BarOrPub",
-  "eyebrow": "Subterranean layer",
   "title": "Red Ribbon Society",
   "tagline": "Prohibition cocktails with Asheville flair",
   "lede": "The basement boiler room, reborn in velvet and brass. Asheville's truest speakeasy, where we'll stir you an old-fashioned the old-fashioned way, with a distinctly hyperlocal approach to ingredients.",

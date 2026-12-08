@@ -1,20 +1,129 @@
 {
-  "intro":{"eyebrow":"Press","title":"The word on the street","lede":"When reporters come to rest under this copper-ridged roof, they leave with plenty to say. For press inquiries, contact theflatironhotel@sprouthouseagency.com."},
-  "items":[
-    {"outlet":"U.S. News & World Report","title":"Best Hotels in North Carolina for 2026","excerpt":"The Flat Iron Hotel ranks #9 in the state against long-standing resorts and luxury hotels.","url":"https://travel.usnews.com/hotels/north_carolina-r81/","year":2026},
-    {"outlet":"USA Today","title":"Luminosa among Restaurants of the Year","excerpt":"Luminosa merges Italian-style dishes with Appalachian ingredients, helping set the Asheville restaurant apart in its brief time on the dining scene.","url":"https://www.usatoday.com/story/entertainment/dining/2026/02/11/best-restaurants-in-the-us-39-spots-you-need-to-visit-in-2026/88233472007/","year":2026},
-    {"outlet":"Southern Living","title":"This new North Carolina hotel has epic mountain views and one of the year's best restaurants","excerpt":"Book a stay at one of Asheville's newest, and oldest, properties.","url":"https://www.southernliving.com/flat-iron-hotel-asheville-11813200","year":2025},
-    {"outlet":"Travel + Leisure","title":"World's Best New Hotels of 2025","excerpt":"Named to the global list of the year's best new hotels.","url":"https://www.travelandleisure.com/best-new-hotels-of-2025-8785598","year":2025},
-    {"outlet":"CNN Travel","title":"Asheville ranks #3 in Best Towns to Visit in America, 2025","excerpt":"New hotels, including the Flat Iron in a wedge-shaped 1926 skyscraper, highlight the city's boom as a destination.","url":"https://www.cnn.com/travel/asheville-north-carolina-best-towns-america-2025","year":2025},
-    {"outlet":"The MICHELIN Guide","title":"All the stars in the MICHELIN Guide American South 2025","excerpt":"Executive Chef Graham House and his team strive for zero waste.","url":"https://guide.michelin.com/us/en/article/michelin-guide-ceremony/all-the-stars-in-the-michelin-guide-to-the-american-south","year":2025},
-    {"outlet":"Southern Living","title":"The 20 best new restaurants in the South","excerpt":"Luminosa is twinkly, warm, and inviting to locals and travelers.","url":"https://www.southernliving.com/editors-new-restaurants-2025-11720743","year":2025},
-    {"outlet":"FSR Magazine","title":"Graham House honors his Appalachian roots at Luminosa","excerpt":"A profile of Luminosa's executive chef and his path to a hotel kitchen.","url":"https://www.fsrmagazine.com/feature/graham-house-honors-his-appalachian-roots-at-luminosa/","year":2025},
-    {"outlet":"Garden & Gun","title":"History and glamour abound at Asheville's Flat Iron Hotel","excerpt":"A painstaking restoration pays homage to the life of the 1926 building and brings a buzzy new energy.","url":"https://gardenandgun.com/articles/history-and-glamour-abound-at-ashevilles-flat-iron-hotel/","year":2024},
-    {"outlet":"Southern Living","title":"You might feel like you've stepped into The Gilded Age in this Southern city","excerpt":"Asheville's grand side, with the Flat Iron along for the ride.","url":"https://www.southernliving.com/gilded-age-visit-asheville-north-carolina-11759431","year":2025},
-    {"outlet":"Garden & Gun","title":"How to pickle just about anything","excerpt":"Chef Sean McMullen on the pickling life and homemade flavored vinegar.","url":"https://gardenandgun.com/articles/how-to-pickle-just-about-anything/","year":2025},
-    {"outlet":"Asheville Citizen-Times","title":"Christmas Star tradition returns, shines over Asheville","excerpt":"On December 3, the Flat Iron lit a handcrafted star inspired by one raised on the building 95 years earlier.","url":"https://www.citizen-times.com/story/life/2024/12/04/christmas-star-tradition-returns-shines-in-a-time-of-uncertainty/76729954007/","year":2024},
-    {"outlet":"Salon","title":"This Asheville restaurant blends Appalachian ingredients with Italian flavors","excerpt":"Luminosa honors the Italian immigrants who left their mark on the region.","url":"https://www.salon.com/2024/09/04/this-asheville-restaurant-seamlessly-blends-appalachian-ingredients-with-italian-flavors/","year":2024},
-    {"outlet":"Eater Carolinas","title":"Appalachia meets Italy at Asheville newcomer Luminosa","excerpt":"A restaurant unique to its Blue Ridge environment.","url":"https://carolinas.eater.com/2024/5/16/24157334/luminosa-asheville-opening","year":2024},
-    {"outlet":"Asheville Citizen-Times","title":"The historic Flat Iron building to reopen as a boutique hotel","excerpt":"An extensive renovation breathes new life into a downtown landmark.","url":"https://www.citizen-times.com/story/news/local/2024/03/15/the-flat-iron-hotel-nears-opening-day-reservations-now-open/72976859007/","year":2024}
-  ]
+ "intro": {
+  "eyebrow": "Press",
+  "title": "The word on the street",
+  "lede": "When reporters come to rest under this copper-ridged roof, they leave with plenty to say. For press inquiries, contact theflatironhotel@sprouthouseagency.com."
+ },
+ "items": [
+  {
+   "outlet": "U.S. News & World Report",
+   "title": "Best Hotels in North Carolina for 2026",
+   "excerpt": "The Flat Iron Hotel ranks #9 in the state against long-standing resorts and luxury hotels.",
+   "url": "https://travel.usnews.com/hotels/north_carolina-r81/",
+   "year": 2026,
+   "img": "home-facade"
+  },
+  {
+   "outlet": "USA Today",
+   "title": "Luminosa among Restaurants of the Year",
+   "excerpt": "Luminosa merges Italian-style dishes with Appalachian ingredients, helping set the Asheville restaurant apart in its brief time on the dining scene.",
+   "url": "https://www.usatoday.com/story/entertainment/dining/2026/02/11/best-restaurants-in-the-us-39-spots-you-need-to-visit-in-2026/88233472007/",
+   "year": 2026,
+   "img": "lumi-spread"
+  },
+  {
+   "outlet": "Southern Living",
+   "title": "This new North Carolina hotel has epic mountain views and one of the year's best restaurants",
+   "excerpt": "Book a stay at one of Asheville's newest, and oldest, properties.",
+   "url": "https://www.southernliving.com/flat-iron-hotel-asheville-11813200",
+   "year": 2025,
+   "img": "roof-horizon"
+  },
+  {
+   "outlet": "Travel + Leisure",
+   "title": "World's Best New Hotels of 2025",
+   "excerpt": "Named to the global list of the year's best new hotels.",
+   "url": "https://www.travelandleisure.com/best-new-hotels-of-2025-8785598",
+   "year": 2025,
+   "img": "room-apex-1"
+  },
+  {
+   "outlet": "CNN Travel",
+   "title": "Asheville ranks #3 in Best Towns to Visit in America, 2025",
+   "excerpt": "New hotels, including the Flat Iron in a wedge-shaped 1926 skyscraper, highlight the city's boom as a destination.",
+   "url": "https://www.cnn.com/travel/asheville-north-carolina-best-towns-america-2025",
+   "year": 2025,
+   "img": "gal-asheville-11"
+  },
+  {
+   "outlet": "The MICHELIN Guide",
+   "title": "All the stars in the MICHELIN Guide American South 2025",
+   "excerpt": "Executive Chef Graham House and his team strive for zero waste.",
+   "url": "https://guide.michelin.com/us/en/article/michelin-guide-ceremony/all-the-stars-in-the-michelin-guide-to-the-american-south",
+   "year": 2025,
+   "img": "lumi-graham-plating"
+  },
+  {
+   "outlet": "Southern Living",
+   "title": "The 20 best new restaurants in the South",
+   "excerpt": "Luminosa is twinkly, warm, and inviting to locals and travelers.",
+   "url": "https://www.southernliving.com/editors-new-restaurants-2025-11720743",
+   "year": 2025,
+   "img": "lumi-pasta-plate"
+  },
+  {
+   "outlet": "FSR Magazine",
+   "title": "Graham House honors his Appalachian roots at Luminosa",
+   "excerpt": "A profile of Luminosa's executive chef and his path to a hotel kitchen.",
+   "url": "https://www.fsrmagazine.com/feature/graham-house-honors-his-appalachian-roots-at-luminosa/",
+   "year": 2025,
+   "img": "lumi-chefs"
+  },
+  {
+   "outlet": "Garden & Gun",
+   "title": "History and glamour abound at Asheville's Flat Iron Hotel",
+   "excerpt": "A painstaking restoration pays homage to the life of the 1926 building and brings a buzzy new energy.",
+   "url": "https://gardenandgun.com/articles/history-and-glamour-abound-at-ashevilles-flat-iron-hotel/",
+   "year": 2024,
+   "img": "home-lobby"
+  },
+  {
+   "outlet": "Southern Living",
+   "title": "You might feel like you've stepped into The Gilded Age in this Southern city",
+   "excerpt": "Asheville's grand side, with the Flat Iron along for the ride.",
+   "url": "https://www.southernliving.com/gilded-age-visit-asheville-north-carolina-11759431",
+   "year": 2025,
+   "img": "home-piano"
+  },
+  {
+   "outlet": "Garden & Gun",
+   "title": "How to pickle just about anything",
+   "excerpt": "Chef Sean McMullen on the pickling life and homemade flavored vinegar.",
+   "url": "https://gardenandgun.com/articles/how-to-pickle-just-about-anything/",
+   "year": 2025,
+   "img": "lumi-fired-veggies"
+  },
+  {
+   "outlet": "Asheville Citizen-Times",
+   "title": "Christmas Star tradition returns, shines over Asheville",
+   "excerpt": "On December 3, the Flat Iron lit a handcrafted star inspired by one raised on the building 95 years earlier.",
+   "url": "https://www.citizen-times.com/story/life/2024/12/04/christmas-star-tradition-returns-shines-in-a-time-of-uncertainty/76729954007/",
+   "year": 2024,
+   "img": "roof-star"
+  },
+  {
+   "outlet": "Salon",
+   "title": "This Asheville restaurant blends Appalachian ingredients with Italian flavors",
+   "excerpt": "Luminosa honors the Italian immigrants who left their mark on the region.",
+   "url": "https://www.salon.com/2024/09/04/this-asheville-restaurant-seamlessly-blends-appalachian-ingredients-with-italian-flavors/",
+   "year": 2024,
+   "img": "lumi-green-pasta"
+  },
+  {
+   "outlet": "Eater Carolinas",
+   "title": "Appalachia meets Italy at Asheville newcomer Luminosa",
+   "excerpt": "A restaurant unique to its Blue Ridge environment.",
+   "url": "https://carolinas.eater.com/2024/5/16/24157334/luminosa-asheville-opening",
+   "year": 2024,
+   "img": "lumi-dough"
+  },
+  {
+   "outlet": "Asheville Citizen-Times",
+   "title": "The historic Flat Iron building to reopen as a boutique hotel",
+   "excerpt": "An extensive renovation breathes new life into a downtown landmark.",
+   "url": "https://www.citizen-times.com/story/news/local/2024/03/15/the-flat-iron-hotel-nears-opening-day-reservations-now-open/72976859007/",
+   "year": 2024,
+   "img": "hist-postcard"
+  }
+ ]
 }

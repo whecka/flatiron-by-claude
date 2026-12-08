@@ -22,6 +22,7 @@ let done = 0;
 async function run([key, item]) {
   const file = path.join(SRC, item.src);
   const st = await fs.stat(file);
+  // Skips unchanged photos. Files deleted from dist/ by hand are not noticed: rerun with FORCE=1 to rebuild them.
   if (!process.env.FORCE && meta[key] && meta[key].mtime === st.mtimeMs && meta[key].src === item.src) { done++; return; }
   const img = sharp(file, { failOn: 'none' }).rotate();
   const { width, height } = await img.metadata();
@@ -33,8 +34,8 @@ async function run([key, item]) {
     meta[key] = { w: 1200, h: 630, color, widths: [], src: item.src, mtime: st.mtimeMs, og: true };
     done++; return;
   }
-  const maxW = item.cutout ? 800 : (key.startsWith('hero') ? 2400 : 1600);
-  let widths = (key.startsWith('hero') ? HERO_WIDTHS : WIDTHS).filter(w => w <= Math.min(width, maxW));
+  const maxW = item.thumb ? 300 : item.cutout ? 800 : (key.startsWith('hero') ? 2400 : 1600);
+  let widths = (item.thumb ? [150, 300] : key.startsWith('hero') ? HERO_WIDTHS : WIDTHS).filter(w => w <= Math.min(width, maxW));
   if (!widths.length || widths.at(-1) < Math.min(width, maxW)) widths.push(Math.min(width, maxW));
   widths = [...new Set(widths)];
   for (const w of widths) {

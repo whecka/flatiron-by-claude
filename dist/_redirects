@@ -11,7 +11,8 @@
 /offer/:slug/                /special-offers/:slug/                 301
 /offer/fall-for-asheville/   /special-offers/                       302
 /north-carolina-hotel-deals/ /special-offers/                       301
-/1926-2/                     /1926/                                 301
+/1926-2/                     /history/                              301
+/1926/                       /history/                              301
 /the-hotel/                  /history/                              301
 /destination/*               /asheville/                            301
 /destination-category/*      /asheville/                            301

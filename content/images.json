@@ -793,5 +793,674 @@
   "src": "Photography/SEO/The Flat Iron Hotel social.jpg",
   "alt": "The Flat Iron Hotel",
   "og": true
+ },
+ "gal-asheville-14": {
+  "src": "Photography/13 - Gallery/Asheville/Gallery_Asheville-14.webp",
+  "alt": "A stairway between streets in Asheville"
+ },
+ "gal-asheville-16": {
+  "src": "Photography/13 - Gallery/Asheville/Gallery_Asheville-16.webp",
+  "alt": "Trees and shops lining Haywood Street by the Flat Iron Hotel"
+ },
+ "strip-parkway": {
+  "src": "Map/Destinations/SED06767 copy.webp",
+  "alt": "The Blue Ridge Parkway"
+ },
+ "strip-king": {
+  "src": "Photography/4 Rooms and Suites/King room.webp",
+  "alt": "Details of the King room, including the TV and bed"
+ },
+ "strip-hallway": {
+  "src": "Photography/3 Hotel and History/flat iron folks hallway.webp",
+  "alt": "A guest hallway with doors featuring antique signage"
+ },
+ "strip-hiker": {
+  "src": "Photography/10 - Special Offers/hiker.webp",
+  "alt": "A hiker in the Asheville woods"
+ },
+ "ye-piano-keys": {
+  "src": "Photography/You May Enjoy/piano keys.avif",
+  "alt": "Piano keys in the lobby"
+ },
+ "ye-historic-elevator": {
+  "src": "Photography/You May Enjoy/historic elevator.avif",
+  "alt": "The historic elevator"
+ },
+ "ye-history": {
+  "src": "Photography/You May Enjoy/history.avif",
+  "alt": "A glimpse of the building's history"
+ },
+ "ye-join-the-rhythm": {
+  "src": "Photography/You May Enjoy/join the rhythm.avif",
+  "alt": "Live music downtown"
+ },
+ "ye-novel": {
+  "src": "Photography/You May Enjoy/novel.avif",
+  "alt": "A novel on the nightstand"
+ },
+ "ye-postcard": {
+  "src": "Photography/You May Enjoy/postcard.avif",
+  "alt": "A vintage Flat Iron postcard"
+ },
+ "ye-sip-bubbles": {
+  "src": "Photography/You May Enjoy/sip bubbles.avif",
+  "alt": "Sparkling wine at the bar"
+ },
+ "ye-rooftopbreakfast": {
+  "src": "Photography/You May Enjoy/rooftopbreakfast.avif",
+  "alt": "Breakfast on the rooftop"
+ },
+ "ye-exterior": {
+  "src": "Photography/You May Enjoy/exterior.avif",
+  "alt": "The Flat Iron exterior"
+ },
+ "ye-new-dish": {
+  "src": "Photography/You May Enjoy/new dish.avif",
+  "alt": "A new dish from Luminosa"
+ },
+ "dest-asheville-bee-charmer": {
+  "src": "Map/Destinations/Asheville Bee Charmer.webp",
+  "alt": "Asheville Bee Charmer",
+  "thumb": true
+ },
+ "dest-spiritex": {
+  "src": "Map/Destinations/Spiritex.webp",
+  "alt": "Spiritex",
+  "thumb": true
+ },
+ "dest-woolworth-walk": {
+  "src": "Map/Destinations/Woolwoth Walk.webp",
+  "alt": "Woolworth Walk",
+  "thumb": true
+ },
+ "dest-flour": {
+  "src": "Map/Destinations/Flour.webp",
+  "alt": "Flour",
+  "thumb": true
+ },
+ "dest-battery-park-book-exchange-and-champagne-bar": {
+  "src": "Map/Destinations/Battery Park Book Exchange.webp",
+  "alt": "Battery Park Book Exchange & Champagne Bar",
+  "thumb": true
+ },
+ "dest-the-chocolate-fetish": {
+  "src": "Map/Destinations/The Chocolate Fetish.webp",
+  "alt": "The Chocolate Fetish",
+  "thumb": true
+ },
+ "dest-sandw-building": {
+  "src": "Map/Destinations/S&W Building.webp",
+  "alt": "S&W Building",
+  "thumb": true
+ },
+ "dest-grove-arcade": {
+  "src": "Map/Destinations/Grove Arcade.webp",
+  "alt": "Grove Arcade",
+  "thumb": true
+ },
+ "dest-zambra": {
+  "src": "Map/Destinations/Zambra.webp",
+  "alt": "Zambra",
+  "thumb": true
+ },
+ "dest-asheville-museum-of-science": {
+  "src": "Map/Destinations/Asheville Musuem of Science.webp",
+  "alt": "Asheville Museum of Science",
+  "thumb": true
+ },
+ "dest-asheville-pinball-museum": {
+  "src": "Map/Destinations/Asheville Pinball Museum.webp",
+  "alt": "Asheville Pinball Museum",
+  "thumb": true
+ },
+ "dest-pritchard-park-drum-circle": {
+  "src": "Map/Destinations/Pritchard Park Drum Circle.webp",
+  "alt": "Pritchard Park Drum Circle",
+  "thumb": true
+ },
+ "dest-kress-emporium": {
+  "src": "Map/Destinations/Kress Emporium.webp",
+  "alt": "Kress Emporium",
+  "thumb": true
+ },
+ "dest-horse-hero": {
+  "src": "Map/Destinations/Horse and Hero.webp",
+  "alt": "Horse + Hero",
+  "thumb": true
+ },
+ "dest-the-rhu": {
+  "src": "Map/Destinations/The Rhu.webp",
+  "alt": "The Rhu",
+  "thumb": true
+ },
+ "dest-hazel-twenty-boutique": {
+  "src": "Map/Destinations/Hazel Twenty.webp",
+  "alt": "Hazel Twenty Boutique",
+  "thumb": true
+ },
+ "dest-basilica-of-saint-lawrence": {
+  "src": "Map/Destinations/Basilica of St Thomas.webp",
+  "alt": "Basilica of Saint Lawrence",
+  "thumb": true
+ },
+ "dest-old-europe": {
+  "src": "Map/Destinations/Old Europe.webp",
+  "alt": "Old Europe",
+  "thumb": true
+ },
+ "dest-asheville-city-hall": {
+  "src": "Map/Destinations/Asheville City Hall.webp",
+  "alt": "Asheville City Hall",
+  "thumb": true
+ },
+ "dest-asheville-art-museum": {
+  "src": "Map/Destinations/Asheville art museum.webp",
+  "alt": "Asheville Art Museum",
+  "thumb": true
+ },
+ "dest-public-service-building": {
+  "src": "Map/Destinations/Public Service Building.webp",
+  "alt": "Public Service Building",
+  "thumb": true
+ },
+ "dest-harrahs-cherokee-center": {
+  "src": "Map/Destinations/Harrah's Cherokee Center.webp",
+  "alt": "Harrah’s Cherokee Center",
+  "thumb": true
+ },
+ "dest-c-rate": {
+  "src": "Map/Destinations/Cúrate.webp",
+  "alt": "Cúrate",
+  "thumb": true
+ },
+ "dest-wortham-center-for-the-performing-arts": {
+  "src": "Map/Destinations/Wortham Center for the Performing Arts.webp",
+  "alt": "Wortham Center for the Performing Arts",
+  "thumb": true
+ },
+ "dest-the-crow-and-quill": {
+  "src": "Map/Destinations/The Crow & Quill.webp",
+  "alt": "The Crow & Quill",
+  "thumb": true
+ },
+ "dest-the-jackson-building": {
+  "src": "Map/Destinations/The Jackson Building.webp",
+  "alt": "The Jackson Building",
+  "thumb": true
+ },
+ "dest-center-for-craft": {
+  "src": "Map/Destinations/Center for Craft.webp",
+  "alt": "Center for Craft",
+  "thumb": true
+ },
+ "dest-moogseum": {
+  "src": "Map/Destinations/Moogseum.webp",
+  "alt": "Moogseum",
+  "thumb": true
+ },
+ "dest-black-mountain-college-museum": {
+  "src": "Map/Destinations/Black Mountain College Museum.webp",
+  "alt": "Black Mountain College Museum",
+  "thumb": true
+ },
+ "dest-momentum-gallery": {
+  "src": "Map/Destinations/Momentum Gallery.webp",
+  "alt": "Momentum Gallery",
+  "thumb": true
+ },
+ "dest-french-broad-chocolate": {
+  "src": "Map/Destinations/French Broad Chocolate.webp",
+  "alt": "French Broad Chocolate",
+  "thumb": true
+ },
+ "dest-asheville-emporium": {
+  "src": "Map/Destinations/Asheville Emporium.webp",
+  "alt": "Asheville Emporium",
+  "thumb": true
+ },
+ "dest-mast-general-store": {
+  "src": "Map/Destinations/Mast General Store.webp",
+  "alt": "Mast General Store",
+  "thumb": true
+ },
+ "dest-limones": {
+  "src": "Map/Destinations/Limones.webp",
+  "alt": "Limones",
+  "thumb": true
+ },
+ "dest-chestnut": {
+  "src": "Map/Destinations/Chestnut.webp",
+  "alt": "Chestnut",
+  "thumb": true
+ },
+ "dest-sovereign-remedies": {
+  "src": "Map/Destinations/Sovereign Remedies.webp",
+  "alt": "Sovereign Remedies",
+  "thumb": true
+ },
+ "dest-lexington-glassworks": {
+  "src": "Map/Destinations/Lexington Glassworks.webp",
+  "alt": "Lexington Glassworks",
+  "thumb": true
+ },
+ "dest-blue-spiral-1": {
+  "src": "Map/Destinations/Blue Spiral 1 .webp",
+  "alt": "Blue Spiral 1",
+  "thumb": true
+ },
+ "dest-wicked-weed": {
+  "src": "Map/Destinations/Wicked Weed.webp",
+  "alt": "Wicked Weed",
+  "thumb": true
+ },
+ "dest-the-orange-peel": {
+  "src": "Map/Destinations/The Orange Peel.webp",
+  "alt": "The Orange Peel",
+  "thumb": true
+ },
+ "dest-little-chango": {
+  "src": "Map/Destinations/Little Chango.webp",
+  "alt": "Little Chango",
+  "thumb": true
+ },
+ "dest-lazoom-tours": {
+  "src": "Map/Destinations/LaZoom Tours.webp",
+  "alt": "LaZoom Tours",
+  "thumb": true
+ },
+ "dest-ukiah": {
+  "src": "Map/Destinations/Ukiah.webp",
+  "alt": "Ukiah",
+  "thumb": true
+ },
+ "dest-antidote": {
+  "src": "Map/Destinations/Antidote.webp",
+  "alt": "Antidote",
+  "thumb": true
+ },
+ "dest-chai-pani": {
+  "src": "Map/Destinations/Chai Pani.webp",
+  "alt": "Chai Pani",
+  "thumb": true
+ },
+ "dest-good-hot-fish": {
+  "src": "Map/Destinations/Good Hot Fish.webp",
+  "alt": "Good Hot Fish",
+  "thumb": true
+ },
+ "dest-first-baptist-church": {
+  "src": "Map/Destinations/First Baptist.webp",
+  "alt": "First Baptist Church",
+  "thumb": true
+ },
+ "dest-little-jumbo": {
+  "src": "Map/Destinations/Little Jumbo.webp",
+  "alt": "Little Jumbo",
+  "thumb": true
+ },
+ "dest-tall-johns": {
+  "src": "Map/Destinations/Tall John's.webp",
+  "alt": "Tall John’s",
+  "thumb": true
+ },
+ "dest-sauna-house": {
+  "src": "Map/Destinations/Sauna House.webp",
+  "alt": "Sauna House",
+  "thumb": true
+ },
+ "dest-the-grey-eagle": {
+  "src": "Map/Destinations/The Grey Eagle.webp",
+  "alt": "The Grey Eagle",
+  "thumb": true
+ },
+ "dest-plant": {
+  "src": "Map/Destinations/Plant.webp",
+  "alt": "Plant",
+  "thumb": true
+ },
+ "dest-the-montford-park-players": {
+  "src": "Map/Destinations/The Montford Park Players.webp",
+  "alt": "The Montford Park Players",
+  "thumb": true
+ },
+ "dest-wedge-brewing": {
+  "src": "Map/Destinations/Wedge Brewery.webp",
+  "alt": "Wedge Brewing",
+  "thumb": true
+ },
+ "dest-the-bull-and-beggar": {
+  "src": "Map/Destinations/The Bull and Beggar.webp",
+  "alt": "The Bull and Beggar",
+  "thumb": true
+ },
+ "dest-new-belgium-brewing-company": {
+  "src": "Map/Destinations/New Belgium Brewing Company.webp",
+  "alt": "New Belgium Brewing Company",
+  "thumb": true
+ },
+ "dest-crusco": {
+  "src": "Map/Destinations/Crusco.webp",
+  "alt": "Crusco",
+  "thumb": true
+ },
+ "dest-butterpunk": {
+  "src": "Map/Destinations/ButterPunk.webp",
+  "alt": "ButterPunk",
+  "thumb": true
+ },
+ "dest-asheville-museum-of-history": {
+  "src": "Map/Destinations/Asheville Museum of History.webp",
+  "alt": "Asheville Museum of History",
+  "thumb": true
+ },
+ "dest-the-admiral": {
+  "src": "Map/Destinations/The Admiral .webp",
+  "alt": "The Admiral",
+  "thumb": true
+ },
+ "dest-biltmore": {
+  "src": "Map/Destinations/Biltmore.webp",
+  "alt": "Biltmore",
+  "thumb": true
+ },
+ "dest-potential-new-boyfriend": {
+  "src": "Map/Destinations/Potential New Boyfriend.webp",
+  "alt": "Potential New Boyfriend",
+  "thumb": true
+ },
+ "dest-neng-jr-s": {
+  "src": "Map/Destinations/Neng Jr.'s.webp",
+  "alt": "Neng Jr.’s",
+  "thumb": true
+ },
+ "dest-jargon": {
+  "src": "Map/Destinations/Jargon.webp",
+  "alt": "Jargon",
+  "thumb": true
+ },
+ "dest-taqueria-mu-oz": {
+  "src": "Map/Destinations/Taqueria Muñoz.webp",
+  "alt": "Taqueria Muñoz",
+  "thumb": true
+ },
+ "strip-jackson": {
+  "src": "Map/Destinations/The Jackson Building.webp",
+  "alt": "The Jackson Building"
+ },
+ "strip-grove": {
+  "src": "Map/Destinations/Grove Arcade.webp",
+  "alt": "Inside the Grove Arcade"
+ },
+ "strip-orangepeel": {
+  "src": "Map/Destinations/The Orange Peel.webp",
+  "alt": "A concert at the Orange Peel"
+ },
+ "lumi-rutabaga": {
+  "src": "Photography/5 Luminosa/rutabaga.webp",
+  "alt": "A bowl of roasted rutabaga with herbs at Luminosa"
+ },
+ "lumi-host-desk": {
+  "src": "Photography/5 Luminosa/host desk.webp",
+  "alt": "The host stand at the entrance to Luminosa"
+ },
+ "lumi-woodfired": {
+  "src": "Photography/5 Luminosa/woodfired 2.webp",
+  "alt": "Food cooking over the live wood fire at Luminosa"
+ },
+ "lumi-candlelit": {
+  "src": "Photography/5 Luminosa/candlelit.webp",
+  "alt": "A candlelit table set for dinner at Luminosa"
+ },
+ "roof-interior": {
+  "src": "Photography/6 Rooftop Bar/rooftop bar interior mod.webp",
+  "alt": "The Flat Iron Rooftop bar, with banquettes and tall windows"
+ },
+ "roof-bunting": {
+  "src": "Photography/6 Rooftop Bar/bunting rug.webp",
+  "alt": "A rug marked WWNC 1927–1939 at the Flat Iron Rooftop"
+ },
+ "roof-towers": {
+  "src": "Photography/6 Rooftop Bar/rooftop towers.webp",
+  "alt": "WWNC staff gathered beneath the radio towers on the Flat Iron roof"
+ },
+ "caffe-couple-wide": {
+  "src": "Photography/7 Rooftop Caffe/caffe couple wide.webp",
+  "alt": "A couple sips coffee on the rooftop above Asheville"
+ },
+ "caffe-peek": {
+  "src": "Photography/6 Rooftop Bar/caffe peek.jpg",
+  "alt": "Coffee, a parfait, and pastries at the Rooftop Caffé"
+ },
+ "caffe-wwnc": {
+  "src": "Photography/6 Rooftop Bar/wwnc call.webp",
+  "alt": "A WWNC radio announcer at work in the 1930s"
+ },
+ "rrs-descent-3": {
+  "src": "Photography/8 Red Ribbon Society/RRS Descent 3.webp",
+  "alt": "The tiled stair turning down into Red Ribbon Society"
+ },
+ "rrs-chemist": {
+  "src": "Photography/8 Red Ribbon Society/chemist.webp",
+  "alt": "A bartender pours a cocktail at Red Ribbon Society"
+ },
+ "rrs-rosita": {
+  "src": "Photography/8 Red Ribbon Society/rosita.webp",
+  "alt": "A pink cocktail set on a terrazzo table"
+ },
+ "rrs-kewanee": {
+  "src": "Photography/8 Red Ribbon Society/kewanee.webp",
+  "alt": "A sconce glowing on the old Kewanee boiler door"
+ },
+ "gather-party": {
+  "src": "Photography/9 - Gather/DSC_1218 edit.webp",
+  "alt": "Guests chatting at a party in the Iron Works lounge"
+ },
+ "gather-rrs-4": {
+  "src": "Photography/9 - Gather/_Red Ribbon Society/Gather-RRS-4.webp",
+  "alt": "A long table set for a private dinner in Red Ribbon Society"
+ },
+ "gather-rrs-2": {
+  "src": "Photography/9 - Gather/_Red Ribbon Society/Gather-RRS-2.webp",
+  "alt": "Velvet curtains and booths in Red Ribbon Society"
+ },
+ "gather-iw-6": {
+  "src": "Photography/9 - Gather/_Iron Works/Gather-IW-6.webp",
+  "alt": "The Iron Works lounge, with green armchairs and palms"
+ },
+ "gather-iw-5": {
+  "src": "Photography/9 - Gather/_Iron Works/Gather-IW-5.webp",
+  "alt": "A sitting area in the Iron Works lounge"
+ },
+ "gather-iw-3": {
+  "src": "Photography/9 - Gather/_Iron Works/Gather-IW-3.webp",
+  "alt": "The full Iron Works lounge in daylight"
+ },
+ "gather-iw-2": {
+  "src": "Photography/9 - Gather/_Iron Works/Gather-IW-2.webp",
+  "alt": "Iron Works set with long banquet tables"
+ },
+ "gather-lumi-7": {
+  "src": "Photography/9 - Gather/_Luminosa/Gather-Lumi-7.webp",
+  "alt": "A family-style spread of Luminosa dishes"
+ },
+ "gather-lumi-6": {
+  "src": "Photography/9 - Gather/_Luminosa/Gather-Lumi-6.webp",
+  "alt": "The Luminosa patio on Battery Park Avenue"
+ },
+ "gather-lumi-5": {
+  "src": "Photography/9 - Gather/_Luminosa/Gather-Lumi-5.webp",
+  "alt": "The Luminosa dining room set for service"
+ },
+ "gather-lumi-4": {
+  "src": "Photography/9 - Gather/_Luminosa/Gather-Lumi-4.webp",
+  "alt": "The open kitchen at Luminosa"
+ },
+ "gather-lumi-3": {
+  "src": "Photography/9 - Gather/_Luminosa/Gather-Lumi-3.webp",
+  "alt": "Wood-paneled dining room at Luminosa"
+ },
+ "gather-lumi-2": {
+  "src": "Photography/9 - Gather/_Luminosa/Gather-Lumi-2.webp",
+  "alt": "A cocktail and a plated dish at Luminosa"
+ },
+ "gather-lumi-pdr": {
+  "src": "Photography AVIF/avif/Gather/luminosa pdr.avif",
+  "alt": "The private dining room at Luminosa"
+ },
+ "gather-apex-4": {
+  "src": "Photography/9 - Gather/_Luminosa Apex/Gather-LumiApex-4.webp",
+  "alt": "The Apex dining room set with a long table"
+ },
+ "gather-apex-3": {
+  "src": "Photography/9 - Gather/_Luminosa Apex/Gather-LumiApex-3.webp",
+  "alt": "The Apex room with tall windows over the street"
+ },
+ "gather-apex-2": {
+  "src": "Photography/9 - Gather/_Luminosa Apex/Gather-LumiApex-2.webp",
+  "alt": "Tables set for a dinner in the Apex room"
+ },
+ "faq-1926": {
+  "src": "Photography/2 1926/SED06767.jpg",
+  "alt": "A forest road in the Blue Ridge Mountains"
+ },
+ "ash-cityhall": {
+  "src": "Photography/0 Asheville/WEBPs/city hall.webp",
+  "alt": "Asheville City Hall against an evening sky"
+ },
+ "hist-skyline-strip": {
+  "src": "Photography/16 - History/History_0_Skyline 1.webp",
+  "alt": "The Asheville skyline in 1926"
+ },
+ "hist-o1": {
+  "src": "Photography/16 - History/History_1_1_Mountain Town.webp",
+  "alt": "Asheville before the building boom of the 1920s"
+ },
+ "hist-o2": {
+  "src": "Photography/16 - History/History_1_2_Battery Park Hotel.webp",
+  "alt": "A vintage postcard of the Battery Park Hotel"
+ },
+ "hist-o3": {
+  "src": "Photography/16 - History/History_1_3_Demolition.webp",
+  "alt": "Battery Park Hill being dug out, with the demolished hotel on top"
+ },
+ "hist-o4": {
+  "src": "Photography/16 - History/History_1_4_Asheville Map.webp",
+  "alt": "A vintage promotional map of Asheville"
+ },
+ "hist-o5": {
+  "src": "Photography/16 - History/History_1_5_LB.webp",
+  "alt": "A giant sign reading “See L. B. — all branches of real estate” over an Asheville street"
+ },
+ "hist-o6": {
+  "src": "Photography/16 - History/History_1_6_Blueprints.webp",
+  "alt": "Blueprints for the Flat Iron Building"
+ },
+ "hist-o7": {
+  "src": "Photography/16 - History/History_1_7_Irons.webp",
+  "alt": "A woman presses clothes with an old-fashioned flatiron"
+ },
+ "hist-o8": {
+  "src": "Photography/16 - History/History_1_8_Al Williams.webp",
+  "alt": "The Flat Iron Building under construction, with a temporary elevator outside"
+ },
+ "hist-o9": {
+  "src": "Photography/16 - History/History_1_9_Finished Building.webp",
+  "alt": "The finished Flat Iron Building in 1926"
+ },
+ "hist-o10": {
+  "src": "Photography/16 - History/History_1_10_Albert Wirth.webp",
+  "alt": "Architect Albert Wirth with his two children"
+ },
+ "g-wedge": {
+  "src": "Photography/2 1926/webps/1926-wedge.webp",
+  "alt": "The Flat Iron Building seen from above"
+ },
+ "g-legs": {
+  "src": "Photography/2 1926/webps/1926-legs.webp",
+  "alt": "Two friends on a lounge sofa in a suite"
+ },
+ "g-flack": {
+  "src": "Photography/2 1926/webps/1926-flack.webp",
+  "alt": "A Roberta Flack album on the wall of the rooftop bar"
+ },
+ "g-tweezers": {
+  "src": "Photography/2 1926/webps/1926-tweezers.webp",
+  "alt": "A chef plating a pasta dish at Luminosa"
+ },
+ "g-suite": {
+  "src": "Photography/2 1926/webps/1926-suite.webp",
+  "alt": "A suite’s sitting area, seen through the doorway"
+ },
+ "g-cocktail": {
+  "src": "Photography/2 1926/webps/1926-cocktail.webp",
+  "alt": "A cocktail at Red Ribbon Society"
+ },
+ "g-wedding": {
+  "src": "Photography/2 1926/webps/1926-wedding.webp",
+  "alt": "A couple climbs the stairs at the Flat Iron Hotel"
+ },
+ "gal-fb-12": {
+  "src": "Photography/13 - Gallery/FB/Gallery_FB-12.webp",
+  "alt": "Peach panna cotta"
+ },
+ "gal-hotel-11": {
+  "src": "Photography/13 - Gallery/Hotel/Gallery_Hotel-11.webp",
+  "alt": "A glass of prosecco and a postcard in the Premier King Suite"
+ },
+ "gal-asheville-13": {
+  "src": "Photography/13 - Gallery/Asheville/Gallery_Asheville-13.webp",
+  "alt": "An angel statue outside the Asheville Art Museum"
+ },
+ "gal-asheville-8": {
+  "src": "Photography/13 - Gallery/Asheville/Gallery_Asheville-8.webp",
+  "alt": "Clouds over Asheville"
+ },
+ "gal-hotel-14": {
+  "src": "Photography/13 - Gallery/Hotel/Gallery_Hotel-14.webp",
+  "alt": "The peak of the Flat Iron, with its red star"
+ },
+ "gal-fb-7": {
+  "src": "Photography/13 - Gallery/FB/Gallery_FB-7.webp",
+  "alt": "Roasted half chicken with floral garnish"
+ },
+ "gal-fb-14": {
+  "src": "Photography/13 - Gallery/FB/Gallery_FB-14.webp",
+  "alt": "The bar at Red Ribbon Society under a glowing lamp"
+ },
+ "gal-asheville-10": {
+  "src": "Photography/13 - Gallery/Asheville/Gallery_Asheville-10.webp",
+  "alt": "Wedge Brewing in the River Arts District"
+ },
+ "gal-asheville-7": {
+  "src": "Photography/13 - Gallery/Asheville/Gallery_Asheville-7.webp",
+  "alt": "The entrance to New Belgium Brewing in Asheville"
+ },
+ "gal-fb-4": {
+  "src": "Photography/13 - Gallery/FB/Gallery_FB-4.webp",
+  "alt": "Two cocktail glasses raised in a toast on the rooftop"
+ },
+ "gal-hotel-8": {
+  "src": "Photography/13 - Gallery/Hotel/Gallery_Hotel-8.webp",
+  "alt": "A front desk associate offers a glass of prosecco"
+ },
+ "cut-kyle": {
+  "src": "Cutouts/kyle.webp",
+  "alt": "",
+  "cutout": true
+ },
+ "cut-chandelier": {
+  "src": "Cutouts/chandelier.webp",
+  "alt": "",
+  "cutout": true
+ },
+ "cut-press": {
+  "src": "Cutouts/News and Press.webp",
+  "alt": "",
+  "cutout": true
+ },
+ "cut-angel": {
+  "src": "Cutouts/FI Graphic-angel statue.webp",
+  "alt": "",
+  "cutout": true
  }
 }

@@ -2687,5 +2687,1918 @@
   "src": "Cutouts/Elevator Dial.webp",
   "mtime": 1796709434069.354,
   "cutout": true
+ },
+ "gal-asheville-14": {
+  "w": 1200,
+  "h": 1800,
+  "color": "#080808",
+  "widths": [
+   480,
+   720,
+   960,
+   1200
+  ],
+  "src": "Photography/13 - Gallery/Asheville/Gallery_Asheville-14.webp",
+  "mtime": 1796713788248.0564,
+  "cutout": false
+ },
+ "gal-asheville-16": {
+  "w": 1200,
+  "h": 1800,
+  "color": "#080808",
+  "widths": [
+   480,
+   720,
+   960,
+   1200
+  ],
+  "src": "Photography/13 - Gallery/Asheville/Gallery_Asheville-16.webp",
+  "mtime": 1796713788832.0564,
+  "cutout": false
+ },
+ "strip-parkway": {
+  "w": 1800,
+  "h": 1200,
+  "color": "#080808",
+  "widths": [
+   480,
+   720,
+   960,
+   1600
+  ],
+  "src": "Map/Destinations/SED06767 copy.webp",
+  "mtime": 1796713788344.0564,
+  "cutout": false
+ },
+ "strip-king": {
+  "w": 2400,
+  "h": 1600,
+  "color": "#080808",
+  "widths": [
+   480,
+   720,
+   960,
+   1600
+  ],
+  "src": "Photography/4 Rooms and Suites/King room.webp",
+  "mtime": 1796713783832.0564,
+  "cutout": false
+ },
+ "strip-hallway": {
+  "w": 1600,
+  "h": 2400,
+  "color": "#e8d8c8",
+  "widths": [
+   480,
+   720,
+   960,
+   1600
+  ],
+  "src": "Photography/3 Hotel and History/flat iron folks hallway.webp",
+  "mtime": 1796709401765.3528,
+  "cutout": false
+ },
+ "strip-hiker": {
+  "w": 2002,
+  "h": 3000,
+  "color": "#282808",
+  "widths": [
+   480,
+   720,
+   960,
+   1600
+  ],
+  "src": "Photography/10 - Special Offers/hiker.webp",
+  "mtime": 1796709396845.3528,
+  "cutout": false
+ },
+ "ye-piano-keys": {
+  "w": 480,
+  "h": 600,
+  "color": "#080808",
+  "widths": [
+   480
+  ],
+  "src": "Photography/You May Enjoy/piano keys.avif",
+  "mtime": 1796713783368.0564,
+  "cutout": false
+ },
+ "ye-historic-elevator": {
+  "w": 480,
+  "h": 600,
+  "color": "#a87858",
+  "widths": [
+   480
+  ],
+  "src": "Photography/You May Enjoy/historic elevator.avif",
+  "mtime": 1796713789256.0566,
+  "cutout": false
+ },
+ "ye-history": {
+  "w": 480,
+  "h": 600,
+  "color": "#080808",
+  "widths": [
+   480
+  ],
+  "src": "Photography/You May Enjoy/history.avif",
+  "mtime": 1796713789220.0566,
+  "cutout": false
+ },
+ "ye-join-the-rhythm": {
+  "w": 480,
+  "h": 600,
+  "color": "#a88868",
+  "widths": [
+   480
+  ],
+  "src": "Photography/You May Enjoy/join the rhythm.avif",
+  "mtime": 1796713789748.0566,
+  "cutout": false
+ },
+ "ye-novel": {
+  "w": 480,
+  "h": 600,
+  "color": "#a88868",
+  "widths": [
+   480
+  ],
+  "src": "Photography/You May Enjoy/novel.avif",
+  "mtime": 1796713790016.0566,
+  "cutout": false
+ },
+ "ye-postcard": {
+  "w": 480,
+  "h": 600,
+  "color": "#080808",
+  "widths": [
+   480
+  ],
+  "src": "Photography/You May Enjoy/postcard.avif",
+  "mtime": 1796713790012.0566,
+  "cutout": false
+ },
+ "ye-sip-bubbles": {
+  "w": 480,
+  "h": 600,
+  "color": "#080808",
+  "widths": [
+   480
+  ],
+  "src": "Photography/You May Enjoy/sip bubbles.avif",
+  "mtime": 1796713783488.0564,
+  "cutout": false
+ },
+ "ye-rooftopbreakfast": {
+  "w": 480,
+  "h": 600,
+  "color": "#783818",
+  "widths": [
+   480
+  ],
+  "src": "Photography/You May Enjoy/rooftopbreakfast.avif",
+  "mtime": 1796713783528.0564,
+  "cutout": false
+ },
+ "ye-exterior": {
+  "w": 480,
+  "h": 600,
+  "color": "#d8e8f8",
+  "widths": [
+   480
+  ],
+  "src": "Photography/You May Enjoy/exterior.avif",
+  "mtime": 1796713790612.0566,
+  "cutout": false
+ },
+ "ye-new-dish": {
+  "w": 480,
+  "h": 600,
+  "color": "#080808",
+  "widths": [
+   480
+  ],
+  "src": "Photography/You May Enjoy/new dish.avif",
+  "mtime": 1796713783540.0564,
+  "cutout": false
+ },
+ "dest-asheville-bee-charmer": {
+  "w": 1000,
+  "h": 667,
+  "color": "#080808",
+  "widths": [
+   150,
+   300
+  ],
+  "src": "Map/Destinations/Asheville Bee Charmer.webp",
+  "mtime": 1796713783800.0564,
+  "cutout": false
+ },
+ "dest-spiritex": {
+  "w": 1000,
+  "h": 667,
+  "color": "#181808",
+  "widths": [
+   150,
+   300
+  ],
+  "src": "Map/Destinations/Spiritex.webp",
+  "mtime": 1796713792376.0566,
+  "cutout": false
+ },
+ "dest-woolworth-walk": {
+  "w": 1000,
+  "h": 726,
+  "color": "#c8b8a8",
+  "widths": [
+   150,
+   300
+  ],
+  "src": "Map/Destinations/Woolwoth Walk.webp",
+  "mtime": 1796713792700.0566,
+  "cutout": false
+ },
+ "dest-flour": {
+  "w": 800,
+  "h": 1000,
+  "color": "#784818",
+  "widths": [
+   150,
+   300
+  ],
+  "src": "Map/Destinations/Flour.webp",
+  "mtime": 1796713783940.0564,
+  "cutout": false
+ },
+ "dest-battery-park-book-exchange-and-champagne-bar": {
+  "w": 1000,
+  "h": 600,
+  "color": "#080808",
+  "widths": [
+   150,
+   300
+  ],
+  "src": "Map/Destinations/Battery Park Book Exchange.webp",
+  "mtime": 1796713792768.0566,
+  "cutout": false
+ },
+ "dest-the-chocolate-fetish": {
+  "w": 1000,
+  "h": 666,
+  "color": "#f8f8f8",
+  "widths": [
+   150,
+   300
+  ],
+  "src": "Map/Destinations/The Chocolate Fetish.webp",
+  "mtime": 1796713793364.0566,
+  "cutout": false
+ },
+ "dest-sandw-building": {
+  "w": 1000,
+  "h": 667,
+  "color": "#080808",
+  "widths": [
+   150,
+   300
+  ],
+  "src": "Map/Destinations/S&W Building.webp",
+  "mtime": 1796713784064.0564,
+  "cutout": false
+ },
+ "dest-grove-arcade": {
+  "w": 1000,
+  "h": 667,
+  "color": "#180808",
+  "widths": [
+   150,
+   300
+  ],
+  "src": "Map/Destinations/Grove Arcade.webp",
+  "mtime": 1796713793452.0566,
+  "cutout": false
+ },
+ "dest-zambra": {
+  "w": 1000,
+  "h": 667,
+  "color": "#181818",
+  "widths": [
+   150,
+   300
+  ],
+  "src": "Map/Destinations/Zambra.webp",
+  "mtime": 1796713784136.0564,
+  "cutout": false
+ },
+ "dest-asheville-museum-of-science": {
+  "w": 1000,
+  "h": 394,
+  "color": "#080818",
+  "widths": [
+   150,
+   300
+  ],
+  "src": "Map/Destinations/Asheville Musuem of Science.webp",
+  "mtime": 1796713794200.0566,
+  "cutout": false
+ },
+ "dest-asheville-pinball-museum": {
+  "w": 960,
+  "h": 640,
+  "color": "#382828",
+  "widths": [
+   150,
+   300
+  ],
+  "src": "Map/Destinations/Asheville Pinball Museum.webp",
+  "mtime": 1796713794504.0566,
+  "cutout": false
+ },
+ "dest-pritchard-park-drum-circle": {
+  "w": 1000,
+  "h": 667,
+  "color": "#080808",
+  "widths": [
+   150,
+   300
+  ],
+  "src": "Map/Destinations/Pritchard Park Drum Circle.webp",
+  "mtime": 1796713794792.0566,
+  "cutout": false
+ },
+ "dest-kress-emporium": {
+  "w": 667,
+  "h": 1000,
+  "color": "#c8a878",
+  "widths": [
+   150,
+   300
+  ],
+  "src": "Map/Destinations/Kress Emporium.webp",
+  "mtime": 1796713794848.0566,
+  "cutout": false
+ },
+ "dest-horse-hero": {
+  "w": 667,
+  "h": 1000,
+  "color": "#f8f8f8",
+  "widths": [
+   150,
+   300
+  ],
+  "src": "Map/Destinations/Horse and Hero.webp",
+  "mtime": 1796713795264.0566,
+  "cutout": false
+ },
+ "dest-the-rhu": {
+  "w": 1000,
+  "h": 667,
+  "color": "#080808",
+  "widths": [
+   150,
+   300
+  ],
+  "src": "Map/Destinations/The Rhu.webp",
+  "mtime": 1796713795560.0566,
+  "cutout": false
+ },
+ "dest-hazel-twenty-boutique": {
+  "w": 1000,
+  "h": 667,
+  "color": "#888878",
+  "widths": [
+   150,
+   300
+  ],
+  "src": "Map/Destinations/Hazel Twenty.webp",
+  "mtime": 1796713795584.0566,
+  "cutout": false
+ },
+ "dest-basilica-of-saint-lawrence": {
+  "w": 667,
+  "h": 1000,
+  "color": "#f8f8f8",
+  "widths": [
+   150,
+   300
+  ],
+  "src": "Map/Destinations/Basilica of St Thomas.webp",
+  "mtime": 1796713796200.057,
+  "cutout": false
+ },
+ "dest-old-europe": {
+  "w": 1000,
+  "h": 563,
+  "color": "#182818",
+  "widths": [
+   150,
+   300
+  ],
+  "src": "Map/Destinations/Old Europe.webp",
+  "mtime": 1796713796740.057,
+  "cutout": false
+ },
+ "dest-asheville-city-hall": {
+  "w": 1000,
+  "h": 666,
+  "color": "#b8c8d8",
+  "widths": [
+   150,
+   300
+  ],
+  "src": "Map/Destinations/Asheville City Hall.webp",
+  "mtime": 1796713797136.057,
+  "cutout": false
+ },
+ "dest-asheville-art-museum": {
+  "w": 640,
+  "h": 427,
+  "color": "#0888e8",
+  "widths": [
+   150,
+   300
+  ],
+  "src": "Map/Destinations/Asheville art museum.webp",
+  "mtime": 1796713797164.057,
+  "cutout": false
+ },
+ "dest-public-service-building": {
+  "w": 1000,
+  "h": 667,
+  "color": "#f8d898",
+  "widths": [
+   150,
+   300
+  ],
+  "src": "Map/Destinations/Public Service Building.webp",
+  "mtime": 1796713784272.0564,
+  "cutout": false
+ },
+ "dest-harrahs-cherokee-center": {
+  "w": 960,
+  "h": 640,
+  "color": "#180808",
+  "widths": [
+   150,
+   300
+  ],
+  "src": "Map/Destinations/Harrah's Cherokee Center.webp",
+  "mtime": 1796713797412.057,
+  "cutout": false
+ },
+ "dest-c-rate": {
+  "w": 640,
+  "h": 427,
+  "color": "#e8e8e8",
+  "widths": [
+   150,
+   300
+  ],
+  "src": "Map/Destinations/Cu\u0301rate.webp",
+  "mtime": 1796713797748.057,
+  "cutout": false
+ },
+ "dest-wortham-center-for-the-performing-arts": {
+  "w": 1000,
+  "h": 313,
+  "color": "#080808",
+  "widths": [
+   150,
+   300
+  ],
+  "src": "Map/Destinations/Wortham Center for the Performing Arts.webp",
+  "mtime": 1796713797728.057,
+  "cutout": false
+ },
+ "dest-the-crow-and-quill": {
+  "w": 700,
+  "h": 467,
+  "color": "#080808",
+  "widths": [
+   150,
+   300
+  ],
+  "src": "Map/Destinations/The Crow & Quill.webp",
+  "mtime": 1796713784320.0564,
+  "cutout": false
+ },
+ "dest-the-jackson-building": {
+  "w": 667,
+  "h": 1000,
+  "color": "#081808",
+  "widths": [
+   150,
+   300
+  ],
+  "src": "Map/Destinations/The Jackson Building.webp",
+  "mtime": 1796713784332.0564,
+  "cutout": false
+ },
+ "dest-center-for-craft": {
+  "w": 667,
+  "h": 1000,
+  "color": "#b88868",
+  "widths": [
+   150,
+   300
+  ],
+  "src": "Map/Destinations/Center for Craft.webp",
+  "mtime": 1796713798000.057,
+  "cutout": false
+ },
+ "dest-moogseum": {
+  "w": 1000,
+  "h": 667,
+  "color": "#080808",
+  "widths": [
+   150,
+   300
+  ],
+  "src": "Map/Destinations/Moogseum.webp",
+  "mtime": 1796713818124.0576,
+  "cutout": false
+ },
+ "dest-black-mountain-college-museum": {
+  "w": 818,
+  "h": 545,
+  "color": "#e8e8e8",
+  "widths": [
+   150,
+   300
+  ],
+  "src": "Map/Destinations/Black Mountain College Museum.webp",
+  "mtime": 1796713821596.0576,
+  "cutout": false
+ },
+ "dest-momentum-gallery": {
+  "w": 1000,
+  "h": 667,
+  "color": "#887868",
+  "widths": [
+   150,
+   300
+  ],
+  "src": "Map/Destinations/Momentum Gallery.webp",
+  "mtime": 1796713821580.0576,
+  "cutout": false
+ },
+ "dest-french-broad-chocolate": {
+  "w": 759,
+  "h": 759,
+  "color": "#682808",
+  "widths": [
+   150,
+   300
+  ],
+  "src": "Map/Destinations/French Broad Chocolate.webp",
+  "mtime": 1796713822144.0576,
+  "cutout": false
+ },
+ "dest-asheville-emporium": {
+  "w": 1000,
+  "h": 667,
+  "color": "#080808",
+  "widths": [
+   150,
+   300
+  ],
+  "src": "Map/Destinations/Asheville Emporium.webp",
+  "mtime": 1796713822376.0576,
+  "cutout": false
+ },
+ "dest-mast-general-store": {
+  "w": 1000,
+  "h": 667,
+  "color": "#080808",
+  "widths": [
+   150,
+   300
+  ],
+  "src": "Map/Destinations/Mast General Store.webp",
+  "mtime": 1796713822516.0576,
+  "cutout": false
+ },
+ "dest-limones": {
+  "w": 1000,
+  "h": 664,
+  "color": "#d8d8e8",
+  "widths": [
+   150,
+   300
+  ],
+  "src": "Map/Destinations/Limones.webp",
+  "mtime": 1796713818116.0576,
+  "cutout": false
+ },
+ "dest-chestnut": {
+  "w": 1000,
+  "h": 667,
+  "color": "#180808",
+  "widths": [
+   150,
+   300
+  ],
+  "src": "Map/Destinations/Chestnut.webp",
+  "mtime": 1796713818144.0576,
+  "cutout": false
+ },
+ "dest-sovereign-remedies": {
+  "w": 1000,
+  "h": 667,
+  "color": "#d8d8d8",
+  "widths": [
+   150,
+   300
+  ],
+  "src": "Map/Destinations/Sovereign Remedies.webp",
+  "mtime": 1796713818200.0576,
+  "cutout": false
+ },
+ "dest-lexington-glassworks": {
+  "w": 1000,
+  "h": 668,
+  "color": "#f8f8f8",
+  "widths": [
+   150,
+   300
+  ],
+  "src": "Map/Destinations/Lexington Glassworks.webp",
+  "mtime": 1796713823132.0576,
+  "cutout": false
+ },
+ "dest-blue-spiral-1": {
+  "w": 1000,
+  "h": 661,
+  "color": "#d8c8b8",
+  "widths": [
+   150,
+   300
+  ],
+  "src": "Map/Destinations/Blue Spiral 1 .webp",
+  "mtime": 1796713823412.0579,
+  "cutout": false
+ },
+ "dest-wicked-weed": {
+  "w": 1000,
+  "h": 692,
+  "color": "#080808",
+  "widths": [
+   150,
+   300
+  ],
+  "src": "Map/Destinations/Wicked Weed.webp",
+  "mtime": 1796713823444.0579,
+  "cutout": false
+ },
+ "dest-the-orange-peel": {
+  "w": 1000,
+  "h": 542,
+  "color": "#180818",
+  "widths": [
+   150,
+   300
+  ],
+  "src": "Map/Destinations/The Orange Peel.webp",
+  "mtime": 1796713823700.0579,
+  "cutout": false
+ },
+ "dest-little-chango": {
+  "w": 500,
+  "h": 500,
+  "color": "#d8c898",
+  "widths": [
+   150,
+   300
+  ],
+  "src": "Map/Destinations/Little Chango.webp",
+  "mtime": 1796713818076.0576,
+  "cutout": false
+ },
+ "dest-lazoom-tours": {
+  "w": 1000,
+  "h": 600,
+  "color": "#080808",
+  "widths": [
+   150,
+   300
+  ],
+  "src": "Map/Destinations/LaZoom Tours.webp",
+  "mtime": 1796713824468.0579,
+  "cutout": false
+ },
+ "dest-ukiah": {
+  "w": 960,
+  "h": 640,
+  "color": "#181808",
+  "widths": [
+   150,
+   300
+  ],
+  "src": "Map/Destinations/Ukiah.webp",
+  "mtime": 1796713824352.0579,
+  "cutout": false
+ },
+ "dest-antidote": {
+  "w": 700,
+  "h": 479,
+  "color": "#080808",
+  "widths": [
+   150,
+   300
+  ],
+  "src": "Map/Destinations/Antidote.webp",
+  "mtime": 1796713824668.0579,
+  "cutout": false
+ },
+ "dest-chai-pani": {
+  "w": 1000,
+  "h": 667,
+  "color": "#080808",
+  "widths": [
+   150,
+   300
+  ],
+  "src": "Map/Destinations/Chai Pani.webp",
+  "mtime": 1796713818548.0576,
+  "cutout": false
+ },
+ "dest-good-hot-fish": {
+  "w": 1000,
+  "h": 660,
+  "color": "#785818",
+  "widths": [
+   150,
+   300
+  ],
+  "src": "Map/Destinations/Good Hot Fish.webp",
+  "mtime": 1796713825012.0579,
+  "cutout": false
+ },
+ "dest-first-baptist-church": {
+  "w": 1000,
+  "h": 603,
+  "color": "#88a8c8",
+  "widths": [
+   150,
+   300
+  ],
+  "src": "Map/Destinations/First Baptist.webp",
+  "mtime": 1796713818516.0576,
+  "cutout": false
+ },
+ "dest-little-jumbo": {
+  "w": 1000,
+  "h": 667,
+  "color": "#482818",
+  "widths": [
+   150,
+   300
+  ],
+  "src": "Map/Destinations/Little Jumbo.webp",
+  "mtime": 1796713825432.0579,
+  "cutout": false
+ },
+ "dest-tall-johns": {
+  "w": 1000,
+  "h": 667,
+  "color": "#080808",
+  "widths": [
+   150,
+   300
+  ],
+  "src": "Map/Destinations/Tall John's.webp",
+  "mtime": 1796713825512.0579,
+  "cutout": false
+ },
+ "dest-sauna-house": {
+  "w": 1000,
+  "h": 667,
+  "color": "#c8c8c8",
+  "widths": [
+   150,
+   300
+  ],
+  "src": "Map/Destinations/Sauna House.webp",
+  "mtime": 1796713825772.0579,
+  "cutout": false
+ },
+ "dest-the-grey-eagle": {
+  "w": 1000,
+  "h": 463,
+  "color": "#080808",
+  "widths": [
+   150,
+   300
+  ],
+  "src": "Map/Destinations/The Grey Eagle.webp",
+  "mtime": 1796713826084.0579,
+  "cutout": false
+ },
+ "dest-plant": {
+  "w": 640,
+  "h": 733,
+  "color": "#282828",
+  "widths": [
+   150,
+   300
+  ],
+  "src": "Map/Destinations/Plant.webp",
+  "mtime": 1796713826184.0579,
+  "cutout": false
+ },
+ "dest-the-montford-park-players": {
+  "w": 1000,
+  "h": 753,
+  "color": "#181818",
+  "widths": [
+   150,
+   300
+  ],
+  "src": "Map/Destinations/The Montford Park Players.webp",
+  "mtime": 1796713818672.0576,
+  "cutout": false
+ },
+ "dest-wedge-brewing": {
+  "w": 667,
+  "h": 1000,
+  "color": "#e8c8a8",
+  "widths": [
+   150,
+   300
+  ],
+  "src": "Map/Destinations/Wedge Brewery.webp",
+  "mtime": 1796713826496.0579,
+  "cutout": false
+ },
+ "dest-the-bull-and-beggar": {
+  "w": 470,
+  "h": 427,
+  "color": "#e8e8e8",
+  "widths": [
+   150,
+   300
+  ],
+  "src": "Map/Destinations/The Bull and Beggar.webp",
+  "mtime": 1796713826924.0579,
+  "cutout": false
+ },
+ "dest-new-belgium-brewing-company": {
+  "w": 667,
+  "h": 1000,
+  "color": "#d8d8d8",
+  "widths": [
+   150,
+   300
+  ],
+  "src": "Map/Destinations/New Belgium Brewing Company.webp",
+  "mtime": 1796713826848.0579,
+  "cutout": false
+ },
+ "dest-crusco": {
+  "w": 1000,
+  "h": 660,
+  "color": "#281818",
+  "widths": [
+   150,
+   300
+  ],
+  "src": "Map/Destinations/Crusco.webp",
+  "mtime": 1796713827136.0579,
+  "cutout": false
+ },
+ "dest-butterpunk": {
+  "w": 800,
+  "h": 1000,
+  "color": "#481808",
+  "widths": [
+   150,
+   300
+  ],
+  "src": "Map/Destinations/ButterPunk.webp",
+  "mtime": 1796713827560.0579,
+  "cutout": false
+ },
+ "dest-asheville-museum-of-history": {
+  "w": 1000,
+  "h": 996,
+  "color": "#f8f8f8",
+  "widths": [
+   150,
+   300
+  ],
+  "src": "Map/Destinations/Asheville Museum of History.webp",
+  "mtime": 1796713827844.0579,
+  "cutout": false
+ },
+ "dest-the-admiral": {
+  "w": 700,
+  "h": 350,
+  "color": "#180808",
+  "widths": [
+   150,
+   300
+  ],
+  "src": "Map/Destinations/The Admiral .webp",
+  "mtime": 1796713828376.0579,
+  "cutout": false
+ },
+ "dest-biltmore": {
+  "w": 1000,
+  "h": 750,
+  "color": "#e8e8e8",
+  "widths": [
+   150,
+   300
+  ],
+  "src": "Map/Destinations/Biltmore.webp",
+  "mtime": 1796713828712.0579,
+  "cutout": false
+ },
+ "dest-potential-new-boyfriend": {
+  "w": 960,
+  "h": 640,
+  "color": "#e8e8e8",
+  "widths": [
+   150,
+   300
+  ],
+  "src": "Map/Destinations/Potential New Boyfriend.webp",
+  "mtime": 1796713828884.0579,
+  "cutout": false
+ },
+ "dest-neng-jr-s": {
+  "w": 1000,
+  "h": 562,
+  "color": "#080808",
+  "widths": [
+   150,
+   300
+  ],
+  "src": "Map/Destinations/Neng Jr.'s.webp",
+  "mtime": 1796713829076.0579,
+  "cutout": false
+ },
+ "dest-jargon": {
+  "w": 1000,
+  "h": 625,
+  "color": "#080808",
+  "widths": [
+   150,
+   300
+  ],
+  "src": "Map/Destinations/Jargon.webp",
+  "mtime": 1796713829776.0579,
+  "cutout": false
+ },
+ "dest-taqueria-mu-oz": {
+  "w": 1000,
+  "h": 1000,
+  "color": "#d8d8d8",
+  "widths": [
+   150,
+   300
+  ],
+  "src": "Map/Destinations/Taqueria Mun\u0303oz.webp",
+  "mtime": 1796713818644.0576,
+  "cutout": false
+ },
+ "strip-jackson": {
+  "w": 667,
+  "h": 1000,
+  "color": "#081808",
+  "widths": [
+   480,
+   667
+  ],
+  "src": "Map/Destinations/The Jackson Building.webp",
+  "mtime": 1796713784332.0564,
+  "cutout": false
+ },
+ "strip-grove": {
+  "w": 1000,
+  "h": 667,
+  "color": "#180808",
+  "widths": [
+   480,
+   720,
+   960,
+   1000
+  ],
+  "src": "Map/Destinations/Grove Arcade.webp",
+  "mtime": 1796713793452.0566,
+  "cutout": false
+ },
+ "strip-orangepeel": {
+  "w": 1000,
+  "h": 542,
+  "color": "#180818",
+  "widths": [
+   480,
+   720,
+   960,
+   1000
+  ],
+  "src": "Map/Destinations/The Orange Peel.webp",
+  "mtime": 1796713823700.0579,
+  "cutout": false
+ },
+ "lumi-rutabaga": {
+  "w": 1600,
+  "h": 1067,
+  "color": "#080808",
+  "widths": [
+   480,
+   720,
+   960,
+   1600
+  ],
+  "src": "Photography/5 Luminosa/rutabaga.webp",
+  "mtime": 1796734104234.4133,
+  "cutout": false
+ },
+ "lumi-host-desk": {
+  "w": 1067,
+  "h": 1600,
+  "color": "#281808",
+  "widths": [
+   480,
+   720,
+   960,
+   1067
+  ],
+  "src": "Photography/5 Luminosa/host desk.webp",
+  "mtime": 1796734104258.4133,
+  "cutout": false
+ },
+ "lumi-woodfired": {
+  "w": 1067,
+  "h": 1600,
+  "color": "#080808",
+  "widths": [
+   480,
+   720,
+   960,
+   1067
+  ],
+  "src": "Photography/5 Luminosa/woodfired 2.webp",
+  "mtime": 1796734108314.4136,
+  "cutout": false
+ },
+ "lumi-candlelit": {
+  "w": 1200,
+  "h": 800,
+  "color": "#180808",
+  "widths": [
+   480,
+   720,
+   960,
+   1200
+  ],
+  "src": "Photography/5 Luminosa/candlelit.webp",
+  "mtime": 1796734104222.4133,
+  "cutout": false
+ },
+ "roof-interior": {
+  "w": 2000,
+  "h": 1351,
+  "color": "#f8f8f8",
+  "widths": [
+   480,
+   720,
+   960,
+   1600
+  ],
+  "src": "Photography/6 Rooftop Bar/rooftop bar interior mod.webp",
+  "mtime": 1796734108994.4136,
+  "cutout": false
+ },
+ "roof-bunting": {
+  "w": 3000,
+  "h": 2152,
+  "color": "#281808",
+  "widths": [
+   480,
+   720,
+   960,
+   1600
+  ],
+  "src": "Photography/6 Rooftop Bar/bunting rug.webp",
+  "mtime": 1796734104402.4133,
+  "cutout": false
+ },
+ "roof-towers": {
+  "w": 864,
+  "h": 1077,
+  "color": "#d8c8a8",
+  "widths": [
+   480,
+   720,
+   864
+  ],
+  "src": "Photography/6 Rooftop Bar/rooftop towers.webp",
+  "mtime": 1796734108694.4136,
+  "cutout": false
+ },
+ "caffe-couple-wide": {
+  "w": 1500,
+  "h": 998,
+  "color": "#e8e8e8",
+  "widths": [
+   480,
+   720,
+   960,
+   1500
+  ],
+  "src": "Photography/7 Rooftop Caffe/caffe couple wide.webp",
+  "mtime": 1796734109362.4136,
+  "cutout": false
+ },
+ "caffe-peek": {
+  "w": 3881,
+  "h": 3804,
+  "color": "#f8f8f8",
+  "widths": [
+   480,
+   720,
+   960,
+   1600
+  ],
+  "src": "Photography/6 Rooftop Bar/caffe peek.jpg",
+  "mtime": 1796734111166.4136,
+  "cutout": false
+ },
+ "caffe-wwnc": {
+  "w": 2400,
+  "h": 1855,
+  "color": "#585858",
+  "widths": [
+   480,
+   720,
+   960,
+   1600
+  ],
+  "src": "Photography/6 Rooftop Bar/wwnc call.webp",
+  "mtime": 1796734104226.4133,
+  "cutout": false
+ },
+ "rrs-descent-3": {
+  "w": 1600,
+  "h": 1067,
+  "color": "#080808",
+  "widths": [
+   480,
+   720,
+   960,
+   1600
+  ],
+  "src": "Photography/8 Red Ribbon Society/RRS Descent 3.webp",
+  "mtime": 1796734110022.4136,
+  "cutout": false
+ },
+ "rrs-chemist": {
+  "w": 933,
+  "h": 1400,
+  "color": "#180808",
+  "widths": [
+   480,
+   720,
+   933
+  ],
+  "src": "Photography/8 Red Ribbon Society/chemist.webp",
+  "mtime": 1796734104858.4133,
+  "cutout": false
+ },
+ "rrs-rosita": {
+  "w": 2000,
+  "h": 3000,
+  "color": "#080808",
+  "widths": [
+   480,
+   720,
+   960,
+   1600
+  ],
+  "src": "Photography/8 Red Ribbon Society/rosita.webp",
+  "mtime": 1796734110526.4136,
+  "cutout": false
+ },
+ "rrs-kewanee": {
+  "w": 1500,
+  "h": 2250,
+  "color": "#080808",
+  "widths": [
+   480,
+   720,
+   960,
+   1500
+  ],
+  "src": "Photography/8 Red Ribbon Society/kewanee.webp",
+  "mtime": 1796734110890.4136,
+  "cutout": false
+ },
+ "gather-party": {
+  "w": 3000,
+  "h": 2003,
+  "color": "#181818",
+  "widths": [
+   480,
+   720,
+   960,
+   1600
+  ],
+  "src": "Photography/9 - Gather/DSC_1218 edit.webp",
+  "mtime": 1796734111762.4136,
+  "cutout": false
+ },
+ "gather-rrs-4": {
+  "w": 2400,
+  "h": 1600,
+  "color": "#080808",
+  "widths": [
+   480,
+   720,
+   960,
+   1600
+  ],
+  "src": "Photography/9 - Gather/_Red Ribbon Society/Gather-RRS-4.webp",
+  "mtime": 1796734111854.4136,
+  "cutout": false
+ },
+ "gather-rrs-2": {
+  "w": 2400,
+  "h": 1600,
+  "color": "#080808",
+  "widths": [
+   480,
+   720,
+   960,
+   1600
+  ],
+  "src": "Photography/9 - Gather/_Red Ribbon Society/Gather-RRS-2.webp",
+  "mtime": 1796734112026.4136,
+  "cutout": false
+ },
+ "gather-iw-6": {
+  "w": 1800,
+  "h": 1198,
+  "color": "#382808",
+  "widths": [
+   480,
+   720,
+   960,
+   1600
+  ],
+  "src": "Photography/9 - Gather/_Iron Works/Gather-IW-6.webp",
+  "mtime": 1796734112682.4136,
+  "cutout": false
+ },
+ "gather-iw-5": {
+  "w": 2400,
+  "h": 1597,
+  "color": "#080808",
+  "widths": [
+   480,
+   720,
+   960,
+   1600
+  ],
+  "src": "Photography/9 - Gather/_Iron Works/Gather-IW-5.webp",
+  "mtime": 1796734112774.4136,
+  "cutout": false
+ },
+ "gather-iw-3": {
+  "w": 2400,
+  "h": 1597,
+  "color": "#b8a888",
+  "widths": [
+   480,
+   720,
+   960,
+   1600
+  ],
+  "src": "Photography/9 - Gather/_Iron Works/Gather-IW-3.webp",
+  "mtime": 1796734112790.4136,
+  "cutout": false
+ },
+ "gather-iw-2": {
+  "w": 2400,
+  "h": 1597,
+  "color": "#c8b8a8",
+  "widths": [
+   480,
+   720,
+   960,
+   1600
+  ],
+  "src": "Photography/9 - Gather/_Iron Works/Gather-IW-2.webp",
+  "mtime": 1796734113454.4136,
+  "cutout": false
+ },
+ "gather-lumi-7": {
+  "w": 3000,
+  "h": 2000,
+  "color": "#080808",
+  "widths": [
+   480,
+   720,
+   960,
+   1600
+  ],
+  "src": "Photography/9 - Gather/_Luminosa/Gather-Lumi-7.webp",
+  "mtime": 1796734113646.4136,
+  "cutout": false
+ },
+ "gather-lumi-6": {
+  "w": 3000,
+  "h": 2000,
+  "color": "#080808",
+  "widths": [
+   480,
+   720,
+   960,
+   1600
+  ],
+  "src": "Photography/9 - Gather/_Luminosa/Gather-Lumi-6.webp",
+  "mtime": 1796734113870.4136,
+  "cutout": false
+ },
+ "gather-lumi-5": {
+  "w": 1400,
+  "h": 933,
+  "color": "#181808",
+  "widths": [
+   480,
+   720,
+   960,
+   1400
+  ],
+  "src": "Photography/9 - Gather/_Luminosa/Gather-Lumi-5.webp",
+  "mtime": 1796734104886.4133,
+  "cutout": false
+ },
+ "gather-lumi-4": {
+  "w": 2400,
+  "h": 1597,
+  "color": "#080808",
+  "widths": [
+   480,
+   720,
+   960,
+   1600
+  ],
+  "src": "Photography/9 - Gather/_Luminosa/Gather-Lumi-4.webp",
+  "mtime": 1796734114470.4138,
+  "cutout": false
+ },
+ "gather-lumi-3": {
+  "w": 1400,
+  "h": 933,
+  "color": "#080808",
+  "widths": [
+   480,
+   720,
+   960,
+   1400
+  ],
+  "src": "Photography/9 - Gather/_Luminosa/Gather-Lumi-3.webp",
+  "mtime": 1796734104830.4133,
+  "cutout": false
+ },
+ "gather-lumi-2": {
+  "w": 3000,
+  "h": 2000,
+  "color": "#080808",
+  "widths": [
+   480,
+   720,
+   960,
+   1600
+  ],
+  "src": "Photography/9 - Gather/_Luminosa/Gather-Lumi-2.webp",
+  "mtime": 1796734114558.4138,
+  "cutout": false
+ },
+ "gather-lumi-pdr": {
+  "w": 2560,
+  "h": 1706,
+  "color": "#080808",
+  "widths": [
+   480,
+   720,
+   960,
+   1600
+  ],
+  "src": "Photography AVIF/avif/Gather/luminosa pdr.avif",
+  "mtime": 1796734104846.4133,
+  "cutout": false
+ },
+ "gather-apex-4": {
+  "w": 2400,
+  "h": 1597,
+  "color": "#080808",
+  "widths": [
+   480,
+   720,
+   960,
+   1600
+  ],
+  "src": "Photography/9 - Gather/_Luminosa Apex/Gather-LumiApex-4.webp",
+  "mtime": 1796734114746.4138,
+  "cutout": false
+ },
+ "gather-apex-3": {
+  "w": 2400,
+  "h": 1597,
+  "color": "#080808",
+  "widths": [
+   480,
+   720,
+   960,
+   1600
+  ],
+  "src": "Photography/9 - Gather/_Luminosa Apex/Gather-LumiApex-3.webp",
+  "mtime": 1796734115354.4138,
+  "cutout": false
+ },
+ "gather-apex-2": {
+  "w": 2400,
+  "h": 1597,
+  "color": "#f8f8f8",
+  "widths": [
+   480,
+   720,
+   960,
+   1600
+  ],
+  "src": "Photography/9 - Gather/_Luminosa Apex/Gather-LumiApex-2.webp",
+  "mtime": 1796734115590.4138,
+  "cutout": false
+ },
+ "faq-1926": {
+  "w": 6000,
+  "h": 4000,
+  "color": "#080808",
+  "widths": [
+   480,
+   720,
+   960,
+   1600
+  ],
+  "src": "Photography/2 1926/SED06767.jpg",
+  "mtime": 1796734213350.4172,
+  "cutout": false
+ },
+ "ash-cityhall": {
+  "w": 1200,
+  "h": 800,
+  "color": "#b8c8d8",
+  "widths": [
+   480,
+   720,
+   960,
+   1200
+  ],
+  "src": "Photography/0 Asheville/WEBPs/city hall.webp",
+  "mtime": 1796734123690.414,
+  "cutout": false
+ },
+ "hist-skyline-strip": {
+  "w": 1165,
+  "h": 372,
+  "color": "#a8a888",
+  "widths": [
+   480,
+   720,
+   960,
+   1165
+  ],
+  "src": "Photography/16 - History/History_0_Skyline 1.webp",
+  "mtime": 1796734119946.4138,
+  "cutout": false
+ },
+ "hist-o1": {
+  "w": 1600,
+  "h": 624,
+  "color": "#e8e8e8",
+  "widths": [
+   480,
+   720,
+   960,
+   1600
+  ],
+  "src": "Photography/16 - History/History_1_1_Mountain Town.webp",
+  "mtime": 1796734119938.4138,
+  "cutout": false
+ },
+ "hist-o2": {
+  "w": 1600,
+  "h": 800,
+  "color": "#b8e8e8",
+  "widths": [
+   480,
+   720,
+   960,
+   1600
+  ],
+  "src": "Photography/16 - History/History_1_2_Battery Park Hotel.webp",
+  "mtime": 1796734120742.4138,
+  "cutout": false
+ },
+ "hist-o3": {
+  "w": 1320,
+  "h": 746,
+  "color": "#585858",
+  "widths": [
+   480,
+   720,
+   960,
+   1320
+  ],
+  "src": "Photography/16 - History/History_1_3_Demolition.webp",
+  "mtime": 1796734120710.4138,
+  "cutout": false
+ },
+ "hist-o4": {
+  "w": 1200,
+  "h": 885,
+  "color": "#f8e8d8",
+  "widths": [
+   480,
+   720,
+   960,
+   1200
+  ],
+  "src": "Photography/16 - History/History_1_4_Asheville Map.webp",
+  "mtime": 1796734121010.4138,
+  "cutout": false
+ },
+ "hist-o5": {
+  "w": 1052,
+  "h": 976,
+  "color": "#f8f8f8",
+  "widths": [
+   480,
+   720,
+   960,
+   1052
+  ],
+  "src": "Photography/16 - History/History_1_5_LB.webp",
+  "mtime": 1796734122298.414,
+  "cutout": false
+ },
+ "hist-o6": {
+  "w": 2400,
+  "h": 1597,
+  "color": "#88a8b8",
+  "widths": [
+   480,
+   720,
+   960,
+   1600
+  ],
+  "src": "Photography/16 - History/History_1_6_Blueprints.webp",
+  "mtime": 1796734122342.414,
+  "cutout": false
+ },
+ "hist-o7": {
+  "w": 986,
+  "h": 1142,
+  "color": "#d8c8a8",
+  "widths": [
+   480,
+   720,
+   960,
+   986
+  ],
+  "src": "Photography/16 - History/History_1_7_Irons.webp",
+  "mtime": 1796734122698.414,
+  "cutout": false
+ },
+ "hist-o8": {
+  "w": 1600,
+  "h": 1290,
+  "color": "#f8f8f8",
+  "widths": [
+   480,
+   720,
+   960,
+   1600
+  ],
+  "src": "Photography/16 - History/History_1_8_Al Williams.webp",
+  "mtime": 1796734121938.414,
+  "cutout": false
+ },
+ "hist-o9": {
+  "w": 1458,
+  "h": 1800,
+  "color": "#b8b8b8",
+  "widths": [
+   480,
+   720,
+   960,
+   1458
+  ],
+  "src": "Photography/16 - History/History_1_9_Finished Building.webp",
+  "mtime": 1796734121891.8914,
+  "cutout": false
+ },
+ "hist-o10": {
+  "w": 1178,
+  "h": 1875,
+  "color": "#e8d8c8",
+  "widths": [
+   480,
+   720,
+   960,
+   1178
+  ],
+  "src": "Photography/16 - History/History_1_10_Albert Wirth.webp",
+  "mtime": 1796734123030.414,
+  "cutout": false
+ },
+ "g-wedge": {
+  "w": 800,
+  "h": 734,
+  "color": "#282818",
+  "widths": [
+   480,
+   720,
+   800
+  ],
+  "src": "Photography/2 1926/webps/1926-wedge.webp",
+  "mtime": 1796734124318.414,
+  "cutout": false
+ },
+ "g-legs": {
+  "w": 600,
+  "h": 400,
+  "color": "#787868",
+  "widths": [
+   480,
+   600
+  ],
+  "src": "Photography/2 1926/webps/1926-legs.webp",
+  "mtime": 1796734124786.414,
+  "cutout": false
+ },
+ "g-flack": {
+  "w": 667,
+  "h": 1000,
+  "color": "#885828",
+  "widths": [
+   480,
+   667
+  ],
+  "src": "Photography/2 1926/webps/1926-flack.webp",
+  "mtime": 1796734125002.414,
+  "cutout": false
+ },
+ "g-tweezers": {
+  "w": 667,
+  "h": 1000,
+  "color": "#181818",
+  "widths": [
+   480,
+   667
+  ],
+  "src": "Photography/2 1926/webps/1926-tweezers.webp",
+  "mtime": 1796734125510.414,
+  "cutout": false
+ },
+ "g-suite": {
+  "w": 533,
+  "h": 800,
+  "color": "#282818",
+  "widths": [
+   480,
+   533
+  ],
+  "src": "Photography/2 1926/webps/1926-suite.webp",
+  "mtime": 1796734121890.414,
+  "cutout": false
+ },
+ "g-cocktail": {
+  "w": 675,
+  "h": 1000,
+  "color": "#381818",
+  "widths": [
+   480,
+   675
+  ],
+  "src": "Photography/2 1926/webps/1926-cocktail.webp",
+  "mtime": 1796734125682.414,
+  "cutout": false
+ },
+ "g-wedding": {
+  "w": 534,
+  "h": 800,
+  "color": "#181818",
+  "widths": [
+   480,
+   534
+  ],
+  "src": "Photography/2 1926/webps/1926-wedding.webp",
+  "mtime": 1796734125702.414,
+  "cutout": false
+ },
+ "gal-fb-12": {
+  "w": 1200,
+  "h": 1800,
+  "color": "#080808",
+  "widths": [
+   480,
+   720,
+   960,
+   1200
+  ],
+  "src": "Photography/13 - Gallery/FB/Gallery_FB-12.webp",
+  "mtime": 1796734116530.4138,
+  "cutout": false
+ },
+ "gal-hotel-11": {
+  "w": 1200,
+  "h": 1800,
+  "color": "#382808",
+  "widths": [
+   480,
+   720,
+   960,
+   1200
+  ],
+  "src": "Photography/13 - Gallery/Hotel/Gallery_Hotel-11.webp",
+  "mtime": 1796734105138.4133,
+  "cutout": false
+ },
+ "gal-asheville-13": {
+  "w": 1600,
+  "h": 2400,
+  "color": "#f8e8e8",
+  "widths": [
+   480,
+   720,
+   960,
+   1600
+  ],
+  "src": "Photography/13 - Gallery/Asheville/Gallery_Asheville-13.webp",
+  "mtime": 1796734116694.4138,
+  "cutout": false
+ },
+ "gal-asheville-8": {
+  "w": 1600,
+  "h": 2400,
+  "color": "#687898",
+  "widths": [
+   480,
+   720,
+   960,
+   1600
+  ],
+  "src": "Photography/13 - Gallery/Asheville/Gallery_Asheville-8.webp",
+  "mtime": 1796734117098.4138,
+  "cutout": false
+ },
+ "gal-hotel-14": {
+  "w": 1200,
+  "h": 1800,
+  "color": "#d8e8f8",
+  "widths": [
+   480,
+   720,
+   960,
+   1200
+  ],
+  "src": "Photography/13 - Gallery/Hotel/Gallery_Hotel-14.webp",
+  "mtime": 1796734117382.4138,
+  "cutout": false
+ },
+ "gal-fb-7": {
+  "w": 1200,
+  "h": 1800,
+  "color": "#080808",
+  "widths": [
+   480,
+   720,
+   960,
+   1200
+  ],
+  "src": "Photography/13 - Gallery/FB/Gallery_FB-7.webp",
+  "mtime": 1796734105202.4133,
+  "cutout": false
+ },
+ "gal-fb-14": {
+  "w": 1200,
+  "h": 1800,
+  "color": "#483838",
+  "widths": [
+   480,
+   720,
+   960,
+   1200
+  ],
+  "src": "Photography/13 - Gallery/FB/Gallery_FB-14.webp",
+  "mtime": 1796734117666.4138,
+  "cutout": false
+ },
+ "gal-asheville-10": {
+  "w": 1200,
+  "h": 1800,
+  "color": "#e8c8a8",
+  "widths": [
+   480,
+   720,
+   960,
+   1200
+  ],
+  "src": "Photography/13 - Gallery/Asheville/Gallery_Asheville-10.webp",
+  "mtime": 1796734118162.4138,
+  "cutout": false
+ },
+ "gal-asheville-7": {
+  "w": 1200,
+  "h": 1800,
+  "color": "#d8d8d8",
+  "widths": [
+   480,
+   720,
+   960,
+   1200
+  ],
+  "src": "Photography/13 - Gallery/Asheville/Gallery_Asheville-7.webp",
+  "mtime": 1796734118302.4138,
+  "cutout": false
+ },
+ "gal-fb-4": {
+  "w": 1200,
+  "h": 1800,
+  "color": "#c8c8c8",
+  "widths": [
+   480,
+   720,
+   960,
+   1200
+  ],
+  "src": "Photography/13 - Gallery/FB/Gallery_FB-4.webp",
+  "mtime": 1796734118458.4138,
+  "cutout": false
+ },
+ "gal-hotel-8": {
+  "w": 1200,
+  "h": 1800,
+  "color": "#080808",
+  "widths": [
+   480,
+   720,
+   960,
+   1200
+  ],
+  "src": "Photography/13 - Gallery/Hotel/Gallery_Hotel-8.webp",
+  "mtime": 1796734118922.4138,
+  "cutout": false
+ },
+ "cut-kyle": {
+  "w": 458,
+  "h": 800,
+  "color": "#080808",
+  "widths": [
+   458
+  ],
+  "src": "Cutouts/kyle.webp",
+  "mtime": 1796734116330.4138,
+  "cutout": true
+ },
+ "cut-chandelier": {
+  "w": 287,
+  "h": 800,
+  "color": "#080808",
+  "widths": [
+   287
+  ],
+  "src": "Cutouts/chandelier.webp",
+  "mtime": 1796734119190.4138,
+  "cutout": true
+ },
+ "cut-press": {
+  "w": 1161,
+  "h": 692,
+  "color": "#f8f8f8",
+  "widths": [
+   480,
+   720,
+   800
+  ],
+  "src": "Cutouts/News and Press.webp",
+  "mtime": 1796734119690.4138,
+  "cutout": true
+ },
+ "cut-angel": {
+  "w": 310,
+  "h": 800,
+  "color": "#d8c8c8",
+  "widths": [
+   310
+  ],
+  "src": "Cutouts/FI Graphic-angel statue.webp",
+  "mtime": 1796734124082.414,
+  "cutout": true
  }
 }
